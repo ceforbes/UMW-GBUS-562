@@ -1,0 +1,21 @@
+Not sent.
+To: Kevin Walsh <kevin.walsh@ridgelinehotels.example>
+Subject: Re: Time off for a funeral
+Organization: ridgeline-hotels
+Source email: 02-kevin-bereavement.eml
+Created: 2026-11-15T20:03:26
+
+DRAFT
+Hi Kevin,
+
+I'm very sorry for the loss of your grandmother.
+
+According to our Bereavement and Family Leave policy (bereavement-and-family-leave.html), for the death of a grandparent you're entitled to up to 3 paid days off. These days don't need to be taken consecutively, but must be used within 60 days of the event. This leave is separate from your PTO and sick balances, so it won't reduce your current PTO (10 days) or sick leave (6 days).
+
+To use this leave, just let your supervisor, Scott, know as soon as you can — no documentation is required.
+
+Please let me know if you have any other questions, and again, I'm sorry for your loss.
+
+Best,
+HR Assistant
+Needs human review: false

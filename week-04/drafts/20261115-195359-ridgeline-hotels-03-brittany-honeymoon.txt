@@ -1,0 +1,24 @@
+Not sent.
+To: Brittany Cole <brittany.cole@ridgelinehotels.example>
+Subject: Re: Honeymoon
+Organization: ridgeline-hotels
+Source email: 03-brittany-honeymoon.eml
+Created: 2026-11-15T19:53:59
+
+DRAFT
+Hi Brittany,
+
+Congratulations on your upcoming wedding! I'm happy to help you plan your time off.
+
+Here's where things stand:
+- Your current PTO balance is **4 days** (per our records). Since you're hoping to take 6 consecutive days, you'd be 2 days short.
+- The good news: our PTO policy allows you to **borrow up to 3 PTO days** from what you'll earn in the next six months, so your 6-day honeymoon should be possible. Borrowed days need your general manager's approval, and the request must be submitted at least 30 days in advance. If you were to leave Ridgeline before earning those borrowed days back, their value would be deducted from your final paycheck. (Source: pto-policy.html, "Borrowing PTO you haven't earned yet")
+- Also note that requests of 5 or more consecutive days require your supervisor's (Amanda Ross's) approval at least 30 days ahead of time, so since your wedding is about two months away, you're in good shape timing-wise. (Source: pto-policy.html, "Requesting PTO")
+
+I'd recommend submitting your PTO request through the scheduling system as soon as possible, noting that you'd like to borrow the additional 2 days, so there's plenty of time for approval.
+
+Congratulations again, and let me know if you have any other questions!
+
+Best,
+HR Assistant, Ridgeline Hotels
+Needs human review: false

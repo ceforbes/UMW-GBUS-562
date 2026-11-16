@@ -1,0 +1,21 @@
+Not sent.
+To: Danielle Price <danielle.price@ridgelinehotels.example>
+Subject: [NEEDS HR REVIEW] Re: A guest
+Organization: ridgeline-hotels
+Source email: 06-danielle-guest.eml
+Created: 2026-11-15T20:08:20
+
+DRAFT
+Hi Danielle,
+
+Thank you for trusting us with this, and I'm so sorry you're going through it. What you're describing is not something you should have to just "avoid" or manage on your own — please know that this matters and will be taken seriously.
+
+I'm flagging this right away so that someone from our People and Culture team can follow up with you directly and promptly, including discussing immediate steps to keep you safe and comfortable at work. You should not have to continue working near this guest while this is being addressed.
+
+In the meantime, if you feel unsafe at any point, please don't hesitate to remove yourself from the situation and contact a manager on duty or security.
+
+Someone will be in touch with you very soon.
+
+Take care,
+HR Assistant
+Needs human review: true

@@ -1,0 +1,61 @@
+Sender:  Brittany Cole <brittany.cole@ridgelinehotels.example>
+Subject: Honeymoon
+Email:   week-04/ridgeline-hotels/sample-emails/03-brittany-honeymoon.eml
+Org:     week-04/ridgeline-hotels
+Model:   claude-sonnet-5
+
+Tools offered: search_policy, get_leave_balance, save_reply
+
+Step 1: get_leave_balance
+  input:  {}
+  result: { "email": "brittany.cole@ridgelinehotels.example", "name": "Brittany Cole", "balances": { "PTO Days Remaining": 4, "Sick Days Remaining": 3 }, "details": { "Hotel": "Ridgeline Taos", "Role": "Server", "Supervisor": "Amanda Ross" } }
+
+Step 2: search_policy
+  input:  {"query": "requesting consecutive PTO days for vacation"}
+  result: { "query": "requesting consecutive PTO days for vacation", "results": [ { "rank": 1, "source": "pto-policy.html", "title": "Paid Time Off (PTO) Policy", "section": "Requesting PTO", "similarity": 0.664, "text": "Paid Time Off (PTO) Policy > Requesting PTO\nRequest PTO through your hotel's scheduling...
+
+Step 3: search_policy
+  input:  {"query": "options if not enough PTO balance, unpaid leave or borrowing"}
+  result: { "query": "options if not enough PTO balance, unpaid leave or borrowing", "results": [ { "rank": 1, "source": "pto-policy.html", "title": "Paid Time Off (PTO) Policy", "section": "Borrowing PTO you haven't earned yet", "similarity": 0.635, "text": "Paid Time Off (PTO) Policy > Borrowing PTO you hav...
+
+Step 4: save_reply
+  input:  reply_text (1265 characters), needs_human_review=false
+  result: Draft saved to week-04/drafts/20261115-200500-ridgeline-hotels-03-brittany-honeymoon.txt (not sent).
+
+Claude's final message: I've drafted a reply to Brittany letting her know she has 4 PTO days remaining, that she's 2 days short of her requested 6-day honeymoon, and outlining the policy for borrowing up to 3 PTO days (with GM approval, 30-day advance request) to cover the gap. I also noted the supervisor approval and blac...
+
+Stopped: Claude finished and sent a reply with no tool request.
+
+======================================================================
+Draft saved to week-04/drafts/20261115-200500-ridgeline-hotels-03-brittany-honeymoon.txt (not sent).
+To: Brittany Cole <brittany.cole@ridgelinehotels.example>
+Subject: Re: Honeymoon
+
+DRAFT
+Hi Brittany,
+
+Congratulations on your upcoming wedding! 🎉
+
+I checked your balance, and you currently have 4 PTO days remaining. Since you're hoping to take 6 consecutive days, you'd be 2 days short.
+
+Good news: Ridgeline's PTO policy allows you to borrow up to 3 PTO days from what you'll earn in the next six months, which would cover the difference. A couple of things to keep in mind (per pto-policy.html):
+
+- Borrowed days need your general manager's approval, and the request must be submitted at least 30 days in advance.
+- Since you're planning 2 months out, you have plenty of time to submit this.
+- Because your trip is 5+ days in a row, it also needs your supervisor's (Amanda Ross's) approval at least 30 days ahead.
+- If your dates include a blackout date on your hotel's calendar, that portion would also need GM approval.
+- One note: if you were to leave Ridgeline before earning back the borrowed days, their value would be deducted from your final paycheck.
+
+I'd recommend submitting your PTO request through the scheduling system as soon as possible, noting that you'd like to borrow 2 days, so there's time for the approvals before your trip.
+
+Congratulations again, and I hope you have a wonderful honeymoon!
+
+Best,
+HR Assistant, Ridgeline Hotels
+Needs human review: false
+======================================================================
+Tool calls:    4
+Input tokens:  9,252
+Output tokens: 1,418
+
+Output saved to week-04/runs/ridgeline-03.txt

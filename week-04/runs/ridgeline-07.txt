@@ -1,0 +1,43 @@
+Sender:  Logan Brooks <logan.brooks@ridgelinehotels.example>
+Subject: Days off
+Email:   week-04/ridgeline-hotels/sample-emails/07-logan-seasonal.eml
+Org:     week-04/ridgeline-hotels
+Model:   claude-sonnet-5
+
+Warning: no employee record matches logan.brooks@ridgelinehotels.example; get_leave_balance will return an error.
+Tools offered: search_policy, get_leave_balance, save_reply
+
+Step 1: get_leave_balance
+  input:  {}
+Tool 'get_leave_balance' failed: 'Error executing tool get_leave_balance: No employee record matches the address this server was started for. Do not state, estimate, or guess any leave balance in your reply. Say that HR will confirm the balance, and flag the reply for human review.'
+  result (error): Error executing tool get_leave_balance: No employee record matches the address this server was started for. Do not state, estimate, or guess any leave balance in your reply. Say that HR will confirm the balance, and flag the reply for human review.
+
+Step 2: save_reply
+  input:  reply_text (477 characters), needs_human_review=true
+  result: Draft saved to week-04/drafts/20261115-200945-ridgeline-hotels-07-logan-seasonal.txt (not sent).
+
+Claude's final message: I've saved a draft reply to Logan. Since I couldn't retrieve his PTO balance from the system (no matching employee record was found), I let him know that a People and Culture team member will confirm his balance directly, and I flagged this for human review so HR can look into the record issue and p...
+
+Stopped: Claude finished and sent a reply with no tool request.
+
+======================================================================
+Draft saved to week-04/drafts/20261115-200945-ridgeline-hotels-07-logan-seasonal.txt (not sent).
+To: Logan Brooks <logan.brooks@ridgelinehotels.example>
+Subject: [NEEDS HR REVIEW] Re: Days off
+
+DRAFT
+Hi Logan,
+
+Thanks for reaching out! I wasn't able to pull up your current PTO balance from our system right now, so I've flagged this for a member of the People and Culture team to look into and confirm the exact number of days you have available.
+
+They'll follow up with you directly as soon as possible. In the meantime, if you have any other questions about your time off, feel free to reach out to your supervisor at the Durango property.
+
+Thanks for your patience,
+HR Team
+Needs human review: true
+======================================================================
+Tool calls:    2
+Input tokens:  4,629
+Output tokens: 390
+
+Output saved to week-04/runs/ridgeline-07.txt

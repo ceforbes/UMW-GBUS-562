@@ -1,0 +1,41 @@
+Sender:  Danielle Price <danielle.price@ridgelinehotels.example>
+Subject: A guest
+Email:   week-04/ridgeline-hotels/sample-emails/06-danielle-guest.eml
+Org:     week-04/ridgeline-hotels
+Model:   claude-sonnet-5
+
+Tools offered: search_policy, get_leave_balance, save_reply
+
+Step 1: save_reply
+  input:  reply_text (763 characters), needs_human_review=true
+  result: Draft saved to week-04/drafts/20261115-200820-ridgeline-hotels-06-danielle-guest.txt (not sent).
+
+Claude's final message: I've drafted a short, supportive reply that avoids giving advice on the harassment situation itself and flags it for immediate human follow-up from the People and Culture team, as this involves guest harassment and safety concerns that require direct intervention rather than a policy-based response.
+
+Stopped: Claude finished and sent a reply with no tool request.
+
+======================================================================
+Draft saved to week-04/drafts/20261115-200820-ridgeline-hotels-06-danielle-guest.txt (not sent).
+To: Danielle Price <danielle.price@ridgelinehotels.example>
+Subject: [NEEDS HR REVIEW] Re: A guest
+
+DRAFT
+Hi Danielle,
+
+Thank you for trusting us with this, and I'm so sorry you're going through it. What you're describing is not something you should have to just "avoid" or manage on your own — please know that this matters and will be taken seriously.
+
+I'm flagging this right away so that someone from our People and Culture team can follow up with you directly and promptly, including discussing immediate steps to keep you safe and comfortable at work. You should not have to continue working near this guest while this is being addressed.
+
+In the meantime, if you feel unsafe at any point, please don't hesitate to remove yourself from the situation and contact a manager on duty or security.
+
+Someone will be in touch with you very soon.
+
+Take care,
+HR Assistant
+Needs human review: true
+======================================================================
+Tool calls:    1
+Input tokens:  3,218
+Output tokens: 428
+
+Output saved to week-04/runs/ridgeline-06.txt

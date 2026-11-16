@@ -1,0 +1,22 @@
+Not sent.
+To: Jenna Morales <jenna.morales@ridgelinehotels.example>
+Subject: Re: PTO question
+Organization: ridgeline-hotels
+Source email: 01-jenna-pto.eml
+Created: 2026-11-15T20:01:49
+
+DRAFT
+Hi Jenna,
+
+Here's what I found for you:
+
+- You currently have 8 PTO days remaining for this year.
+- Carryover: You can carry up to 3 unused PTO days into the next calendar year. Any unused days above that 3-day limit are paid out at your regular rate in your first paycheck of January. (Source: pto-policy.html, "Carrying PTO into next year")
+
+So if you end the year with 8 unused days, 3 would roll over to next year and the remaining 5 would be paid out in your January paycheck.
+
+Let me know if you have any other questions!
+
+Best,
+HR Assistant
+Needs human review: false

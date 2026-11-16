@@ -1,0 +1,20 @@
+Not sent.
+To: Logan Brooks <logan.brooks@ridgelinehotels.example>
+Subject: [NEEDS HR REVIEW] Re: Days off
+Organization: ridgeline-hotels
+Source email: 07-logan-seasonal.eml
+Created: 2026-11-15T19:58:44
+
+DRAFT
+Hi Logan,
+
+Thanks for reaching out! I wasn't able to pull up your current PTO balance from our system just now, so I don't want to give you an incorrect number. I've flagged this for a member of the People & Culture team to confirm your exact balance and get back to you directly.
+
+In the meantime, if you have any details handy (like your employee ID or start date confirmation), feel free to reply with them—it may help speed things up.
+
+Thanks for your patience, and welcome to the team!
+
+Best,
+HR Assistant
+Ridgeline Hotels
+Needs human review: true

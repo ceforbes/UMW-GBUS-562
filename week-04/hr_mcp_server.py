@@ -1,12 +1,28 @@
-"""Hartwell Foods HR tools, served over MCP (Model Context Protocol).
+"""HR tools for one organization, served over MCP (Model Context Protocol).
+
+Organization folder (--org PATH; default week-04/hartwell-hr)
+  hr-docs/            the HR policy documents (HTML)
+  employees.csv       one row per employee; the column names may be anything,
+                      see "Employee file" below
+  system_prompt.txt   used by agent.py, not by this server
+  sample-emails/      optional, used by agent.py
 
 Tools
   search_policy(query)       The 4 HR-document chunks closest to the query, each
                              with its source file, so the model can cite it.
-  get_leave_balance(email)   An employee's vacation, sick, and personal days
-                             left, from employees.csv (HR-staff mode).
+  get_leave_balance(email)   An employee's leave balances (days left), from
+                             employees.csv (HR-staff mode).
   get_leave_balance()        With --as-employee ADDRESS the tool takes no inputs
                              and returns only that employee's balance.
+
+Employee file
+  The columns are found from the header row, not assumed:
+  * email address: the header mentioning "email" (e.g. "email", "Email Address");
+  * name: a header mentioning "name" (e.g. "name", "Employee Name");
+  * balances: every header with "left", "remaining", "balance", or "available"
+    (e.g. "vacation_days_left", "PTO Days Remaining"). Each balance is returned
+    under its own header text.
+  The other columns are returned as details.
 
 The server talks over stdio: an MCP client (Claude Code, or your own agent)
 starts it as a subprocess. It never calls Claude and needs no API key.
@@ -14,13 +30,15 @@ starts it as a subprocess. It never calls Claude and needs no API key.
 Search works like week-03/ask.py: every HR document is split into one chunk per
 section (long sections are split further), each chunk starts with
 "<title> (<version>) > <section>", and the chunks are stored in a Chroma
-database (week-04/chroma_db/, git-ignored) using Chroma's built-in embedding
-model. The database is rebuilt automatically when the documents change.
+database using Chroma's built-in embedding model. Each organization has its own
+database, week-04/chroma_db/<organization folder name>/ (git-ignored). It is
+rebuilt automatically when that organization's documents change.
 
 Usage (from the top of the repository)
-  .venv/bin/python week-04/hr_mcp_server.py                     # serve (HR-staff mode)
+  .venv/bin/python week-04/hr_mcp_server.py                     # serve Hartwell (HR-staff mode)
   .venv/bin/python week-04/hr_mcp_server.py --as-employee dana.whitfield@hartwellfoods.example
-  .venv/bin/python week-04/hr_mcp_server.py --rebuild           # rebuild the database, then exit
+  .venv/bin/python week-04/hr_mcp_server.py --org week-04/ridgeline-hotels
+  .venv/bin/python week-04/hr_mcp_server.py --org week-04/ridgeline-hotels --rebuild
 """
 
 from __future__ import annotations
@@ -31,6 +49,7 @@ import hashlib
 import logging
 import re
 import sys
+from dataclasses import dataclass
 from email.utils import parseaddr
 from pathlib import Path
 
@@ -41,10 +60,8 @@ from mcp.server.mcpserver.exceptions import ToolError
 from mcp_types import ToolAnnotations
 
 HERE = Path(__file__).resolve().parent            # week-04/
-DATA_DIR = HERE / "hartwell-hr"
-DOCS_DIR = DATA_DIR / "hr-docs"
-EMPLOYEES_CSV = DATA_DIR / "employees.csv"
-DB_DIR = HERE / "chroma_db"
+DEFAULT_ORG = HERE / "hartwell-hr"
+DB_ROOT = HERE / "chroma_db"                      # git-ignored; one subfolder per organization
 COLLECTION = "hr_documents"
 
 TOP_K = 4
@@ -55,6 +72,74 @@ MAX_CHUNK_WORDS = 180
 
 # All logging goes to stderr: on a stdio server, stdout carries the protocol.
 log = logging.getLogger("hr_mcp_server")
+
+
+# --------------------------------------------------------------------------
+# Organization folder
+# --------------------------------------------------------------------------
+
+class OrgError(ValueError):
+    pass
+
+
+@dataclass(frozen=True)
+class Org:
+    path: Path                                    # absolute
+
+    @property
+    def name(self) -> str:
+        return self.path.name
+
+    @property
+    def docs_dir(self) -> Path:
+        return self.path / "hr-docs"
+
+    @property
+    def employees_csv(self) -> Path:
+        return self.path / "employees.csv"
+
+    @property
+    def system_prompt(self) -> Path:
+        return self.path / "system_prompt.txt"
+
+    @property
+    def db_dir(self) -> Path:
+        slug = re.sub(r"[^A-Za-z0-9._-]+", "-", self.name).strip("-.") or "org"
+        return DB_ROOT / slug
+
+
+def _missing(path: Path, need_prompt: bool) -> list[str]:
+    missing = []
+    if not (path / "hr-docs").is_dir():
+        missing.append("hr-docs/")
+    if not (path / "employees.csv").is_file():
+        missing.append("employees.csv")
+    if need_prompt and not (path / "system_prompt.txt").is_file():
+        missing.append("system_prompt.txt")
+    return missing
+
+
+def resolve_org(value: str | Path | None, need_prompt: bool = False) -> Org:
+    """Find and check an organization folder. A bare folder name that does not
+    exist where you are is also looked for in week-04/ (e.g. --org ridgeline-hotels)."""
+    if value is None:
+        path = DEFAULT_ORG
+    else:
+        path = Path(value).expanduser()
+        if not path.exists() and not path.is_absolute() and (HERE / path).exists():
+            path = HERE / path
+    path = path.resolve()
+    if not path.is_dir():
+        raise OrgError(f"organization folder not found: {value}")
+    missing = _missing(path, need_prompt)
+    if missing:
+        msg = f"organization folder {path} is missing: {', '.join(missing)}."
+        inner = [d for d in sorted(path.iterdir())
+                 if d.is_dir() and not _missing(d, need_prompt)]
+        if inner:
+            msg += f" It has them one level down; use --org {inner[0]}"
+        raise OrgError(msg)
+    return Org(path)
 
 
 # --------------------------------------------------------------------------
@@ -176,8 +261,8 @@ def chunk_document(path: Path) -> list[dict]:
 # Chroma database
 # --------------------------------------------------------------------------
 
-def document_files() -> list[Path]:
-    return sorted(p for p in DOCS_DIR.iterdir()
+def document_files(org: Org) -> list[Path]:
+    return sorted(p for p in org.docs_dir.iterdir()
                   if p.is_file() and p.suffix.lower() in (".html", ".htm"))
 
 
@@ -189,17 +274,18 @@ def docs_fingerprint(files: list[Path]) -> str:
     return digest.hexdigest()
 
 
-def chroma_client():
+def chroma_client(org: Org):
     import chromadb
     from chromadb.config import Settings
 
-    return chromadb.PersistentClient(path=str(DB_DIR),
+    org.db_dir.mkdir(parents=True, exist_ok=True)
+    return chromadb.PersistentClient(path=str(org.db_dir),
                                      settings=Settings(anonymized_telemetry=False))
 
 
-def build_index(client) -> None:
-    files = document_files()
-    log.info("Indexing %d HR documents in %s ...", len(files), DOCS_DIR)
+def build_index(client, org: Org) -> None:
+    files = document_files(org)
+    log.info("Indexing %d HR documents in %s ...", len(files), org.docs_dir)
     all_chunks = []
     for path in files:
         try:
@@ -221,20 +307,20 @@ def build_index(client) -> None:
         collection.add(ids=[c["id"] for c in all_chunks],
                        documents=[c["text"] for c in all_chunks],
                        metadatas=[c["metadata"] for c in all_chunks])
-    log.info("Stored %d chunks in %s", len(all_chunks), DB_DIR)
+    log.info("Stored %d chunks in %s", len(all_chunks), org.db_dir)
 
 
-def open_collection(rebuild: bool = False):
-    """Open the database, rebuilding it if asked, missing, or out of date."""
-    client = chroma_client()
+def open_collection(org: Org, rebuild: bool = False):
+    """Open the organization's database, rebuilding it if asked, missing, or out of date."""
+    client = chroma_client(org)
     exists = COLLECTION in [c.name for c in client.list_collections()]
     if exists and not rebuild:
         stored = (client.get_collection(COLLECTION).metadata or {}).get("fingerprint")
-        if stored != docs_fingerprint(document_files()):
+        if stored != docs_fingerprint(document_files(org)):
             log.info("The HR documents have changed since the database was built.")
             rebuild = True
     if rebuild or not exists:
-        build_index(client)
+        build_index(client, org)
     return client.get_collection(COLLECTION)
 
 
@@ -247,15 +333,85 @@ def normalize_email(value: str) -> str:
     return parseaddr(value.strip())[1].strip().lower()
 
 
-def find_employee(email: str) -> dict | None:
-    """Read employees.csv fresh on each call, so edits take effect at once."""
+class EmployeeFileError(ValueError):
+    pass
+
+
+BALANCE_WORDS = {"left", "remaining", "balance", "available"}
+NAME_SKIP_WORDS = {"manager", "supervisor", "user", "file", "hotel", "department",
+                   "company", "team", "location"}
+
+
+def _words(header: str) -> list[str]:
+    """'PTO Days Remaining' -> ['pto', 'days', 'remaining']; 'e-mail' -> ['email']."""
+    header = re.sub(r"(?i)e[\s_-]+mail", "email", header)
+    return re.findall(r"[a-z0-9]+", header.lower())
+
+
+@dataclass(frozen=True)
+class EmployeeColumns:
+    email: str
+    name: str | None
+    balances: list[str]
+    others: list[str]
+
+
+def detect_columns(header: list[str]) -> EmployeeColumns:
+    """Work out which columns hold the email, name, and balances from the header row."""
+    email_cols = [h for h in header if "email" in _words(h)]
+    # Prefer the employee's own address over e.g. "Manager Email".
+    own = [h for h in email_cols if not NAME_SKIP_WORDS & set(_words(h))]
+    if not (own or email_cols):
+        raise EmployeeFileError(
+            "no email column found in the employee file's header row "
+            f"(columns: {', '.join(header) or 'none'})")
+    email = (own or email_cols)[0]
+
+    balances = [h for h in header
+                if h != email and BALANCE_WORDS & set(_words(h))]
+    if not balances:
+        raise EmployeeFileError(
+            "no balance columns found in the employee file's header row; expected "
+            "headers with 'left', 'remaining', 'balance', or 'available' "
+            f"(columns: {', '.join(header)})")
+
+    names = [h for h in header if h != email and h not in balances
+             and "name" in _words(h) and not NAME_SKIP_WORDS & set(_words(h))]
+    exact = [h for h in names if _words(h) in (["name"], ["employee", "name"], ["full", "name"])]
+    name = (exact or names or [None])[0]
+
+    others = [h for h in header if h not in {email, name, *balances}]
+    return EmployeeColumns(email=email, name=name, balances=balances, others=others)
+
+
+def read_employees(path: Path) -> tuple[EmployeeColumns, list[dict]]:
+    """Read the employee file and detect its columns. Read fresh on each call,
+    so edits take effect at once."""
+    with path.open(newline="", encoding="utf-8-sig") as f:
+        reader = csv.reader(f)
+        header = next(reader, None)
+        if header is None:
+            raise EmployeeFileError("the employee file is empty")
+        header = [h.strip() for h in header]
+        cols = detect_columns(header)
+        rows = [dict(zip(header, (v.strip() for v in values)))
+                for values in reader if any(v.strip() for v in values)]
+    return cols, rows
+
+
+def employee_emails(path: Path) -> set[str]:
+    cols, rows = read_employees(path)
+    return {(row.get(cols.email) or "").lower() for row in rows} - {""}
+
+
+def find_employee(org: Org, email: str) -> tuple[EmployeeColumns, dict] | None:
     wanted = normalize_email(email)
     if not wanted:
         return None
-    with EMPLOYEES_CSV.open(newline="", encoding="utf-8") as f:
-        for row in csv.DictReader(f):
-            if (row.get("email") or "").strip().lower() == wanted:
-                return row
+    cols, rows = read_employees(org.employees_csv)
+    for row in rows:
+        if (row.get(cols.email) or "").lower() == wanted:
+            return cols, row
     return None
 
 
@@ -280,10 +436,11 @@ class PolicySearchResult(BaseModel):
 class LeaveBalance(BaseModel):
     email: str
     name: str
-    department: str
-    vacation_days_left: int
-    sick_days_left: int
-    personal_days_left: int
+    # Days left, keyed by the employee file's own column header,
+    # e.g. {"PTO Days Remaining": 8, "Sick Days Remaining": 5}
+    balances: dict[str, int | float]
+    # The record's other columns (department, role, manager, ...)
+    details: dict[str, str]
 
 
 NO_RECORD_ADVICE = (
@@ -292,32 +449,45 @@ NO_RECORD_ADVICE = (
 )
 
 
-def balance_from_row(row: dict) -> LeaveBalance:
+def balance_from_row(cols: EmployeeColumns, row: dict) -> LeaveBalance:
+    balances: dict[str, int | float] = {}
+    for col in cols.balances:
+        try:
+            value = float((row.get(col) or "").replace(",", ""))
+        except ValueError:
+            raise ToolError(f"The employee record has no valid number for {col!r}. "
+                            + NO_RECORD_ADVICE) from None
+        balances[col] = int(value) if value.is_integer() else value
+    return LeaveBalance(
+        email=(row.get(cols.email) or "").lower(),
+        name=(row.get(cols.name) or "") if cols.name else "",
+        balances=balances,
+        details={col: row.get(col) or "" for col in cols.others},
+    )
+
+
+def lookup_balance(org: Org, email: str, not_found: str) -> LeaveBalance:
     try:
-        return LeaveBalance(
-            email=row["email"].strip().lower(),
-            name=row["name"].strip(),
-            department=row["department"].strip(),
-            vacation_days_left=int(row["vacation_days_left"]),
-            sick_days_left=int(row["sick_days_left"]),
-            personal_days_left=int(row["personal_days_left"]),
-        )
-    except (KeyError, ValueError, AttributeError) as exc:
-        raise ToolError("The employee record is incomplete or malformed. "
-                        + NO_RECORD_ADVICE) from exc
+        found = find_employee(org, email)
+    except (OSError, EmployeeFileError) as exc:
+        raise ToolError(f"The employee file could not be read ({exc}). "
+                        + NO_RECORD_ADVICE) from None
+    if found is None:
+        raise ToolError(not_found + " " + NO_RECORD_ADVICE)
+    return balance_from_row(*found)
 
 
 # --------------------------------------------------------------------------
 # Server
 # --------------------------------------------------------------------------
 
-def create_server(collection, as_employee: str | None) -> MCPServer:
+def create_server(org: Org, collection, as_employee: str | None) -> MCPServer:
     mode = (f"Employee mode: get_leave_balance returns only the balance of the "
             f"employee this server was started for." if as_employee else
             "HR-staff mode: get_leave_balance looks up any employee by work email.")
     server = MCPServer(
-        name="hartwell-hr",
-        instructions=("Hartwell Foods HR tools. search_policy searches the HR policy "
+        name=org.name,
+        instructions=("HR tools. search_policy searches the organization's HR policy "
                       "documents; cite the source file of each fact you use. "
                       "get_leave_balance returns days left from the employee records. "
                       + mode),
@@ -327,10 +497,10 @@ def create_server(collection, as_employee: str | None) -> MCPServer:
 
     @server.tool(annotations=read_only)
     def search_policy(query: str) -> PolicySearchResult:
-        """Search the Hartwell Foods HR policy documents.
+        """Search the organization's HR policy documents.
 
         Returns the 4 passages closest in meaning to the query. Each has the
-        source file to cite (for example leave-policy.html), the document title
+        source file to cite (for example pto-policy.html), the document title
         and section, and a similarity score from 0 to 1. Only state policy that
         appears in the returned text; if none of it answers the question, say
         the policies don't cover it.
@@ -355,28 +525,22 @@ def create_server(collection, as_employee: str | None) -> MCPServer:
             """Get the leave balance of the employee you are helping.
 
             Takes no inputs: this server is set up for one employee and can
-            return only their vacation, sick, and personal days left. It cannot
-            look up anyone else.
+            return only their leave balances (days left, under the employee
+            file's column names) and the other fields of their record. It
+            cannot look up anyone else.
             """
-            row = find_employee(as_employee)
-            if row is None:
-                raise ToolError("No employee record matches the address this server "
-                                "was started for. " + NO_RECORD_ADVICE)
-            return balance_from_row(row)
+            return lookup_balance(org, as_employee, "No employee record matches the "
+                                  "address this server was started for.")
     else:
         def get_leave_balance(email: str) -> LeaveBalance:
             """Look up an employee's leave balance by work email (for HR staff).
 
-            Returns their vacation, sick, and personal days left from the
-            employee records. Use the exact work email address, for example
-            dana.whitfield@hartwellfoods.example.
+            Returns their leave balances (days left, under the employee file's
+            column names) and the other fields of their record. Use the exact
+            work email address.
             """
-            row = find_employee(email)
-            if row is None:
-                shown = clean(email)[:120]
-                raise ToolError(f"No employee record matches the email {shown!r}. "
-                                + NO_RECORD_ADVICE)
-            return balance_from_row(row)
+            shown = clean(email)[:120]
+            return lookup_balance(org, email, f"No employee record matches the email {shown!r}.")
 
     server.add_tool(get_leave_balance, annotations=read_only)
     return server
@@ -384,32 +548,42 @@ def create_server(collection, as_employee: str | None) -> MCPServer:
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="MCP server with Hartwell Foods HR tools (search_policy, get_leave_balance).")
+        description="MCP server with an organization's HR tools (search_policy, get_leave_balance).")
+    parser.add_argument("--org", metavar="PATH",
+                        help="organization folder holding hr-docs/ and employees.csv "
+                             "(default: week-04/hartwell-hr)")
     parser.add_argument("--as-employee", metavar="EMAIL",
                         help="serve one employee: get_leave_balance takes no inputs and "
                              "returns only this employee's balance")
     parser.add_argument("--rebuild", action="store_true",
-                        help="rebuild the Chroma database from the HR documents, then exit")
+                        help="rebuild the organization's Chroma database from its HR "
+                             "documents, then exit")
     args = parser.parse_args()
 
     logging.basicConfig(level=logging.INFO, stream=sys.stderr, format="%(message)s")
+
+    try:
+        org = resolve_org(args.org)
+        read_employees(org.employees_csv)          # fail early on an unreadable header
+    except (OrgError, EmployeeFileError) as exc:
+        parser.error(str(exc))
 
     as_employee = None
     if args.as_employee is not None:
         as_employee = normalize_email(args.as_employee)
         if "@" not in as_employee:
             parser.error(f"--as-employee needs an email address, got {args.as_employee!r}")
-        if find_employee(as_employee) is None:
+        if find_employee(org, as_employee) is None:
             log.warning("Warning: no employee record matches %s; get_leave_balance "
                         "will return an error.", as_employee)
 
     # Build or open the database before serving, so the first search is fast
     # (the first run also downloads Chroma's embedding model, about 80 MB).
-    collection = open_collection(rebuild=args.rebuild)
+    collection = open_collection(org, rebuild=args.rebuild)
     if args.rebuild:
         return
 
-    create_server(collection, as_employee).run("stdio")
+    create_server(org, collection, as_employee).run("stdio")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,50 @@
+Sender:  Jenna Morales <jenna.morales@ridgelinehotels.example>
+Subject: PTO question
+Email:   week-04/ridgeline-hotels/sample-emails/01-jenna-pto.eml
+Org:     week-04/ridgeline-hotels
+Model:   claude-sonnet-5
+
+Tools offered: search_policy, get_leave_balance, save_reply
+
+Step 1: get_leave_balance
+  input:  {}
+  result: { "email": "jenna.morales@ridgelinehotels.example", "name": "Jenna Morales", "balances": { "PTO Days Remaining": 8, "Sick Days Remaining": 5 }, "details": { "Hotel": "Ridgeline Boulder", "Role": "Front Desk Agent", "Supervisor": "Rachel Evans" } }
+
+Step 2: search_policy
+  input:  {"query": "PTO carryover to next year"}
+  result: { "query": "PTO carryover to next year", "results": [ { "rank": 1, "source": "pto-policy.html", "title": "Paid Time Off (PTO) Policy", "section": "Carrying PTO into next year", "similarity": 0.571, "text": "Paid Time Off (PTO) Policy > Carrying PTO into next year\nYou can carry up to 3 unused PTO da...
+
+Step 3: save_reply
+  input:  reply_text (548 characters), needs_human_review=false
+  result: Draft saved to week-04/drafts/20261115-200149-ridgeline-hotels-01-jenna-pto.txt (not sent).
+
+Claude's final message: I've prepared the reply to Jenna, confirming her current PTO balance (8 days remaining) and explaining the carryover policy (up to 3 days roll over, with the rest paid out in January), citing pto-policy.html. The draft has been saved for review.
+
+Stopped: Claude finished and sent a reply with no tool request.
+
+======================================================================
+Draft saved to week-04/drafts/20261115-200149-ridgeline-hotels-01-jenna-pto.txt (not sent).
+To: Jenna Morales <jenna.morales@ridgelinehotels.example>
+Subject: Re: PTO question
+
+DRAFT
+Hi Jenna,
+
+Here's what I found for you:
+
+- You currently have 8 PTO days remaining for this year.
+- Carryover: You can carry up to 3 unused PTO days into the next calendar year. Any unused days above that 3-day limit are paid out at your regular rate in your first paycheck of January. (Source: pto-policy.html, "Carrying PTO into next year")
+
+So if you end the year with 8 unused days, 3 would roll over to next year and the remaining 5 would be paid out in your January paycheck.
+
+Let me know if you have any other questions!
+
+Best,
+HR Assistant
+Needs human review: false
+======================================================================
+Tool calls:    3
+Input tokens:  6,612
+Output tokens: 461
+
+Output saved to week-04/runs/ridgeline-01.txt
