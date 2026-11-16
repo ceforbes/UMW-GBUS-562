@@ -224,5 +224,9 @@ __marimo__/
 # Week 3 RAG tool: local Chroma vector database (rebuilt by ask.py --rebuild)
 week-03/chroma_db/
 
-# Week 4 HR MCP server: local Chroma vector database (rebuilt by hr_mcp_server.py --rebuild)
+# Week 4 HR MCP server: local Chroma vector databases, one subfolder per organization
+# (rebuilt by hr_mcp_server.py --org PATH --rebuild)
 week-04/chroma_db/
+
+# Week 4 --watch allowlist (lives outside the repo; never commit it)
+Agent-Allowlist.txt
