@@ -1,0 +1,47 @@
+Supplier email: week-05/brookfield-bikes/supplier-emails/03-keystone-on-schedule.eml
+From:    Brian Foley <b.foley@keystonebattery.example>
+Subject: PO-7790 - BP-48 battery packs - shipped on schedule
+
+=== Step 1: supply analyst ===
+
+>>> HANDOFF  coordinator -> analyst: supplier email 'PO-7790 - BP-48 battery packs - shipped on schedule'
+    [tokens] analyst: 2624 in, 156 out (running total 2624 in, 156 out)
+    [analyst tool 1/10] get_part({"part_id": "BP-48"})
+    [analyst tool 2/10] get_orders_for_part({"part_id": "BP-48"})
+    [tokens] analyst: 3381 in, 146 out (running total 6005 in, 302 out)
+    [analyst tool 3/10] check_coverage({"part_id": "BP-48", "arrivals": [{"qty": 150, "day": 6}]})
+    [tokens] analyst: 4081 in, 114 out (running total 10086 in, 416 out)
+
+>>> HANDOFF  analyst -> coordinator: brief for BP-48: 0 order(s) at risk, 0 option(s), 3 tool call(s)
+{
+  "part_id": "BP-48",
+  "what_changed": "PO-7790 (150 BP-48 battery packs) shipped on schedule and remains on track to arrive in 6 days, with no change to the previously planned schedule.",
+  "orders_at_risk": [],
+  "options": [],
+  "decisions_for_a_person": [],
+  "supplier_questions": []
+}
+
+=== Step 2: customer notices ===
+No orders at risk: skipping customer notices.
+
+=== Step 3: supplier reply ===
+
+>>> HANDOFF  coordinator -> supplier_writer: draft for the supplier
+    [tokens] supplier_writer: 605 in, 13 out (running total 605 in, 13 out)
+
+>>> HANDOFF  supplier_writer -> coordinator: NO REPLY NEEDED (nothing saved)
+
+============================================================
+SUMMARY
+============================================================
+Drafts saved: 0
+  - supplier BP-48: not saved (NO REPLY NEEDED)
+Drafts marked for a person: 0
+Decisions for a person: 0
+
+Tokens used per specialist
+  specialist         calls     input    output
+  analyst                3     10086       416
+  supplier_writer        1       605        13
+  total                        10691       429

@@ -1,0 +1,20 @@
+NEEDS A PERSON: no
+Reviewer: APPROVE after 0 revision(s)
+To: l.moreno@kendalltire.example
+Subject: RE: PO-7795 - TR-29 tires - two options, please choose
+
+Hi Lisa,
+
+Thank you for the update on PO-7795. To confirm our understanding:
+
+- Option 1: 160 tires ship on day 8, remaining 240 on day 22.
+- Option 2 (default if we don't respond): all 400 tires ship together on day 12.
+
+Based on our current schedule, Option 2 would leave us short 40 units on our ship day and push fulfillment back 3 days versus our ready date. Option 1 does not create this shortfall for us.
+
+Before we finalize, is there any way to move more tires into the first shipment sooner, or shorten the four-day delay under Option 2? Either would help reduce the impact on our side.
+
+We will confirm our choice within the two business days you requested.
+
+Thank you,
+Purchasing, Brookfield Bicycle Company

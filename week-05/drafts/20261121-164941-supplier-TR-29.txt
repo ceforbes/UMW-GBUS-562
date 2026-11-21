@@ -1,0 +1,17 @@
+NEEDS A PERSON: no
+Reviewer: APPROVE after 0 revision(s)
+To: l.moreno@kendalltire.example
+Subject: RE: PO-7795 - TR-29 tires - two options, please choose
+
+Hi Lisa,
+
+Thank you for the heads-up on PO-7795. As we understand it, the 400 TR-29 tires will no longer arrive as a single shipment on day 8. Under Option 1, we'd receive 160 on day 8 and the remaining 240 on day 22. Under Option 2, all 400 would arrive together on day 12.
+
+Impact: with Option 2, one of our orders would be 40 units short and 3 days late against its ready date. Option 1 does not create a shortfall for our open orders.
+
+We are not making a selection in this email. We will confirm our choice between Option 1 and Option 2 within the two business days you requested.
+
+In the meantime, is there any way to reduce the delay or shortfall further — for example, shipping more than 160 units on day 8, or pulling the day-22 batch earlier?
+
+Thank you,
+Purchasing, Brookfield Bicycle Company

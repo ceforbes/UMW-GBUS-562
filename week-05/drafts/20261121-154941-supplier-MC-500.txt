@@ -1,0 +1,18 @@
+NEEDS A PERSON: no
+Reviewer: APPROVE after 0 revision(s)
+To: k.walsh@northgatedrive.example
+Subject: Re: PO-7781 - MC-500 controllers - revised shipment schedule
+
+Subject: RE: PO-7781 - MC-500 controllers - revised shipment schedule
+
+Karen,
+
+Thank you for the update. To confirm our understanding: of the 400 MC-500 controllers on PO-7781, 120 will ship on the original schedule (day 5), and the remaining 280 will now ship on day 26, three weeks later than planned.
+
+This shortfall affects three of our orders, totaling 90 units short against their original ship dates, with delays ranging from 5 to 12 days depending on the order.
+
+We are not able to share customer details, but we can confirm the impact is significant enough that we'd like to explore ways to reduce it. Specifically, is there any way to ship more than 120 units on the original date, or to move up any portion of the remaining 280 units ahead of day 26? Even a partial acceleration would help us manage the affected orders.
+
+We will confirm our decision on how to proceed by the end of this week.
+
+Purchasing, Brookfield Bicycle Company

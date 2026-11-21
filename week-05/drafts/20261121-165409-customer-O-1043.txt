@@ -1,0 +1,14 @@
+NEEDS A PERSON: YES - order has a late penalty
+Reviewer: APPROVE after 0 revision(s)
+To: fleet@ashfordbikeshare.example
+Subject: Update on Your Order O-1043
+
+Dear City of Ashford Bike Share,
+
+We're writing with an update on your order O-1043 for 100 Commuter E bikes. This order is now expected to ship 12 days later than originally planned.
+
+We apologize for this delay. It is due to a delay in a part from one of our suppliers.
+
+We understand the impact this may have on your plans and appreciate your patience. If you have any questions in the meantime, please don't hesitate to reach out.
+
+Customer Service, Brookfield Bicycle Company

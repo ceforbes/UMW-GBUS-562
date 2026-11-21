@@ -1,0 +1,4 @@
+# Week 5 supply MCP server (week-05/supply_mcp_server.py)
+# Install into the repo's virtual environment:
+#   .venv/bin/python -m pip install -r week-05/requirements.txt
+mcp==2.3.0
