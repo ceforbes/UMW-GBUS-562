@@ -1,7 +1,12 @@
-"""Specialists shared by Brookfield Bicycle Company's coordinators (week 5).
+"""Specialists shared by the supplier-response coordinators (week 5).
+
+The team works for any company folder laid out like week-05/brookfield-bikes
+(the default) or week-05/copperline-coffee: five CSV files, supplier-emails/
+and prompts/ (see company_data.py). Coordinators call set_org(PATH) to pick the
+company; its CSV column names are worked out from each header row.
 
 Four specialists, each a Claude model (claude-sonnet-5) whose system prompt is
-read from week-05/brookfield-bikes/prompts/ on every run, so prompt edits take
+read from the company's prompts/ folder on every run, so prompt edits take
 effect without a restart:
 
   run_analyst(email)                   an agent with the tools of
@@ -17,16 +22,21 @@ effect without a restart:
 Review step (what coordinators normally call for drafts):
 
   reviewed_supplier_reply(email, brief)
-  reviewed_customer_notice(order)
+  reviewed_customer_notice(order, pending_choice=False)
 
   Each runs the writer, then the reviewer, revising at most 2 times. Then code
   checks that no customer name is in a supplier draft and no supplier name is
-  in a customer draft. The draft is saved in week-05/drafts/ and marked for a
-  person if the reviewer never approved it, a name check failed, or (for a
-  customer notice) its order has a late penalty.
+  in a customer draft. The draft is saved in week-05/drafts/<company folder>/
+  and marked for a person if the reviewer never approved it, a name check
+  failed, or (for a customer notice) its order has a late penalty or depends
+  on a choice nobody has made yet (pending_choice=True, used when the email
+  offers options).
 
 Every handoff between specialists is printed, along with the tokens each model
-call used. print_token_report() prints the totals per specialist.
+call used. The analyst's brief is printed in full, and after each review step
+the final draft is printed once, between a "FINAL DRAFT TO SUPPLIER" (or "FINAL
+DRAFT TO CUSTOMER <order ID>") line and a "Marked for a person: yes/no" line.
+print_token_report() prints the totals per specialist.
 
 API key: the ANTHROPIC_API_KEY environment variable if set, otherwise
 API-Key.txt in the folder above the repository. The key is never written
@@ -34,12 +44,13 @@ anywhere.
 
 Quick test (from the top of the repository):
   .venv/bin/python week-05/specialists.py week-05/brookfield-bikes/supplier-emails/01-northgate-controller-delay.eml
+  .venv/bin/python week-05/specialists.py --org week-05/copperline-coffee week-05/copperline-coffee/supplier-emails/01-danforth-pump-delay.eml
 """
 
 from __future__ import annotations
 
+import argparse
 import asyncio
-import csv
 import json
 import os
 import re
@@ -54,11 +65,14 @@ import anthropic
 from mcp import ClientSession
 from mcp.client.stdio import StdioServerParameters, stdio_client
 
+import company_data
+from company_data import DataError
+
 HERE = Path(__file__).resolve().parent              # week-05/
 REPO = HERE.parent
-COMPANY = HERE / "brookfield-bikes"
-PROMPTS = COMPANY / "prompts"
-DRAFTS = HERE / "drafts"
+ORG = company_data.Org(company_data.DEFAULT_ORG)    # changed by set_org()
+PROMPTS = ORG.path / "prompts"
+DRAFTS = HERE / "drafts" / ORG.name
 SERVER_SCRIPT = HERE / "supply_mcp_server.py"
 KEY_FILE = REPO.parent / "API-Key.txt"
 
@@ -70,8 +84,21 @@ REDACTED = "[customer]"
 
 
 # --------------------------------------------------------------------------
-# Setup: API key, prompts, company data
+# Setup: company, API key, prompts, company data
 # --------------------------------------------------------------------------
+
+def set_org(value: str | None) -> company_data.Org:
+    """Point the team at a company folder (a path, or a folder name under week-05/).
+
+    None means the default, week-05/brookfield-bikes. Raises DataError if the
+    folder is missing a file or a header row can't be matched.
+    """
+    global ORG, PROMPTS, DRAFTS
+    ORG = company_data.resolve_org(value)
+    PROMPTS = ORG.path / "prompts"
+    DRAFTS = HERE / "drafts" / ORG.name
+    return ORG
+
 
 def load_api_key() -> str:
     key = os.environ.get("ANTHROPIC_API_KEY", "").strip()
@@ -100,9 +127,8 @@ def load_prompt(name: str) -> str:
 
 
 def csv_rows(filename: str) -> list[dict[str, str]]:
-    with (COMPANY / filename).open(newline="", encoding="utf-8-sig") as f:
-        return [{k.strip(): (v or "").strip() for k, v in row.items()}
-                for row in csv.DictReader(f)]
+    """Rows keyed by field name (see company_data.FIELDS), whatever the columns are called."""
+    return ORG.rows(filename)
 
 
 def customer_names() -> list[str]:
@@ -211,8 +237,21 @@ BRIEF_SCHEMA = {
             "properties": {
                 "name": {"type": "string"},
                 "order_ids_at_risk": {"type": "array", "items": {"type": "string"}},
+                # Each at-risk order's numbers under this option, from check_coverage,
+                # so the supplier writer can compare options without seeing
+                # decisions_for_a_person (which is kept from the supplier side).
+                "order_impacts": {"type": "array", "items": {
+                    "type": "object",
+                    "properties": {
+                        "order_id": {"type": "string"},
+                        "units_short": {"type": "integer"},
+                        "days_late": {"anyOf": [{"type": "integer"}, {"type": "null"}]},
+                    },
+                    "required": ["order_id", "units_short", "days_late"],
+                    "additionalProperties": False,
+                }},
             },
-            "required": ["name", "order_ids_at_risk"],
+            "required": ["name", "order_ids_at_risk", "order_impacts"],
             "additionalProperties": False,
         }},
         "decisions_for_a_person": {"type": "array", "items": {"type": "string"}},
@@ -239,7 +278,7 @@ async def run_analyst_async(email: str) -> dict:
     handoff("coordinator", "analyst", f"supplier email {email_header(email, 'Subject')!r}")
     system = load_prompt("analyst")
     server = StdioServerParameters(command=sys.executable,
-                                   args=[str(SERVER_SCRIPT), "--company", str(COMPANY)],
+                                   args=[str(SERVER_SCRIPT), "--org", str(ORG.path)],
                                    cwd=str(REPO))
     async with stdio_client(server) as (read, write):
         async with ClientSession(read, write) as session:
@@ -297,6 +336,8 @@ async def run_analyst_async(email: str) -> dict:
     handoff("analyst", "coordinator",
             f"brief for {brief['part_id']}: {len(brief['orders_at_risk'])} order(s) at risk, "
             f"{len(brief['options'])} option(s), {calls_used} tool call(s)")
+    print("\nANALYST'S BRIEF")
+    print(json.dumps(brief, indent=2), flush=True)
     return brief
 
 
@@ -316,10 +357,17 @@ def remove_customer_names(text: str) -> str:
 
 
 def supplier_safe_brief(brief: dict) -> dict:
-    """The brief without the customer field, with any leftover names redacted."""
+    """The brief as the supplier side may see it, with any leftover names redacted.
+
+    Each order's customer and late_penalty fields are removed, and so is
+    decisions_for_a_person: it is internal and often names penalty orders.
+    Telling a supplier which orders carry penalties weakens the company's hand.
+    """
     safe = json.loads(json.dumps(brief))
+    safe.pop("decisions_for_a_person", None)
     for order in safe.get("orders_at_risk", []):
         order.pop("customer", None)
+        order.pop("late_penalty", None)
     return json.loads(remove_customer_names(json.dumps(safe)))
 
 
@@ -343,13 +391,13 @@ async def write_supplier_reply_async(email: str, brief: dict, previous: str | No
 def order_facts(order: dict) -> dict:
     """The facts one customer notice may use: that order only, no penalty or contact."""
     row = next((r for r in csv_rows("orders.csv") if r["order_id"] == order["order_id"]), {})
-    ship_day = order.get("ship_day", row.get("ship_in_days"))
+    ship_day = order.get("ship_day", row.get("ship_day"))
     ready_day = order.get("ready_day")
     facts = {
         "order_id": order["order_id"],
         "customer": order.get("customer") or row.get("customer"),
-        "model": order.get("model") or row.get("model"),
-        "bikes": int(order.get("bikes") or row.get("qty") or 0),
+        "product": order.get("product") or row.get("product"),
+        "quantity": int(order.get("quantity") or row.get("qty") or 0),
         "planned_ship_day": int(ship_day),
         "expected_ship_day": ready_day,
         "days_late": (None if ready_day is None else int(ready_day) - int(ship_day)),
@@ -418,7 +466,7 @@ def save_draft(filename: str, to: str, subject: str, draft: str, verdict: dict,
     first, _, rest = draft.strip().partition("\n")
     if first.lower().startswith("subject:"):        # the writer wrote its own subject
         subject, draft = first.split(":", 1)[1].strip(), rest.strip()
-    DRAFTS.mkdir(exist_ok=True)
+    DRAFTS.mkdir(parents=True, exist_ok=True)
     stamp = datetime.now().strftime("%Y%m%d-%H%M%S")
     path = DRAFTS / f"{stamp}-{filename}.txt"
     lines = [
@@ -446,6 +494,7 @@ async def reviewed_supplier_reply_async(email: str, brief: dict) -> dict:
         "supplier", "supplier_writer", write, facts)
     if draft.strip().upper() == "NO REPLY NEEDED":
         handoff("supplier_writer", "coordinator", "NO REPLY NEEDED (nothing saved)")
+        print_final_draft("FINAL DRAFT TO SUPPLIER", draft, False)
         return {"draft": draft, "path": None, "needs_person": False, "reasons": []}
 
     reasons = []
@@ -461,10 +510,13 @@ async def reviewed_supplier_reply_async(email: str, brief: dict) -> dict:
                       draft, verdict, revisions, reasons)
     handoff("review step", "coordinator", f"supplier draft saved to {path.relative_to(REPO)}"
             f"{' - NEEDS A PERSON' if reasons else ''}")
+    print_final_draft("FINAL DRAFT TO SUPPLIER", draft, bool(reasons))
     return {"draft": draft, "path": path, "needs_person": bool(reasons), "reasons": reasons}
 
 
-async def reviewed_customer_notice_async(order: dict) -> dict:
+async def reviewed_customer_notice_async(order: dict, pending_choice: bool = False) -> dict:
+    """pending_choice: the email offers options and none is chosen yet, so whether
+    this order is late at all depends on that choice; the notice is marked for a person."""
     facts = order_facts(order)
 
     async def write(previous, feedback):
@@ -482,20 +534,29 @@ async def reviewed_customer_notice_async(order: dict) -> dict:
     row = next((r for r in csv_rows("orders.csv") if r["order_id"] == order["order_id"]), {})
     if is_late_penalty(order.get("late_penalty", row.get("late_penalty", ""))):
         reasons.append("order has a late penalty")
+    if pending_choice:
+        reasons.append("depends on which supplier option is chosen")
     path = save_draft(f"customer-{order['order_id']}", row.get("contact_email", ""),
                       f"Your order {order['order_id']} - updated ship date",
                       draft, verdict, revisions, reasons)
     handoff("review step", "coordinator", f"customer draft saved to {path.relative_to(REPO)}"
             f"{' - NEEDS A PERSON' if reasons else ''}")
+    print_final_draft(f"FINAL DRAFT TO CUSTOMER {order['order_id']}", draft, bool(reasons))
     return {"draft": draft, "path": path, "needs_person": bool(reasons), "reasons": reasons}
+
+
+def print_final_draft(heading: str, draft: str, needs_person: bool) -> None:
+    print(f"\n{heading}")
+    print(draft.strip())
+    print(f"Marked for a person: {'yes' if needs_person else 'no'}", flush=True)
 
 
 def reviewed_supplier_reply(email: str, brief: dict) -> dict:
     return asyncio.run(reviewed_supplier_reply_async(email, brief))
 
 
-def reviewed_customer_notice(order: dict) -> dict:
-    return asyncio.run(reviewed_customer_notice_async(order))
+def reviewed_customer_notice(order: dict, pending_choice: bool = False) -> dict:
+    return asyncio.run(reviewed_customer_notice_async(order, pending_choice))
 
 
 # --------------------------------------------------------------------------
@@ -505,14 +566,21 @@ def reviewed_customer_notice(order: dict) -> dict:
 async def _demo(path: str) -> None:
     email = read_email(path)
     brief = await run_analyst_async(email)
-    print(json.dumps(brief, indent=2))
     await reviewed_supplier_reply_async(email, brief)
     for order in brief["orders_at_risk"]:
-        await reviewed_customer_notice_async(order)
+        await reviewed_customer_notice_async(order, bool(brief["options"]))
     print_token_report()
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
-        sys.exit("usage: specialists.py SUPPLIER_EMAIL.eml")
-    asyncio.run(_demo(sys.argv[1]))
+    parser = argparse.ArgumentParser(description="Quick test of the specialists on one email.")
+    parser.add_argument("email", metavar="SUPPLIER_EMAIL.eml")
+    parser.add_argument("--org", metavar="PATH",
+                        help="company folder, as a path or a folder name under week-05/ "
+                             "(default: week-05/brookfield-bikes)")
+    cli = parser.parse_args()
+    try:
+        set_org(cli.org)
+    except DataError as exc:
+        parser.error(str(exc))
+    asyncio.run(_demo(cli.email))

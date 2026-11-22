@@ -1,19 +1,26 @@
-"""Fixed-order pipeline for one Brookfield supplier email (week 5).
+"""Fixed-order pipeline for one supplier email to any company (week 5).
 
 Runs the specialists from specialists.py in this order:
   1. the supply analyst
-  2. a customer notice for each order at risk (skipped if there are none)
+  2. a customer notice for each order at risk (skipped if there are none);
+     if the email offers options, each notice is marked for a person, since
+     which orders are late depends on the option a person chooses
   3. a reply to the supplier
 Every draft goes through the review step (writer -> reviewer, at most 2
-revisions -> name checks) and is saved in week-05/drafts/. The run ends with a
-summary: drafts saved, drafts marked for a person, decisions for a person, and
-total tokens.
+revisions -> name checks) and is saved in week-05/drafts/<company folder>/.
+The analyst's brief is printed in full, and each final draft once, between
+"FINAL DRAFT TO ..." and "Marked for a person: yes/no" lines. The run ends with
+a summary: drafts saved, drafts marked for a person, decisions for a person,
+and total tokens.
 
 Usage (from the top of the repository)
   .venv/bin/python week-05/pipeline.py --email week-05/brookfield-bikes/supplier-emails/01-northgate-controller-delay.eml
+  .venv/bin/python week-05/pipeline.py --org week-05/copperline-coffee --email week-05/copperline-coffee/supplier-emails/01-danforth-pump-delay.eml
   .venv/bin/python week-05/pipeline.py --email EMAIL.eml --save run.txt
 
---save FILE also writes everything printed to FILE (UTF-8).
+--org PATH names the company folder (a path, or a folder name under week-05/);
+without it, week-05/brookfield-bikes is used. --save FILE also writes
+everything printed to FILE (UTF-8).
 """
 
 from __future__ import annotations
@@ -54,23 +61,34 @@ def shown(path: Path | None) -> str:
         return str(path)
 
 
-async def run(email_path: Path) -> None:
-    email = sp.read_email(email_path)
+def print_header(email_path: Path, email: str) -> None:
+    """Company, the columns found in its CSV files, and the email's sender and subject."""
+    print(f"Company: {shown(sp.ORG.path)}")
+    print("Columns found from the header rows:")
+    print(sp.ORG.column_report())
     print(f"Supplier email: {shown(email_path.resolve())}")
     print(f"From:    {sp.email_header(email, 'From')}")
     print(f"Subject: {sp.email_header(email, 'Subject')}")
 
+
+async def run(email_path: Path) -> None:
+    email = sp.read_email(email_path)
+    print_header(email_path, email)
+
     print("\n=== Step 1: supply analyst ===")
     brief = await sp.run_analyst_async(email)
-    print(json.dumps(brief, indent=2))
 
     results = []
     print("\n=== Step 2: customer notices ===")
     if not brief["orders_at_risk"]:
         print("No orders at risk: skipping customer notices.")
+    pending_choice = bool(brief["options"])
+    if pending_choice and brief["orders_at_risk"]:
+        print("The email offers options: each notice is marked for a person until one "
+              "is chosen.")
     for order in brief["orders_at_risk"]:
         results.append(("customer " + order["order_id"],
-                        await sp.reviewed_customer_notice_async(order)))
+                        await sp.reviewed_customer_notice_async(order, pending_choice)))
 
     print("\n=== Step 3: supplier reply ===")
     results.append(("supplier " + brief["part_id"],
@@ -100,17 +118,26 @@ def print_summary(results: list[tuple[str, dict]], decisions: list[str]) -> None
 
 
 def main() -> None:
-    run_cli("Run the Brookfield specialists in a fixed order on one supplier email.", run)
+    run_cli("Run the specialists in a fixed order on one supplier email.", run)
 
 
 def run_cli(description: str, run_email) -> None:
-    """--email / --save handling shared with orchestrator.py."""
+    """--org / --email / --save handling shared with orchestrator.py."""
     parser = argparse.ArgumentParser(description=description)
+    parser.add_argument("--org", metavar="PATH",
+                        help="company folder with the CSV files, supplier-emails/ and "
+                             "prompts/, as a path or a folder name under week-05/ "
+                             "(default: week-05/brookfield-bikes)")
     parser.add_argument("--email", required=True, metavar="PATH",
                         help="path of one supplier email (.eml)")
     parser.add_argument("--save", metavar="FILE",
                         help="also write everything printed to FILE (UTF-8)")
     args = parser.parse_args()
+
+    try:
+        sp.set_org(args.org)
+    except sp.DataError as exc:
+        parser.error(str(exc))
 
     email_path = Path(args.email).expanduser()
     if not email_path.is_file():
@@ -139,7 +166,7 @@ def run_cli(description: str, run_email) -> None:
         print(f"\nStopped: the Claude API returned an error ({exc.status_code}).")
     except anthropic.APIConnectionError:
         print("\nStopped: could not connect to the Claude API.")
-    except (RuntimeError, json.JSONDecodeError) as exc:
+    except (RuntimeError, json.JSONDecodeError, sp.DataError) as exc:
         print(f"\nStopped: {exc}")
     finally:
         if save_file:

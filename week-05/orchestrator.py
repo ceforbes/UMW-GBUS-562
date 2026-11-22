@@ -1,18 +1,21 @@
-"""Orchestrator for one Brookfield supplier email (week 5): Claude picks the specialists.
+"""Orchestrator for one supplier email to any company (week 5): Claude picks the specialists.
 
-An agent (claude-sonnet-5) with the system prompt in
-week-05/brookfield-bikes/prompts/orchestrator.txt gets four tools:
+An agent (claude-sonnet-5) with the system prompt in the company folder's
+prompts/orchestrator.txt (default week-05/brookfield-bikes) gets four tools:
   run_supply_analyst      runs the supply analyst on the email (specialists.py)
   draft_supplier_reply    supplier reply from the analyst's brief, through the review step
   draft_customer_notice   notice for one order the analyst found at risk, through the
                           review step
   finish                  a summary for a person, and whether a person must decide
 
-It stops after 10 tool calls. Each choice it makes is printed, and the run ends
-with the same summary as pipeline.py.
+It stops after 10 tool calls. Each choice it makes is printed, along with the
+analyst's brief in full and each final draft (as in pipeline.py), and the run
+ends with the same summary as pipeline.py. Drafts go to
+week-05/drafts/<company folder>/.
 
 Usage (from the top of the repository)
   .venv/bin/python week-05/orchestrator.py --email week-05/brookfield-bikes/supplier-emails/02-kendall-tire-options.eml
+  .venv/bin/python week-05/orchestrator.py --org week-05/copperline-coffee --email week-05/copperline-coffee/supplier-emails/01-danforth-pump-delay.eml
   .venv/bin/python week-05/orchestrator.py --email EMAIL.eml --save run.txt
 """
 
@@ -22,7 +25,7 @@ import json
 from pathlib import Path
 
 import specialists as sp
-from pipeline import print_summary, run_cli, shown
+from pipeline import print_header, print_summary, run_cli, shown
 
 MAX_TOOL_CALLS = 10
 
@@ -48,19 +51,21 @@ TOOLS = [
         "name": "draft_customer_notice",
         "description": ("Draft a notice to the customer of one order the analyst listed in "
                         "orders_at_risk. The draft is reviewed (at most 2 revisions), "
-                        "checked for supplier names, and saved for a person. Returns where "
+                        "checked for supplier names, and saved for a person. If the email "
+                        "offers options, the notice is marked for a person, since whether "
+                        "the order is late depends on the option chosen. Returns where "
                         "it was saved and whether it is marked for a person."),
         "input_schema": {
             "type": "object",
             "properties": {"order_id": {"type": "string",
-                                        "description": "an order ID from orders_at_risk, e.g. O-1043"}},
+                                        "description": "an order ID from orders_at_risk"}},
             "required": ["order_id"],
             "additionalProperties": False,
         },
     },
     {
         "name": "finish",
-        "description": ("End the job. Give a short summary for Brookfield's purchasing manager "
+        "description": ("End the job. Give a short summary for the company's purchasing manager "
                         "and say whether a person must make a decision."),
         "input_schema": {
             "type": "object",
@@ -85,9 +90,7 @@ def draft_result(r: dict) -> str:
 
 async def run(email_path: Path) -> None:
     email = sp.read_email(email_path)
-    print(f"Supplier email: {shown(email_path.resolve())}")
-    print(f"From:    {sp.email_header(email, 'From')}")
-    print(f"Subject: {sp.email_header(email, 'Subject')}")
+    print_header(email_path, email)
 
     brief: dict | None = None
     results: list[tuple[str, dict]] = []
@@ -120,7 +123,7 @@ async def run(email_path: Path) -> None:
                 return f"{order_id or '(empty)'} is not in orders_at_risk ({listed}).", True
             if order_id in drafted:
                 return f"A notice for {order_id} was already drafted and saved.", True
-            r = await sp.reviewed_customer_notice_async(order)
+            r = await sp.reviewed_customer_notice_async(order, bool(brief["options"]))
             drafted.add(order_id)
             results.append((f"customer {order['order_id']}", r))
             return draft_result(r), False
@@ -180,4 +183,4 @@ async def run(email_path: Path) -> None:
 
 
 if __name__ == "__main__":
-    run_cli("Let Claude choose which Brookfield specialists to run on one supplier email.", run)
+    run_cli("Let Claude choose which specialists to run on one supplier email.", run)

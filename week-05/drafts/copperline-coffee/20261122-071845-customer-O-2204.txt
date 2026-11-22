@@ -1,0 +1,16 @@
+NEEDS A PERSON: no
+Reviewer: APPROVE after 0 revision(s)
+To: owner@kettleandcrumb.example
+Subject: Update on Your Order O-2204
+
+Dear Kettle & Crumb Bakery,
+
+We're writing about your order O-2204 for 10 Cafe Duo units. We're sorry to let you know this order will now ship 4 days later than originally planned.
+
+The delay is due to a delay in a part from one of our suppliers. We understand timing matters for your business and regret the inconvenience this causes.
+
+We will keep you updated on the order's progress and notify you as soon as it ships.
+
+Thank you for your patience and understanding.
+
+Customer Service, Copperline Coffee Machines

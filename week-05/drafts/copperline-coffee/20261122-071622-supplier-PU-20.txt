@@ -1,0 +1,21 @@
+NEEDS A PERSON: no
+Reviewer: APPROVE after 0 revision(s)
+To: d.kessler@danforthpump.example
+Subject: RE: PO-5512 - PU-20 pumps - partial shipment
+
+Hello Diane,
+
+Thank you for the update. To confirm our understanding: of the 200 PU-20 pumps on PO-5512, 40 will arrive on the scheduled date, and the remaining 160 will follow 15 days later than originally planned.
+
+This shortfall affects three of our customer orders, totaling 55 units:
+- One order short 10 units, needed 7 days before the delayed pumps arrive
+- One order short 20 units, needed 4 days before the delayed pumps arrive
+- One order short 25 units, needed 2 days before the delayed pumps arrive
+
+We're not able to share customer names or order details, as that's internal information. But I can confirm the delay affects 55 units across three separate orders, with the gap ranging from 2 to 7 days.
+
+Is there any way to expedite even a portion of the 160 units sooner, or split the remaining shipment so the earliest-needed units arrive first? Either would help us reduce the impact.
+
+Please let us know what's possible on your end.
+
+Purchasing, Copperline Coffee Machines

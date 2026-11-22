@@ -1,0 +1,197 @@
+Company: week-05/copperline-coffee
+Columns found from the header rows:
+  bill-of-materials.csv: product = product, parts per unit = per_unit
+  orders.csv: product = product, quantity = units, ship day = ship_by_day
+Supplier email: week-05/copperline-coffee/supplier-emails/02-marlow-boiler-options.eml
+From:    Victor Lindqvist <v.lindqvist@marlowmetal.example>
+Subject: PO-5520 - BL-12 boilers - please choose a shipping option
+
+=== Orchestrator ===
+    [tokens] orchestrator: 1526 in, 74 out (running total 1526 in, 74 out)
+    orchestrator says: This email affects order timing and requires a decision between shipping options, so I'll start with the supply analyst to assess impact on customer orders.
+
+*** CHOICE 1/10: run_supply_analyst()
+
+>>> HANDOFF  coordinator -> analyst: supplier email 'PO-5520 - BL-12 boilers - please choose a shipping option'
+    [tokens] analyst: 3010 in, 150 out (running total 3010 in, 150 out)
+    [analyst tool 1/10] get_part({"part_id": "BL-12"})
+    [analyst tool 2/10] get_orders_for_part({"part_id": "BL-12"})
+    [tokens] analyst: 4216 in, 502 out (running total 7226 in, 652 out)
+    [analyst tool 3/10] check_coverage({"part_id": "BL-12", "arrivals": [{"qty": 80, "day": 7}, {"qty": 120, "day": 21}]})
+    [analyst tool 4/10] check_coverage({"part_id": "BL-12", "arrivals": [{"qty": 200, "day": 13}]})
+    [tokens] analyst: 6878 in, 1233 out (running total 14104 in, 1885 out)
+
+>>> HANDOFF  analyst -> coordinator: brief for BL-12: 2 order(s) at risk, 2 option(s), 4 tool call(s)
+
+ANALYST'S BRIEF
+{
+  "part_id": "BL-12",
+  "what_changed": "PO-5520's 200 boilers, originally scheduled to arrive in 7 days, will now be split (80 in 7 days, 120 in 21 days) or arrive all together in 13 days, per the supplier's two proposed options.",
+  "orders_at_risk": [
+    {
+      "order_id": "O-2205",
+      "customer": "Tall Pines Coffee House",
+      "units_short": 5,
+      "ship_day": 17,
+      "ready_day": 21,
+      "late_penalty": true
+    },
+    {
+      "order_id": "O-2203",
+      "customer": "Elm State University Dining",
+      "units_short": 40,
+      "ship_day": 12,
+      "ready_day": 13,
+      "late_penalty": true
+    }
+  ],
+  "options": [
+    {
+      "name": "Option A: 80 on day 7, 120 on day 21",
+      "order_ids_at_risk": [
+        "O-2205"
+      ],
+      "order_impacts": [
+        {
+          "order_id": "O-2205",
+          "units_short": 5,
+          "days_late": 4
+        }
+      ]
+    },
+    {
+      "name": "Option B: all 200 on day 13",
+      "order_ids_at_risk": [
+        "O-2203"
+      ],
+      "order_impacts": [
+        {
+          "order_id": "O-2203",
+          "units_short": 40,
+          "days_late": 1
+        }
+      ]
+    }
+  ],
+  "decisions_for_a_person": [
+    "Choose between Option A (split shipment, risks delaying order O-2205 by 4 days, which carries a late penalty) and Option B (single late shipment, risks delaying order O-2203 by 1 day, which also carries a late penalty).",
+    "Respond to Marlow Metalworks within three business days, or Option B will be applied by default."
+  ],
+  "supplier_questions": [
+    "Which shipping option would you like us to use: Option A (split shipment) or Option B (single delayed shipment)?"
+  ]
+}
+    [tokens] orchestrator: 2171 in, 219 out (running total 3697 in, 293 out)
+    orchestrator says: This requires a person to choose between two options, each risking a different customer order with late penalties. I'll draft the supplier reply (flagging that a decision is pending) and customer notices for both at-risk orders, since the outcome depends on which option is chosen.
+
+*** CHOICE 2/10: draft_supplier_reply()
+
+>>> HANDOFF  coordinator -> supplier_writer: draft for the supplier
+    [tokens] supplier_writer: 1130 in, 274 out (running total 1130 in, 274 out)
+
+>>> HANDOFF  supplier_writer -> reviewer: draft for the supplier (revision 0)
+    [tokens] reviewer: 1446 in, 322 out (running total 1446 in, 322 out)
+    reviewer: APPROVE
+
+>>> HANDOFF  review step -> coordinator: supplier draft saved to week-05/drafts/copperline-coffee/20261122-074959-supplier-BL-12.txt
+
+FINAL DRAFT TO SUPPLIER
+Subject: RE: PO-5520 - BL-12 boilers - please choose a shipping option
+
+Hi Victor,
+
+Thanks for the heads-up and for working through options on PO-5520.
+
+As we understand it:
+- Option A: 80 boilers on the original schedule, remaining 120 two weeks later. This would leave one of our orders short by 5 units for 4 days.
+- Option B: all 200 boilers together, 6 days after the scheduled date. This would leave one of our orders short by 40 units for 1 day.
+
+We'll confirm which option we'd like within your three-business-day window.
+
+In the meantime, is there any way to bring forward partial quantities sooner on either option - even a smaller early shipment would help reduce the delay on our end. Let us know what's possible.
+
+Regards,
+Purchasing, Copperline Coffee Machines
+Marked for a person: no
+
+*** CHOICE 3/10: draft_customer_notice(order_id='O-2205')
+
+>>> HANDOFF  coordinator -> customer_writer: draft for the customer
+    [tokens] customer_writer: 402 in, 182 out (running total 402 in, 182 out)
+
+>>> HANDOFF  customer_writer -> reviewer: draft for the customer (revision 0)
+    [tokens] reviewer: 610 in, 236 out (running total 2056 in, 558 out)
+    reviewer: APPROVE
+
+>>> HANDOFF  review step -> coordinator: customer draft saved to week-05/drafts/copperline-coffee/20261122-075004-customer-O-2205.txt - NEEDS A PERSON
+
+FINAL DRAFT TO CUSTOMER O-2205
+Subject: Update on Your Order O-2205
+
+Dear Tall Pines Coffee House,
+
+We're writing to let you know about a delay with your order, O-2205, for 25 units of the Cafe One. The order is now expected to ship 4 days later than originally planned.
+
+We're sorry for the inconvenience this causes. The delay is due to a delay in a part from one of our suppliers.
+
+We'll keep you informed if there are any further updates on your order's timeline.
+
+Thank you for your patience and understanding.
+
+Customer Service, Copperline Coffee Machines
+Marked for a person: yes
+
+*** CHOICE 4/10: draft_customer_notice(order_id='O-2203')
+
+>>> HANDOFF  coordinator -> customer_writer: draft for the customer
+    [tokens] customer_writer: 399 in, 164 out (running total 801 in, 346 out)
+
+>>> HANDOFF  customer_writer -> reviewer: draft for the customer (revision 0)
+    [tokens] reviewer: 589 in, 178 out (running total 2645 in, 736 out)
+    reviewer: APPROVE
+
+>>> HANDOFF  review step -> coordinator: customer draft saved to week-05/drafts/copperline-coffee/20261122-075008-customer-O-2203.txt - NEEDS A PERSON
+
+FINAL DRAFT TO CUSTOMER O-2203
+Subject: Update on Your Order O-2203
+
+Dear Elm State University Dining,
+
+We want to let you know that your order (O-2203) for 50 units of the Cafe One will now ship 1 day later than originally planned.
+
+We apologize for this delay. It was caused by a delay in a part from one of our suppliers.
+
+We understand timing matters for your operations and appreciate your patience. If you have any questions about your order, please don't hesitate to reach out.
+
+Customer Service, Copperline Coffee Machines
+Marked for a person: yes
+    [tokens] orchestrator: 3421 in, 369 out (running total 7118 in, 662 out)
+
+*** CHOICE 5/10: finish(summary="Marlow Metalworks reported a capacity shortfall on PO-5520 (200 BL-12 boilers) and offered two shipping options: (A) 80 now / 120 two weeks later, or (B) all 200 together, 6 days late. Each option risks a different customer order incurring a late penalty: Option A delays order O-2205 (Tall Pines Coffee House, 4 days late), Option B delays order O-2203 (Elm State University Dining, 1 day late). If no reply is sent within 3 business days, the supplier defaults to Option B. I've drafted: (1) a reply to the supplier acknowledging the options and asking if partial early shipment is possible, and (2) customer notices for both potentially affected orders (O-2205 and O-2203), all saved for review. A person must choose between Option A and B before the supplier's deadline, and only the relevant customer notice should be sent once that decision is made.", person_must_decide=True)
+
+=== Orchestrator's summary for a person ===
+Marlow Metalworks reported a capacity shortfall on PO-5520 (200 BL-12 boilers) and offered two shipping options: (A) 80 now / 120 two weeks later, or (B) all 200 together, 6 days late. Each option risks a different customer order incurring a late penalty: Option A delays order O-2205 (Tall Pines Coffee House, 4 days late), Option B delays order O-2203 (Elm State University Dining, 1 day late). If no reply is sent within 3 business days, the supplier defaults to Option B. I've drafted: (1) a reply to the supplier acknowledging the options and asking if partial early shipment is possible, and (2) customer notices for both potentially affected orders (O-2205 and O-2203), all saved for review. A person must choose between Option A and B before the supplier's deadline, and only the relevant customer notice should be sent once that decision is made.
+A person must make a decision: YES
+
+============================================================
+SUMMARY
+============================================================
+Drafts saved: 3
+  - supplier BL-12: week-05/drafts/copperline-coffee/20261122-074959-supplier-BL-12.txt
+  - customer O-2205: week-05/drafts/copperline-coffee/20261122-075004-customer-O-2205.txt
+  - customer O-2203: week-05/drafts/copperline-coffee/20261122-075008-customer-O-2203.txt
+Drafts marked for a person: 2
+  - customer O-2205: order has a late penalty; depends on which supplier option is chosen
+  - customer O-2203: order has a late penalty; depends on which supplier option is chosen
+Decisions for a person: 2
+  - Choose between Option A (split shipment, risks delaying order O-2205 by 4 days, which carries a late penalty) and Option B (single late shipment, risks delaying order O-2203 by 1 day, which also carries a late penalty).
+  - Respond to Marlow Metalworks within three business days, or Option B will be applied by default.
+
+Tokens used per specialist
+  specialist         calls     input    output
+  orchestrator           3      7118       662
+  analyst                3     14104      1885
+  supplier_writer        1      1130       274
+  reviewer               3      2645       736
+  customer_writer        2       801       346
+  total                        25798      3903

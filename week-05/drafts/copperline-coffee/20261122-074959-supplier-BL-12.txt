@@ -1,0 +1,19 @@
+NEEDS A PERSON: no
+Reviewer: APPROVE after 0 revision(s)
+To: v.lindqvist@marlowmetal.example
+Subject: RE: PO-5520 - BL-12 boilers - please choose a shipping option
+
+Hi Victor,
+
+Thanks for the heads-up and for working through options on PO-5520.
+
+As we understand it:
+- Option A: 80 boilers on the original schedule, remaining 120 two weeks later. This would leave one of our orders short by 5 units for 4 days.
+- Option B: all 200 boilers together, 6 days after the scheduled date. This would leave one of our orders short by 40 units for 1 day.
+
+We'll confirm which option we'd like within your three-business-day window.
+
+In the meantime, is there any way to bring forward partial quantities sooner on either option - even a smaller early shipment would help reduce the delay on our end. Let us know what's possible.
+
+Regards,
+Purchasing, Copperline Coffee Machines

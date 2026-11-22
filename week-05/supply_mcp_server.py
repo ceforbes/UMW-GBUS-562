@@ -1,18 +1,19 @@
-"""Supply tools for one bicycle maker, served over MCP (Model Context Protocol).
+"""Supply tools for one manufacturer, served over MCP (Model Context Protocol).
 
-Company folder (--company PATH; default week-05/brookfield-bikes)
-  parts.csv              part_id, description, on_hand, supplier
-  inbound.csv            po_number, part_id, supplier, qty, arrives_in_days
-  bill-of-materials.csv  model, part_id, qty_per_bike
-  orders.csv             order_id, customer, contact_email, model, qty,
-                         ship_in_days, late_penalty
+Company folder (--org PATH or a folder name under week-05/; default week-05/brookfield-bikes)
+  parts.csv              part ID, description, stock on hand, supplier
+  inbound.csv            PO number, part ID, supplier, quantity, days until it arrives
+  bill-of-materials.csv  product, part ID, parts per unit of the product
+  orders.csv             order ID, customer, product, quantity, ship day, late penalty
   (suppliers.csv, supplier-emails/ and prompts/ are used by the agents, not here.)
+  Column names differ between companies; company_data.py works out from each
+  header row which column holds which field.
 
 Tools (all read-only; days are counted from today, so today is day 0)
   get_part(part_id)             Stock on hand, scheduled shipments, and the
-                                models that use the part.
+                                products that use the part.
   get_orders_for_part(part_id)  Open orders that need the part: parts needed
-                                (bikes x parts per bike), ship day, late penalty.
+                                (quantity x parts per unit), ship day, late penalty.
   check_coverage(part_id, arrivals)
                                 Replaces the part's scheduled shipments with a
                                 new list of arrivals, then fills orders complete
@@ -34,17 +35,14 @@ The server talks over stdio, never calls Claude, and needs no API key.
 
 Usage (from the top of the repository)
   .venv/bin/python week-05/supply_mcp_server.py
-  .venv/bin/python week-05/supply_mcp_server.py --company week-05/brookfield-bikes
+  .venv/bin/python week-05/supply_mcp_server.py --org week-05/copperline-coffee
 """
 
 from __future__ import annotations
 
 import argparse
-import csv
 import logging
 import sys
-from dataclasses import dataclass
-from pathlib import Path
 
 from pydantic import BaseModel, Field
 
@@ -52,15 +50,7 @@ from mcp.server.mcpserver import MCPServer
 from mcp.server.mcpserver.exceptions import ToolError
 from mcp_types import ToolAnnotations
 
-HERE = Path(__file__).resolve().parent             # week-05/
-DEFAULT_COMPANY = HERE / "brookfield-bikes"
-
-REQUIRED_COLUMNS = {
-    "parts.csv": {"part_id", "description", "on_hand", "supplier"},
-    "inbound.csv": {"po_number", "part_id", "supplier", "qty", "arrives_in_days"},
-    "bill-of-materials.csv": {"model", "part_id", "qty_per_bike"},
-    "orders.csv": {"order_id", "customer", "model", "qty", "ship_in_days", "late_penalty"},
-}
+from company_data import DataError, Org, resolve_org
 
 MAX_ARRIVALS = 50
 MAX_DAY = 3650
@@ -73,50 +63,11 @@ log = logging.getLogger("supply_mcp_server")
 # Reading the company's CSV files
 # --------------------------------------------------------------------------
 
-class DataError(ValueError):
-    pass
-
-
-@dataclass(frozen=True)
-class Company:
-    path: Path                                     # absolute
-
-    @property
-    def name(self) -> str:
-        return self.path.name
-
-    def rows(self, filename: str) -> list[dict[str, str]]:
-        """Rows of one CSV file, with surrounding spaces stripped."""
-        path = self.path / filename
-        try:
-            with path.open(newline="", encoding="utf-8-sig") as f:
-                reader = csv.DictReader(f)
-                header = {(h or "").strip() for h in reader.fieldnames or []}
-                missing = REQUIRED_COLUMNS[filename] - header
-                if missing:
-                    raise DataError(f"{filename} is missing column(s): "
-                                    + ", ".join(sorted(missing)))
-                return [{(k or "").strip(): (v or "").strip() for k, v in row.items()}
-                        for row in reader if any((v or "").strip() for v in row.values())]
-        except OSError as exc:
-            raise DataError(f"cannot read {path}: {exc.strerror}") from exc
-
-
-def resolve_company(value: str | None) -> Company:
-    path = Path(value).expanduser().resolve() if value else DEFAULT_COMPANY
-    if not path.is_dir():
-        raise DataError(f"company folder not found: {path}")
-    missing = [name for name in REQUIRED_COLUMNS if not (path / name).is_file()]
-    if missing:
-        raise DataError(f"{path} is missing: " + ", ".join(missing))
-    return Company(path)
-
-
 def to_int(value: str, filename: str, column: str, row_id: str) -> int:
     try:
-        return int(value)
+        return int(value.replace(",", ""))
     except ValueError:
-        raise DataError(f"{filename}: {column} for {row_id} is not a whole number "
+        raise DataError(f"{filename}: the {column} for {row_id} is not a whole number "
                         f"({value!r}).") from None
 
 
@@ -124,7 +75,7 @@ def normalize_part_id(part_id: str) -> str:
     return " ".join(str(part_id).split()).upper()
 
 
-def find_part(company: Company, part_id: str) -> dict[str, str]:
+def find_part(company: Org, part_id: str) -> dict[str, str]:
     wanted = normalize_part_id(part_id)
     parts = company.rows("parts.csv")
     for row in parts:
@@ -146,9 +97,9 @@ class Shipment(BaseModel):
     arrives_in_days: int
 
 
-class ModelUse(BaseModel):
-    model: str
-    qty_per_bike: int
+class ProductUse(BaseModel):
+    product: str
+    parts_per_unit: int
 
 
 class PartInfo(BaseModel):
@@ -157,16 +108,16 @@ class PartInfo(BaseModel):
     supplier: str
     on_hand: int
     scheduled_shipments: list[Shipment]
-    used_in_models: list[ModelUse]
+    used_in_products: list[ProductUse]
 
 
 class OrderNeed(BaseModel):
     order_id: str
     customer: str
-    model: str
-    bikes: int
-    parts_per_bike: int
-    units_needed: int            # bikes x parts per bike
+    product: str
+    quantity: int                # units of the product ordered
+    parts_per_unit: int
+    units_needed: int            # quantity x parts per unit
     ship_day: int                # days from today
     late_penalty: bool
 
@@ -185,7 +136,7 @@ class Arrival(BaseModel):
 class OrderCoverage(BaseModel):
     order_id: str
     customer: str
-    model: str
+    product: str
     units_needed: int
     ship_day: int
     late_penalty: bool
@@ -210,7 +161,7 @@ class CoverageResult(BaseModel):
 # The logic behind the tools
 # --------------------------------------------------------------------------
 
-def part_info(company: Company, part_id: str) -> PartInfo:
+def part_info(company: Org, part_id: str) -> PartInfo:
     part = find_part(company, part_id)
     pid = part["part_id"]
     shipments = [
@@ -222,31 +173,32 @@ def part_info(company: Company, part_id: str) -> PartInfo:
     ]
     shipments.sort(key=lambda s: (s.arrives_in_days, s.po_number))
     uses = [
-        ModelUse(model=row["model"],
-                 qty_per_bike=to_int(row["qty_per_bike"], "bill-of-materials.csv",
-                                     "qty_per_bike", row["model"]))
+        ProductUse(product=row["product"],
+                   parts_per_unit=to_int(row["per_unit"], "bill-of-materials.csv",
+                                         "parts per unit", row["product"]))
         for row in company.rows("bill-of-materials.csv")
         if row["part_id"].upper() == pid.upper()
     ]
     return PartInfo(part_id=pid, description=part["description"], supplier=part["supplier"],
                     on_hand=to_int(part["on_hand"], "parts.csv", "on_hand", pid),
-                    scheduled_shipments=shipments, used_in_models=uses)
+                    scheduled_shipments=shipments, used_in_products=uses)
 
 
-def orders_needing(company: Company, info: PartInfo) -> list[OrderNeed]:
-    per_bike: dict[str, int] = {}
-    for use in info.used_in_models:
-        per_bike[use.model] = per_bike.get(use.model, 0) + use.qty_per_bike
+def orders_needing(company: Org, info: PartInfo) -> list[OrderNeed]:
+    per_unit: dict[str, int] = {}
+    for use in info.used_in_products:
+        key = use.product.lower()
+        per_unit[key] = per_unit.get(key, 0) + use.parts_per_unit
     needs = []
     for row in company.rows("orders.csv"):
-        n = per_bike.get(row["model"])
+        n = per_unit.get(row["product"].lower())
         if not n:
             continue
-        bikes = to_int(row["qty"], "orders.csv", "qty", row["order_id"])
+        quantity = to_int(row["qty"], "orders.csv", "quantity", row["order_id"])
         needs.append(OrderNeed(
-            order_id=row["order_id"], customer=row["customer"], model=row["model"],
-            bikes=bikes, parts_per_bike=n, units_needed=bikes * n,
-            ship_day=to_int(row["ship_in_days"], "orders.csv", "ship_in_days", row["order_id"]),
+            order_id=row["order_id"], customer=row["customer"], product=row["product"],
+            quantity=quantity, parts_per_unit=n, units_needed=quantity * n,
+            ship_day=to_int(row["ship_day"], "orders.csv", "ship day", row["order_id"]),
             late_penalty=row["late_penalty"].lower() in {"yes", "y", "true", "1"},
         ))
     needs.sort(key=lambda o: (o.ship_day, o.order_id))
@@ -270,7 +222,7 @@ def coverage(info: PartInfo, orders: list[OrderNeed], arrivals: list[Arrival]) -
         on_ship_day = supply_by(order.ship_day)
         if on_ship_day >= needed_so_far:
             results.append(OrderCoverage(
-                **order.model_dump(include={"order_id", "customer", "model", "units_needed",
+                **order.model_dump(include={"order_id", "customer", "product", "units_needed",
                                             "ship_day", "late_penalty"}),
                 status="covered", units_short=0, ready_day=order.ship_day, days_late=0))
             continue
@@ -280,7 +232,7 @@ def coverage(info: PartInfo, orders: list[OrderNeed], arrivals: list[Arrival]) -
         if ready is not None:
             ready = max(ready, order.ship_day)
         results.append(OrderCoverage(
-            **order.model_dump(include={"order_id", "customer", "model", "units_needed",
+            **order.model_dump(include={"order_id", "customer", "product", "units_needed",
                                         "ship_day", "late_penalty"}),
             status="short", units_short=order.units_needed - available,
             ready_day=ready, days_late=None if ready is None else ready - order.ship_day))
@@ -296,12 +248,12 @@ def coverage(info: PartInfo, orders: list[OrderNeed], arrivals: list[Arrival]) -
 # The MCP server
 # --------------------------------------------------------------------------
 
-def create_server(company: Company) -> MCPServer:
+def create_server(company: Org) -> MCPServer:
     server = MCPServer(
         name=f"{company.name}-supply",
-        instructions=("Supply tools for a bicycle maker. Days are counted from today "
+        instructions=("Supply tools for a manufacturer. Days are counted from today "
                       "(today is day 0). get_part gives a part's stock, scheduled "
-                      "shipments and the models that use it; get_orders_for_part gives "
+                      "shipments and the products that use it; get_orders_for_part gives "
                       "the open orders that need it; check_coverage tests a new arrival "
                       "schedule for a part against those orders. Report coverage only "
                       "from check_coverage; don't work it out yourself."),
@@ -318,12 +270,12 @@ def create_server(company: Company) -> MCPServer:
 
     @server.tool(annotations=read_only)
     def get_part(part_id: str) -> PartInfo:
-        """Get a part's stock on hand, its scheduled shipments, and the models that use it.
+        """Get a part's stock on hand, its scheduled shipments, and the products that use it.
 
-        part_id is the part's ID, for example MC-500. Each scheduled shipment
-        has its purchase order number, supplier, quantity, and the day it
-        arrives, in days from today. Each model lists how many of the part one
-        bike uses.
+        part_id is the part's ID as the supplier email gives it. Each scheduled
+        shipment has its purchase order number, supplier, quantity, and the day
+        it arrives, in days from today. Each product lists how many of the part
+        one unit of the product uses (parts_per_unit).
         """
         return guarded(lambda: part_info(company, part_id))
 
@@ -331,9 +283,9 @@ def create_server(company: Company) -> MCPServer:
     def get_orders_for_part(part_id: str) -> OrdersForPart:
         """Get the open customer orders that need a part, in ship-day order.
 
-        For each order: order ID, customer, model, bikes ordered, parts per
-        bike, units_needed (bikes x parts per bike), ship_day (days from
-        today), and whether the order carries a late penalty.
+        For each order: order ID, customer, product, quantity ordered, parts
+        per unit, units_needed (quantity x parts per unit, i.e. parts),
+        ship_day (days from today), and whether the order carries a late penalty.
         """
         def run():
             info = part_info(company, part_id)
@@ -372,19 +324,17 @@ def create_server(company: Company) -> MCPServer:
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="MCP server with a bicycle maker's supply tools "
+        description="MCP server with a manufacturer's supply tools "
                     "(get_part, get_orders_for_part, check_coverage).")
-    parser.add_argument("--company", metavar="PATH",
-                        help="company folder holding the CSV files "
-                             "(default: week-05/brookfield-bikes)")
+    parser.add_argument("--org", "--company", dest="org", metavar="PATH",
+                        help="company folder holding the CSV files, as a path or a folder "
+                             "name under week-05/ (default: week-05/brookfield-bikes)")
     args = parser.parse_args()
 
     logging.basicConfig(level=logging.INFO, stream=sys.stderr, format="%(message)s")
 
     try:
-        company = resolve_company(args.company)
-        for filename in REQUIRED_COLUMNS:          # fail early on a bad header
-            company.rows(filename)
+        company = resolve_org(args.org)          # also checks every header row
     except DataError as exc:
         parser.error(str(exc))
 

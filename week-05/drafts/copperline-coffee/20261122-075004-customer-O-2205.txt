@@ -1,0 +1,16 @@
+NEEDS A PERSON: YES - order has a late penalty; depends on which supplier option is chosen
+Reviewer: APPROVE after 0 revision(s)
+To: hello@tallpinescoffee.example
+Subject: Update on Your Order O-2205
+
+Dear Tall Pines Coffee House,
+
+We're writing to let you know about a delay with your order, O-2205, for 25 units of the Cafe One. The order is now expected to ship 4 days later than originally planned.
+
+We're sorry for the inconvenience this causes. The delay is due to a delay in a part from one of our suppliers.
+
+We'll keep you informed if there are any further updates on your order's timeline.
+
+Thank you for your patience and understanding.
+
+Customer Service, Copperline Coffee Machines

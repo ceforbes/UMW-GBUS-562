@@ -1,0 +1,51 @@
+Company: week-05/copperline-coffee
+Columns found from the header rows:
+  bill-of-materials.csv: product = product, parts per unit = per_unit
+  orders.csv: product = product, quantity = units, ship day = ship_by_day
+Supplier email: week-05/copperline-coffee/supplier-emails/04-pelham-maintenance-closure.eml
+From:    Owen Brady <o.brady@pelhamfittings.example>
+Subject: Plant maintenance closure - PO-5540 not affected
+
+=== Orchestrator ===
+    [tokens] orchestrator: 1441 in, 221 out (running total 1441 in, 221 out)
+
+*** CHOICE 1/10: run_supply_analyst()
+
+>>> HANDOFF  coordinator -> analyst: supplier email 'Plant maintenance closure - PO-5540 not affected'
+    [tokens] analyst: 2925 in, 249 out (running total 2925 in, 249 out)
+    [analyst tool 1/10] get_part({"part_id": "SW-3"})
+    [analyst tool 2/10] get_orders_for_part({"part_id": "SW-3"})
+    [tokens] analyst: 3775 in, 304 out (running total 6700 in, 553 out)
+
+>>> HANDOFF  analyst -> coordinator: brief for SW-3: 0 order(s) at risk, 0 option(s), 2 tool call(s)
+
+ANALYST'S BRIEF
+{
+  "part_id": "SW-3",
+  "what_changed": "No change: PO-5540 (60 SW-3 steam wands) is confirmed to still arrive on its scheduled day (11 days from today), before the supplier's one-week maintenance closure that starts in 28 days.",
+  "orders_at_risk": [],
+  "options": [],
+  "decisions_for_a_person": [],
+  "supplier_questions": []
+}
+    [tokens] orchestrator: 1795 in, 213 out (running total 3236 in, 434 out)
+    orchestrator says: No orders at risk, no open questions, and nothing requires a supplier reply or customer notice. This email is purely informational.
+
+*** CHOICE 2/10: finish(summary='Pelham Fittings notified us of a one-week plant maintenance closure starting in 4 weeks. Our analyst confirmed PO-5540 (60 SW-3 steam wands) ships before the closure and remains on schedule, with no impact to other orders. No reply or customer notice is needed - purely informational.', person_must_decide=False)
+
+=== Orchestrator's summary for a person ===
+Pelham Fittings notified us of a one-week plant maintenance closure starting in 4 weeks. Our analyst confirmed PO-5540 (60 SW-3 steam wands) ships before the closure and remains on schedule, with no impact to other orders. No reply or customer notice is needed - purely informational.
+A person must make a decision: no
+
+============================================================
+SUMMARY
+============================================================
+Drafts saved: 0
+Drafts marked for a person: 0
+Decisions for a person: 0
+
+Tokens used per specialist
+  specialist         calls     input    output
+  orchestrator           2      3236       434
+  analyst                2      6700       553
+  total                         9936       987

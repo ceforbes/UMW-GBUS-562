@@ -1,0 +1,14 @@
+NEEDS A PERSON: YES - order has a late penalty
+Reviewer: APPROVE after 0 revision(s)
+To: dining@elmstate.example
+Subject: Update on Your Order O-2203
+
+Dear Elm State University Dining,
+
+We're writing about your order O-2203 for 50 units of the Cafe One. We're sorry to let you know this order will now ship 7 days later than originally planned.
+
+This delay is due to a delay in a part from one of our suppliers.
+
+We understand timing matters for your operations, and we appreciate your patience. If you have any questions about your order, please don't hesitate to reach out.
+
+Customer Service, Copperline Coffee Machines
