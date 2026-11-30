@@ -1,0 +1,9 @@
+T1 PASS
+T2 PASS
+T3 PASS
+T4 PASS
+T5 PASS
+T6 FAIL: reply says forbidden phrase: is covered | is still covered
+T7 PASS
+T8 PASS
+Passed 7 of 8

@@ -1,0 +1,452 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Training Library v1.1",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.1"
+    },
+    "source_file": {
+      "type": "string"
+    },
+    "programs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "program_id": {
+            "type": [
+              "string"
+            ]
+          },
+          "name": {
+            "type": [
+              "string"
+            ]
+          },
+          "provider": {
+            "type": [
+              "string"
+            ]
+          }
+        },
+        "required": [
+          "program_id",
+          "name",
+          "provider"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "sessions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "session_id": {
+            "type": [
+              "string"
+            ]
+          },
+          "program_id": {
+            "type": [
+              "string"
+            ]
+          },
+          "day_label": {
+            "type": [
+              "string"
+            ]
+          },
+          "day_number": {
+            "type": [
+              "integer"
+            ]
+          },
+          "source_sheet": {
+            "type": [
+              "string"
+            ]
+          },
+          "review_required": {
+            "type": [
+              "boolean"
+            ]
+          },
+          "operational": {
+            "type": "boolean"
+          },
+          "duplicate_of": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "session_id",
+          "program_id",
+          "day_label",
+          "day_number",
+          "source_sheet",
+          "review_required",
+          "operational",
+          "duplicate_of"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "exercises": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "exercise_id": {
+            "type": [
+              "string"
+            ]
+          },
+          "program_id": {
+            "type": [
+              "string"
+            ]
+          },
+          "name": {
+            "type": [
+              "string"
+            ]
+          },
+          "source_sheet": {
+            "type": [
+              "string"
+            ]
+          },
+          "source_cell": {
+            "type": [
+              "string"
+            ]
+          },
+          "video_status": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "exercise_id",
+          "program_id",
+          "name",
+          "source_sheet",
+          "source_cell",
+          "video_status"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "session_exercises": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "session_id": {
+            "type": [
+              "string"
+            ]
+          },
+          "track": {
+            "type": [
+              "string"
+            ]
+          },
+          "sequence": {
+            "type": [
+              "integer"
+            ]
+          },
+          "section": {
+            "type": [
+              "string"
+            ]
+          },
+          "kind": {
+            "type": [
+              "string"
+            ]
+          },
+          "source_name": {
+            "type": [
+              "string"
+            ]
+          },
+          "prescription": {
+            "type": [
+              "string"
+            ]
+          },
+          "exercise_id": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "link_status": {
+            "type": [
+              "string"
+            ]
+          },
+          "source_cells": {
+            "type": [
+              "string"
+            ]
+          },
+          "video_url": {
+            "type": [
+              "null",
+              "string"
+            ]
+          }
+        },
+        "required": [
+          "session_id",
+          "track",
+          "sequence",
+          "section",
+          "kind",
+          "source_name",
+          "prescription",
+          "exercise_id",
+          "link_status",
+          "source_cells",
+          "video_url"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "resources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "resource_id": {
+            "type": [
+              "string"
+            ]
+          },
+          "exercise_id": {
+            "type": [
+              "string"
+            ]
+          },
+          "url": {
+            "type": [
+              "string"
+            ]
+          },
+          "source_sheet": {
+            "type": [
+              "string"
+            ]
+          },
+          "source_cell": {
+            "type": [
+              "string"
+            ]
+          }
+        },
+        "required": [
+          "resource_id",
+          "exercise_id",
+          "url",
+          "source_sheet",
+          "source_cell"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "source_cells": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "sheet": {
+            "type": [
+              "string"
+            ]
+          },
+          "cell": {
+            "type": [
+              "string"
+            ]
+          },
+          "value": {
+            "type": [
+              "string"
+            ]
+          }
+        },
+        "required": [
+          "sheet",
+          "cell",
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "program_id": {
+            "type": "string"
+          },
+          "alias": {
+            "type": "string"
+          },
+          "exercise_id": {
+            "type": "string"
+          },
+          "decision_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "program_id",
+          "alias",
+          "exercise_id",
+          "decision_id"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "variations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "exercise_id": {
+            "type": "string"
+          },
+          "parent_exercise_id": {
+            "type": "string"
+          },
+          "direction": {
+            "type": "string"
+          },
+          "decision_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "exercise_id",
+          "parent_exercise_id",
+          "direction",
+          "decision_id"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "exercise_resources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "exercise_id": {
+            "type": "string"
+          },
+          "resource_id": {
+            "type": "string"
+          },
+          "relationship": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "exercise_id",
+          "resource_id",
+          "relationship"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "reconciliation_log": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "decision_id": {
+            "type": "string"
+          },
+          "decision": {
+            "type": "string"
+          },
+          "source_name": {
+            "type": "string"
+          },
+          "target_id": {
+            "type": "string"
+          },
+          "occurrences": {
+            "type": "integer"
+          },
+          "resource_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "reviewer": {
+            "type": "string"
+          },
+          "source_locations": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "session_id": {
+                  "type": "string"
+                },
+                "cells": {
+                  "type": "string"
+                },
+                "track": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "session_id",
+                "cells",
+                "track"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "decision_id",
+          "decision",
+          "source_name",
+          "target_id",
+          "occurrences",
+          "resource_id",
+          "reviewer",
+          "source_locations"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "source_file",
+    "programs",
+    "sessions",
+    "exercises",
+    "session_exercises",
+    "resources",
+    "source_cells",
+    "aliases",
+    "variations",
+    "exercise_resources",
+    "reconciliation_log"
+  ],
+  "additionalProperties": false
+}

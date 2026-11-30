@@ -1,0 +1,487 @@
+{
+ "week": {
+  "week_start": "2026-12-07",
+  "days": [
+   {
+    "date": "2026-12-07",
+    "weekday": "Monday",
+    "events": [
+     "School 07:45-15:00",
+     "Wrestling practice 15:30-17:30",
+     "Family dinner 18:30-19:15",
+     "Homework 19:30-20:30"
+    ],
+    "slot": null,
+    "no_slot_reason": "planned rest day (no added training)",
+    "rest_day": true
+   },
+   {
+    "date": "2026-12-08",
+    "weekday": "Tuesday",
+    "events": [
+     "School 07:45-15:00",
+     "Wrestling practice 15:30-17:30",
+     "Family dinner 18:30-19:15",
+     "Homework 19:30-20:30"
+    ],
+    "slot": {
+     "start": "18:00",
+     "free_until": "18:30",
+     "max_minutes": 30,
+     "max_intensity": "low",
+     "blocked_load_areas": [
+      "arm"
+     ],
+     "covered_by_team_today": [
+      "conditioning",
+      "wrestling_technique"
+     ],
+     "high_load_areas_on_adjacent_days": [
+      "full",
+      "grip",
+      "legs"
+     ],
+     "notes": [
+      "day before a competition: light only",
+      "Pitch Smart rest: 40 pitches on Sun Dec 06 needs 2 days of rest"
+     ]
+    },
+    "no_slot_reason": null
+   },
+   {
+    "date": "2026-12-09",
+    "weekday": "Wednesday",
+    "events": [
+     "School 07:45-15:00",
+     "Wrestling tri-meet (away) 16:00-20:00",
+     "Family dinner 18:30-19:15"
+    ],
+    "slot": null,
+    "no_slot_reason": "competition day"
+   },
+   {
+    "date": "2026-12-10",
+    "weekday": "Thursday",
+    "events": [
+     "School 07:45-15:00",
+     "Wrestling practice 15:30-17:30",
+     "Pitching lesson 19:00-19:45",
+     "Family dinner 18:30-19:15",
+     "Homework 19:30-20:30"
+    ],
+    "slot": {
+     "start": "18:00",
+     "free_until": "18:30",
+     "max_minutes": 30,
+     "max_intensity": "low",
+     "blocked_load_areas": [],
+     "covered_by_team_today": [
+      "conditioning",
+      "throwing",
+      "wrestling_technique"
+     ],
+     "high_load_areas_on_adjacent_days": [
+      "full",
+      "grip",
+      "legs"
+     ],
+     "notes": [
+      "day after a competition: recovery only"
+     ]
+    },
+    "no_slot_reason": null
+   },
+   {
+    "date": "2026-12-11",
+    "weekday": "Friday",
+    "events": [
+     "School 07:45-15:00",
+     "Wrestling practice 15:30-17:30",
+     "Family dinner 18:30-19:15"
+    ],
+    "slot": {
+     "start": "19:15",
+     "free_until": "20:45",
+     "max_minutes": 45,
+     "max_intensity": "low",
+     "blocked_load_areas": [],
+     "covered_by_team_today": [
+      "conditioning",
+      "wrestling_technique"
+     ],
+     "high_load_areas_on_adjacent_days": [
+      "full",
+      "grip",
+      "legs"
+     ],
+     "notes": [
+      "day before a competition: light only"
+     ]
+    },
+    "no_slot_reason": null
+   },
+   {
+    "date": "2026-12-12",
+    "weekday": "Saturday",
+    "events": [
+     "Wrestling tournament – Lakeside Invitational 07:30-16:00",
+     "Family dinner 18:30-19:15"
+    ],
+    "slot": null,
+    "no_slot_reason": "competition day"
+   },
+   {
+    "date": "2026-12-13",
+    "weekday": "Sunday",
+    "events": [
+     "Indoor winter league baseball game 13:00-15:00",
+     "Family dinner 18:30-19:15"
+    ],
+    "slot": null,
+    "no_slot_reason": "competition day"
+   }
+  ],
+  "warnings": [
+   "Team practices and competitions already count as 14.8 hours (each competition counts as at most 2 hours), so added training is capped at 0 minutes to stay under 14 hours. Light mobility/recovery sessions are still allowed up to 150 minutes in total.",
+   "Every day this week has a team practice or competition, so there is no complete day off. The tool keeps one day without added training."
+  ],
+  "weekly_minutes_cap": 150,
+  "weekly_training_minutes_cap": 0,
+  "team_minutes": 885,
+  "fatigue": null,
+  "holds": [],
+  "candidates": {
+   "DS-BB": [
+    "DS-BB-D1",
+    "DS-BB-D2",
+    "DS-BB-D3",
+    "DS-BB-D4"
+   ],
+   "MR-WR": [
+    "MR-WR-D1",
+    "MR-WR-D2",
+    "MR-WR-D3",
+    "MR-WR-D4"
+   ],
+   "FN-SM": [
+    "FN-SM-D1",
+    "FN-SM-D2",
+    "FN-SM-D3",
+    "FN-SM-D4"
+   ],
+   "RS-RC": [
+    "RS-RC-D1",
+    "RS-RC-D2",
+    "RS-RC-D3",
+    "RS-RC-D4"
+   ]
+  },
+  "max_sessions_per_program": {
+   "DS-BB": 3,
+   "MR-WR": 2,
+   "FN-SM": 2,
+   "RS-RC": 3
+  },
+  "has_pitching": true,
+  "sports_this_week": [
+   "baseball",
+   "wrestling"
+  ]
+ },
+ "plan": {
+  "week_summary": "This is a heavy week with practice, a tri-meet, a tournament and a baseball game. Team load already exceeds the added-training cap, so the only extra work is three short, easy recovery and mobility sessions on Tuesday, Thursday and Friday. Strength, technique, grip and throwing sessions are left out on purpose.",
+  "assignments": [
+   {
+    "date": "2026-12-08",
+    "session_id": "RS-RC-D1",
+    "reason": "A 15-minute easy recovery session fits the light-only day before the tri-meet."
+   },
+   {
+    "date": "2026-12-10",
+    "session_id": "RS-RC-D2",
+    "reason": "The day after a competition calls for recovery only, and this is gentle and short."
+   },
+   {
+    "date": "2026-12-11",
+    "session_id": "RS-RC-D3",
+    "reason": "Easy mobility the night before the tournament keeps the body loose without adding stress."
+   }
+  ],
+  "daily_notes": [
+   {
+    "date": "2026-12-08",
+    "note": "Bedtime is 21:45 and wake time is 06:30, about 8 hours 45 minutes, which fits the 8-10 hours recommended for teens. Keep that schedule before the meet.",
+    "source": "cdc-sleep.md"
+   },
+   {
+    "date": "2026-12-09",
+    "note": "On meet day, pack water and unsweetened low-fat milk as the main drinks, since drinks without added sugar are the recommended primary choice.",
+    "source": "dietary-guidelines-teens.md"
+   },
+   {
+    "date": "2026-12-10",
+    "note": "Pitch Smart says rest and recovery matter for young arms. Share the pitching lesson plan with the coach and keep the throwing count in mind.",
+    "source": "pitch-smart-pitch-counts.md"
+   },
+   {
+    "date": "2026-12-11",
+    "note": "Put electronic devices away at least 30 minutes before bedtime, and avoid large meals close to bed, ahead of the tournament.",
+    "source": "cdc-sleep.md"
+   },
+   {
+    "date": "2026-12-13",
+    "note": "For a 14-year-old, the daily pitch maximum is 95. A game of 66-95 pitches needs 4 days of rest before pitching again, so track the count.",
+    "source": "pitch-smart-pitch-counts.md"
+   }
+  ],
+  "notes_for_parent": [
+   "Monday is the planned rest day. Wednesday, Saturday and Sunday have no slot because they are competition days.",
+   "No extra strength, technique, grip or throwing sessions are scheduled. Team practice and competitions already use up the weekly training allowance.",
+   "Given the elbow history, tell the pitching coach about the Thursday lesson and keep track of pitches in Sunday's game. If any pain comes up, check with a coach, athletic trainer or doctor.",
+   "There is no full day off this week, so protect sleep and keep the light sessions easy. Skip one if the athlete seems worn out.",
+   "Weight-class decisions belong to the family, a physician and the school's certified assessor."
+  ]
+ },
+ "dropped": [],
+ "retried": false,
+ "excerpts": [
+  {
+   "id": "cdc-sleep.md#0",
+   "file": "cdc-sleep.md",
+   "section": "Recommended hours of sleep by age",
+   "text": "About Sleep (CDC) > Recommended hours of sleep by age\nThe CDC recommends the following amount of sleep in each 24-hour period:\n\n- School age, 6–12 years: 9–12 hours.\n- Teen, 13–17 years: 8–10 hours.\n- Adult, 18–60 years: 7 or more hours.\n\nA 13- or 14-year-old athlete falls in the teen group and should get 8–10 hours of sleep every night.",
+   "query": "how many hours of sleep does a 14 year old teen need and healthy sleep habits",
+   "similarity": 0.797
+  },
+  {
+   "id": "cdc-sleep.md#1",
+   "file": "cdc-sleep.md",
+   "section": "Healthy sleep habits",
+   "text": "About Sleep (CDC) > Healthy sleep habits\nBetter sleep habits can help you get a good night's sleep. The CDC lists these habits:\n\n- Keep a consistent bedtime and wake time every day.\n- Keep the bedroom quiet, relaxing, and at a comfortable, cool temperature.\n- Put away electronic devices at least 30 minutes before bedtime.\n- Avoid large meals and alcohol close to bedtime.\n- Limit caffeine in the afternoon and evening.\n- Exercise regularly and eat a healthy diet.",
+   "query": "how many hours of sleep does a 14 year old teen need and healthy sleep habits",
+   "similarity": 0.56
+  },
+  {
+   "id": "physical-activity-guidelines-youth.md#0",
+   "file": "physical-activity-guidelines-youth.md",
+   "section": "Key guidelines for children and adolescents (ages 6 through 17)",
+   "text": "Physical Activity Guidelines for Americans, 2nd Edition – Children and Adolescents (HHS) > Key guidelines for children and adolescents (ages 6 through 17)\n- It is important to provide young people opportunities and encouragement to participate in physical activities that are appropriate for their age, that are enjoyable, and that offer variety.\n- Children and adolescents ages 6 through 17 years should do 60 minutes (1 hour) or more of moderate-to-vigorous physical activity daily.\n- Aerobic: Most of the 60 minutes or more per day should be either moderate- or vigorous-intensity aerobic physical activity and should include vigorous-intensity physical activity on at least 3 days a week.\n- Muscle-strengthening: As part of their 60 minutes or more of daily physical activity, children and adolescents should include muscle-strengthening physical activity on at least 3 days a week.\n- Bone-strengthening: As part of their 60 minutes or more of daily physical activity, children and adolescents should include bone-strengthening physical activity on at least 3 days a week.",
+   "query": "physical activity guidelines for adolescents muscle and bone strengthening days per week",
+   "similarity": 0.856
+  },
+  {
+   "id": "physical-activity-guidelines-youth.md#1",
+   "file": "physical-activity-guidelines-youth.md",
+   "section": "Examples (CDC summary)",
+   "text": "Physical Activity Guidelines for Americans, 2nd Edition – Children and Adolescents (HHS) > Examples (CDC summary)\n- Aerobic activity: walking, running, or anything that makes the heart beat faster.\n- Muscle-strengthening activity: climbing or doing push-ups.\n- Bone-strengthening activity: jumping or running.",
+   "query": "physical activity guidelines for adolescents muscle and bone strengthening days per week",
+   "similarity": 0.597
+  },
+  {
+   "id": "dietary-guidelines-teens.md#1",
+   "file": "dietary-guidelines-teens.md",
+   "section": "Beverages and added sugars",
+   "text": "Dietary Guidelines for Americans, 2020–2025 – Children and Adolescents (USDA / HHS) > Beverages and added sugars\nSugar-sweetened beverages (e.g., soda, fruit drinks, sports and energy drinks) are not necessary in the child or adolescent diet, nor are they a component of the USDA Dietary Patterns. Added sugar intake peaks at about 15 percent of daily calories during adolescence, and sugar-sweetened beverages are a top source. Beverages that contain no added sugars should be the primary choice for children and adolescents, including water and unsweetened fat-free or low-fat milk.",
+   "query": "nutrition for an active teenage athlete calories and beverages",
+   "similarity": 0.583
+  },
+  {
+   "id": "dietary-guidelines-teens.md#0",
+   "file": "dietary-guidelines-teens.md",
+   "section": "Calorie needs during adolescence",
+   "text": "Dietary Guidelines for Americans, 2020–2025 – Children and Adolescents (USDA / HHS) > Calorie needs during adolescence\nCalorie needs generally increase throughout this life stage to support growth and development. Adolescent females generally have lower calorie needs than males, depending on size and level of physical activity. During adolescence, the range of calorie intakes widens to support different growth patterns.\n\nEstimated calorie needs per day for males (Table A2-2):\n\n| Age | Sedentary | Moderately active | Active |\n|---|---|---|---|\n| 13 | 2,000 | 2,200 | 2,600 |\n| 14 | 2,000 | 2,400 | 2,800 |\n| 15 | 2,200 | 2,600 | 3,000 |\n\nThese are only estimates. Individual needs depend on age, sex, height, weight and physical activity.",
+   "query": "nutrition for an active teenage athlete calories and beverages",
+   "similarity": 0.562
+  },
+  {
+   "id": "pitch-smart-pitch-counts.md#1",
+   "file": "pitch-smart-pitch-counts.md",
+   "section": "Daily maximum pitches and required rest days, by age",
+   "text": "Pitch Smart Pitching Guidelines – Pitch Count Limits and Required Rest (MLB / USA Baseball) > Daily maximum pitches and required rest days, by age\nNumber of pitches thrown in a game, and the rest days required before pitching again:\n\n| Age | Daily max | 0 days rest | 1 day rest | 2 days rest | 3 days rest | 4 days rest |\n|---|---|---|---|---|---|---|\n| 7–8 | 50 | 1–20 | 21–35 | 36–50 | N/A | N/A |\n| 9–10 | 75 | 1–20 | 21–35 | 36–50 | 51–65 | 66–75 |\n| 11–12 | 85 | 1–20 | 21–35 | 36–50 | 51–65 | 66–85 |\n| 13–14 | 95 | 1–20 | 21–35 | 36–50 | 51–65 | 66–95 |\n| 15–16 | 95 | 1–30 | 31–45 | 46–60 | 61–75 | 76–95 |\n| 17–18 | 105 | 1–30 | 31–45 | 46–60 | 61–80 | 81–105 |\n\nExample: a 14-year-old who throws 55 pitches in a game needs 3 days of rest before pitching again.",
+   "query": "pitch count limit and required rest days for a 14 year old pitcher",
+   "similarity": 0.793
+  },
+  {
+   "id": "pitch-smart-pitch-counts.md#2",
+   "file": "pitch-smart-pitch-counts.md",
+   "section": "Managing the workload",
+   "text": "Pitch Smart Pitching Guidelines – Pitch Count Limits and Required Rest (MLB / USA Baseball) > Managing the workload\nPitch Smart's workload page says players, parents and coaches all have a role in keeping young athletes healthy, and that following the guidelines and good habits like rest, recovery and proper training make a significant difference. Injuries at a young age can affect a player for years to come.",
+   "query": "pitch count limit and required rest days for a 14 year old pitcher",
+   "similarity": 0.726
+  },
+  {
+   "id": "wrestling-weight-management.md#1",
+   "file": "wrestling-weight-management.md",
+   "section": "Minimum weight and body fat",
+   "text": "Youth Wrestling Weight Management (AAP and state high school associations) > Minimum weight and body fat\n- A trained school or health professional measures body composition before the season, while the wrestler is properly hydrated. This sets the lowest weight class allowed and the allowed rate of loss.\n- The minimum weight class is based on 7% body fat for male wrestlers and 12% for female wrestlers.\n- KHSAA stresses that a wrestler's minimum weight \"is not necessarily best weight\". It is only the lowest weight at which the athlete may compete.\n- In Georgia's program, hydration is checked first with a urine specific gravity test, which must read 1.025 or lower before body fat is measured.",
+   "query": "wrestling weight loss rules dehydration minimum weight per week",
+   "similarity": 0.646
+  },
+  {
+   "id": "wrestling-weight-management.md#2",
+   "file": "wrestling-weight-management.md",
+   "section": "Maximum rate of weight loss",
+   "text": "Youth Wrestling Weight Management (AAP and state high school associations) > Maximum rate of weight loss\n- Weight loss may not exceed 1.5% of body weight per week (AAP). KHSAA allows 1.5% of total body weight per week or 3.5 pounds per week, whichever is greater.\n- A wrestler may not compete in a weight class that would require losing more than this amount.",
+   "query": "wrestling weight loss rules dehydration minimum weight per week",
+   "similarity": 0.594
+  }
+ ],
+ "ics": "/Users/cef/Desktop/GBUS_562/UMW-GBUS-562/capstone/out/plan-2026-12-07.ics",
+ "model": "claude-sonnet-5-5",
+ "sessions": {
+  "RS-RC-D1": {
+   "session_id": "RS-RC-D1",
+   "program_id": "RS-RC",
+   "day_label": "Day 1",
+   "day_number": 1,
+   "title": "Recovery & mobility",
+   "focus": "recovery",
+   "load_areas": [
+    "mobility"
+   ],
+   "intensity": "low",
+   "minutes": 15,
+   "operational": true,
+   "items": [
+    {
+     "sequence": 1,
+     "section": "Warm-up",
+     "name": "Easy walk",
+     "prescription": "5 min",
+     "how_to": "Relaxed walk outside or on a treadmill."
+    },
+    {
+     "sequence": 2,
+     "section": "Main",
+     "name": "Cat-cow",
+     "prescription": "8 slow reps",
+     "how_to": "On hands and knees, slowly round and arch the back."
+    },
+    {
+     "sequence": 3,
+     "section": "Main",
+     "name": "Thread the needle",
+     "prescription": "5 each side",
+     "how_to": "On hands and knees, slide one arm under the body and rotate."
+    },
+    {
+     "sequence": 4,
+     "section": "Main",
+     "name": "90/90 hip switches",
+     "prescription": "6 each side",
+     "how_to": "Seated, rotate knees side to side with a tall back."
+    },
+    {
+     "sequence": 5,
+     "section": "Cool-down",
+     "name": "Belly breathing",
+     "prescription": "2 min",
+     "how_to": "Lie on your back, slow breaths into the belly."
+    }
+   ]
+  },
+  "RS-RC-D2": {
+   "session_id": "RS-RC-D2",
+   "program_id": "RS-RC",
+   "day_label": "Day 2",
+   "day_number": 2,
+   "title": "Recovery & mobility",
+   "focus": "recovery",
+   "load_areas": [
+    "mobility"
+   ],
+   "intensity": "low",
+   "minutes": 15,
+   "operational": true,
+   "items": [
+    {
+     "sequence": 1,
+     "section": "Warm-up",
+     "name": "Easy walk",
+     "prescription": "5 min",
+     "how_to": "Relaxed walk outside or on a treadmill."
+    },
+    {
+     "sequence": 2,
+     "section": "Main",
+     "name": "Foam roll",
+     "prescription": "6 min total",
+     "how_to": "Quads, calves, glutes and upper back, 30-45 s each."
+    },
+    {
+     "sequence": 3,
+     "section": "Main",
+     "name": "Lying hamstring stretch with band",
+     "prescription": "30 s each leg x 2",
+     "how_to": "Keep the other leg flat; gentle stretch only."
+    },
+    {
+     "sequence": 4,
+     "section": "Main",
+     "name": "Ankle circles and calf stretch",
+     "prescription": "10 each way",
+     "how_to": "Slow circles, then wall calf stretch."
+    },
+    {
+     "sequence": 5,
+     "section": "Cool-down",
+     "name": "Belly breathing",
+     "prescription": "2 min",
+     "how_to": "Lie on your back, slow breaths into the belly."
+    }
+   ]
+  },
+  "RS-RC-D3": {
+   "session_id": "RS-RC-D3",
+   "program_id": "RS-RC",
+   "day_label": "Day 3",
+   "day_number": 3,
+   "title": "Recovery & mobility",
+   "focus": "recovery",
+   "load_areas": [
+    "mobility"
+   ],
+   "intensity": "low",
+   "minutes": 15,
+   "operational": true,
+   "items": [
+    {
+     "sequence": 1,
+     "section": "Warm-up",
+     "name": "Easy walk",
+     "prescription": "5 min",
+     "how_to": "Relaxed walk outside or on a treadmill."
+    },
+    {
+     "sequence": 2,
+     "section": "Main",
+     "name": "Child's pose with side reach",
+     "prescription": "3 x 30 s",
+     "how_to": "Sit back on heels, reach arms long to each side."
+    },
+    {
+     "sequence": 3,
+     "section": "Main",
+     "name": "90/90 hip switches",
+     "prescription": "6 each side",
+     "how_to": "Seated, rotate knees side to side with a tall back."
+    },
+    {
+     "sequence": 4,
+     "section": "Main",
+     "name": "Thread the needle",
+     "prescription": "5 each side",
+     "how_to": "On hands and knees, slide one arm under the body and rotate."
+    },
+    {
+     "sequence": 5,
+     "section": "Cool-down",
+     "name": "Belly breathing",
+     "prescription": "2 min",
+     "how_to": "Lie on your back, slow breaths into the belly."
+    }
+   ]
+  }
+ },
+ "created": "2026-11-29T07:52:54-05:00"
+}

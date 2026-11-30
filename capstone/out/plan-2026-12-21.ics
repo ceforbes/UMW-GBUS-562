@@ -1,0 +1,108 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GBUS 562 capstone//training planner//EN
+X-WR-CALNAME:Training plan
+BEGIN:VEVENT
+SUMMARY:Training week plan
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+DTSTAMP:20261129T125320Z
+UID:2026-12-21-summary@gbus562-capstone
+DESCRIPTION:A light week built around a busy wrestling break and family tr
+ avel. Monday is easy recovery\, Tuesday adds gentle arm care\, and Sunday 
+ adds one strength session. Three sessions total\, 80 minutes\, with Wednes
+ day as rest and Thursday to Saturday left empty for family travel.\n\nFor 
+ the parent:\n- Wednesday is a planned rest day\, and Thursday to Saturday 
+ are empty because of the family trip. No sessions are scheduled on those d
+ ays.\n- Please keep an eye on throwing volume\, including the Sunday indoo
+ r league\, and check Pitch Smart rest-day guidance for his age before he p
+ itches again.\n- If he mentions any arm\, elbow or ankle pain\, check with
+  his coach\, an athletic trainer or a doctor before continuing.\n- No weig
+ ht change is planned\; any weight-class decisions belong to the family\, a
+  physician and the school's certified assessor.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Training: Recovery & mobility (RS-RC-D1\, 15 min)
+DTSTART;TZID=America/New_York:20261221T123000
+DTEND;TZID=America/New_York:20261221T124500
+DTSTAMP:20261129T125320Z
+UID:2026-12-21-RS-RC-D1@gbus562-capstone
+DESCRIPTION:Reset – Recovery & Mobility – Day 1\nIntensity: low. Why t
+ oday: The day after a competition and a morning of wrestling practice call
+ s for easy recovery and mobility only.\n\nChecklist:\n☐ 1. [Warm-up] Eas
+ y walk — 5 min\n      How: Relaxed walk outside or on a treadmill.\n☐ 
+ 2. [Main] Cat-cow — 8 slow reps\n      How: On hands and knees\, slowly 
+ round and arch the back.\n☐ 3. [Main] Thread the needle — 5 each side
+ \n      How: On hands and knees\, slide one arm under the body and rotate.
+ \n☐ 4. [Main] 90/90 hip switches — 6 each side\n      How: Seated\, ro
+ tate knees side to side with a tall back.\n☐ 5. [Cool-down] Belly breath
+ ing — 2 min\n      How: Lie on your back\, slow breaths into the belly.
+ \n\nToday's tip:\nKeep the usual 9:45 pm bedtime and 6:30 am wake time\, w
+ hich gives about 8 hours 45 minutes\, inside the 8-10 hours recommended fo
+ r teens. (Source: cdc-sleep.md)\n\nHow did it go? Log it in the app (Sessi
+ on checklist tab)\, or run:\n.venv/bin/python capstone/coach.py feedback -
+ -session RS-RC-D1 --date 2026-12-21 --status completed --rpe 6 --note "...
+ "
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Training: Throwing & arm care (DS-BB-D1\, 30 min)
+DTSTART;TZID=America/New_York:20261222T150000
+DTEND;TZID=America/New_York:20261222T153000
+DTSTAMP:20261129T125320Z
+UID:2026-12-22-DS-BB-D1@gbus562-capstone
+DESCRIPTION:Diamond Skills – Youth Baseball Off-Season – Day 1\nIntens
+ ity: low. Why today: A short\, low-intensity throwing and arm-care session
+  builds baseball arm strength gradually without adding to the hard wrestli
+ ng practice.\n\nChecklist:\n☐ 1. [Warm-up] Easy jog and skips — 5 min
+ \n      How: Jog 2 laps\, then A-skips and side shuffles.\n☐ 2. [Warm-up
+ ] Band arm-care series — 2 x 12 each exercise\n      How: Light band: ex
+ ternal rotation\, pull-aparts\, Ys and Ts\, slow and controlled.\n☐ 3. [
+ Main] Wrist weight flips — 2 x 10 each direction\n      How: Light (1 lb
+ ) wrist weight\; flip forward/back and side to side.\n☐ 4. [Main] Kneeli
+ ng throws — 2 x 10 throws\n      How: One knee down\, throw to a partner
+  at 30 ft focusing on upper-body path.\n☐ 5. [Main] Progressive catch pl
+ ay — 25 throws\, max 60 ft\n      How: Start at 30 ft\, step back as the
+  arm warms up\; stop before any strain.\n☐ 6. [Cool-down] Gentle shoulde
+ r stretches — 2 x 30 s each side\n      How: Cross-body and doorway stre
+ tch\; no pain\, just a mild stretch.\n\nToday's tip:\nParents\, coaches an
+ d players all share the job of watching throwing workload\, and rest and r
+ ecovery make a real difference for young arms. (Source: pitch-smart-pitch-
+ counts.md)\n\nHow did it go? Log it in the app (Session checklist tab)\, o
+ r run:\n.venv/bin/python capstone/coach.py feedback --session DS-BB-D1 --d
+ ate 2026-12-22 --status completed --rpe 6 --note "..."
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Training: Strength (FN-SM-D1\, 35 min)
+DTSTART;TZID=America/New_York:20261227T120000
+DTEND;TZID=America/New_York:20261227T123500
+DTSTAMP:20261129T125320Z
+UID:2026-12-27-FN-SM-D1@gbus562-capstone
+DESCRIPTION:Foundations – Youth Strength & Mobility – Day 1\nIntensity
+ : medium. Why today: After a full rest week and a hitting clinic that day
+ \, a medium strength session builds general strength for both sports.\n\nC
+ hecklist:\n☐ 1. [Warm-up] Jumping jacks and skips — 3 min\n      How: 
+ Easy rhythm to raise the heart rate.\n☐ 2. [Warm-up] World's greatest st
+ retch — 4 each side\n      How: Lunge\, elbow to instep\, rotate and rea
+ ch to the ceiling.\n☐ 3. [Main] Goblet squat — 2 x 8\n      How: Light
+  dumbbell at the chest\; sit between the heels\, chest tall.\n☐ 4. [Main
+ ] Push-ups (incline if needed) — 2 x 8\n      How: Straight body line\; 
+ use a bench to make it easier.\n☐ 5. [Main] Band or dumbbell row — 2 x
+  10\n      How: Pull elbow to the hip\, squeeze shoulder blade.\n☐ 6. [M
+ ain] Plank and side plank — 2 x 30 s\n      How: Hold a straight line\; 
+ stop when form breaks.\n☐ 7. [Cool-down] Foam roll — 5 min\n      How:
+  Quads\, calves\, upper back\, 30 s each.\n\nToday's tip:\nWater and unswe
+ etened low-fat milk are the best drink choices\; sports drinks and other s
+ ugary drinks are not necessary. (Source: dietary-guidelines-teens.md)\n\nH
+ ow did it go? Log it in the app (Session checklist tab)\, or run:\n.venv/b
+ in/python capstone/coach.py feedback --session FN-SM-D1 --date 2026-12-27 
+ --status completed --rpe 6 --note "..."
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rest & recovery day
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+DTSTAMP:20261129T125320Z
+UID:2026-12-23-rest@gbus562-capstone
+DESCRIPTION:Reason: planned rest day (no added training)
+END:VEVENT
+END:VCALENDAR

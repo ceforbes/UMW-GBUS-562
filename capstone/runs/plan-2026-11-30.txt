@@ -1,0 +1,29 @@
+TRAINING PLAN – week of 2026-11-30
+
+Wrestling is in season with a dual match on Wednesday, and baseball has a Sunday game plus a Thursday pitching lesson. The plan keeps added work light: three short recovery and mobility sessions (Mon, Tue, Thu) and one strength session on Friday. That is 35 training minutes and 80 minutes in total, well under the caps. No extra throwing is added, to protect the elbow.
+
+Mon 2026-11-30: 18:00 Recovery & mobility (RS-RC-D1, 15 min, low) – A short 15-minute recovery and mobility session after hard practice keeps him fresh without adding load.
+Tue 2026-12-01: 18:00 Recovery & mobility (RS-RC-D2, 15 min, low) – Light mobility the day before the match helps him stay loose without tiring him out.
+    tip: Keep a consistent bedtime and wake time. Teens aged 13-17 need 8-10 hours of sleep, and the current 9:45 pm bedtime to 6:30 am wake-up is within that range. [cdc-sleep.md]
+Wed 2026-12-02: no added session (competition day)
+    tip: For match day, water and unsweetened low-fat milk are the best drink choices. Sports drinks and other sugary drinks are not necessary. [dietary-guidelines-teens.md]
+Thu 2026-12-03: 18:00 Recovery & mobility (RS-RC-D3, 15 min, low) – The day after the match is for easy recovery only, and this session is short and gentle.
+Fri 2026-12-04: 19:15 Strength (FN-SM-D1, 35 min, medium) – Strength work supports both sports and fits well on Friday, because Saturday is a full rest day.
+    tip: Put screens away at least 30 minutes before bed, and avoid large meals close to bedtime. [cdc-sleep.md]
+Sat 2026-12-05: rest day
+Sun 2026-12-06: no added session (competition day)
+    tip: If he pitches in Sunday's game, the daily max for ages 13-14 is 95 pitches. Count pitches and follow the required rest days; for example, 55 pitches means 3 days of rest before he pitches again. [pitch-smart-pitch-counts.md]
+
+Added training: 4 sessions, 80 min (cap 150 min; team load 765 min)
+
+FOR THE PARENT
+- Team practices and competitions already count as 12.8 hours (each competition counts as at most 2 hours), so added training is capped at 75 minutes to stay under 14 hours. Light mobility/recovery sessions are still allowed up to 150 minutes in total.
+- No extra throwing session is scheduled, because of the elbow history, Thursday's pitching lesson and Sunday's game. Ask his pitching coach whether a light arm-care session fits next week.
+- The wrestling supplement sessions are skipped this week: the first one (technique) is too long for Monday's slot and duplicates team practice on Friday. Sessions must be done in order, so none were skipped ahead.
+- Wednesday, Saturday and Sunday have no added training, because of the match, a planned rest day and the baseball game.
+- If he mentions elbow or ankle pain, check with his coach, an athletic trainer or a doctor before continuing.
+- Weight is not part of this plan. Any weight-class decisions belong to the family, a physician and the school's certified assessor.
+
+Calendar file: out/plan-2026-11-30.ics
+
+[1 Claude call(s), 8010 input + 2380 output tokens, 18.6 s]

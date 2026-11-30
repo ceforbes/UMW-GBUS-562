@@ -1,0 +1,4604 @@
+{
+  "schema_version": "1.2",
+  "source_file": "Made-up library generated for the GBUS 562 capstone; not real coaching content.",
+  "programs": [
+    {
+      "program_id": "DS-BB",
+      "name": "Diamond Skills – Youth Baseball Off-Season",
+      "provider": "Maple Hollow Baseball Lab (fictional)",
+      "sport": "baseball"
+    },
+    {
+      "program_id": "MR-WR",
+      "name": "Mat Ready – Youth Wrestling Supplement",
+      "provider": "Granite Peak Wrestling Club (fictional)",
+      "sport": "wrestling"
+    },
+    {
+      "program_id": "FN-SM",
+      "name": "Foundations – Youth Strength & Mobility",
+      "provider": "Cobalt Youth Performance (fictional)",
+      "sport": "general"
+    },
+    {
+      "program_id": "RS-RC",
+      "name": "Reset – Recovery & Mobility",
+      "provider": "Cobalt Youth Performance (fictional)",
+      "sport": "general"
+    }
+  ],
+  "sessions": [
+    {
+      "session_id": "DS-BB-D1",
+      "program_id": "DS-BB",
+      "day_label": "Day 1",
+      "day_number": 1,
+      "title": "Throwing & arm care",
+      "focus": "throwing",
+      "load_areas": [
+        "arm"
+      ],
+      "intensity": "low",
+      "minutes": 30,
+      "operational": true
+    },
+    {
+      "session_id": "DS-BB-D2",
+      "program_id": "DS-BB",
+      "day_label": "Day 2",
+      "day_number": 2,
+      "title": "Hitting",
+      "focus": "hitting",
+      "load_areas": [
+        "rotational"
+      ],
+      "intensity": "low",
+      "minutes": 30,
+      "operational": true
+    },
+    {
+      "session_id": "DS-BB-D3",
+      "program_id": "DS-BB",
+      "day_label": "Day 3",
+      "day_number": 3,
+      "title": "Fielding footwork & speed",
+      "focus": "fielding",
+      "load_areas": [
+        "legs"
+      ],
+      "intensity": "low",
+      "minutes": 25,
+      "operational": true
+    },
+    {
+      "session_id": "DS-BB-D4",
+      "program_id": "DS-BB",
+      "day_label": "Day 4",
+      "day_number": 4,
+      "title": "Throwing & arm care",
+      "focus": "throwing",
+      "load_areas": [
+        "arm"
+      ],
+      "intensity": "low",
+      "minutes": 30,
+      "operational": true
+    },
+    {
+      "session_id": "DS-BB-D5",
+      "program_id": "DS-BB",
+      "day_label": "Day 5",
+      "day_number": 5,
+      "title": "Hitting",
+      "focus": "hitting",
+      "load_areas": [
+        "rotational"
+      ],
+      "intensity": "low",
+      "minutes": 30,
+      "operational": true
+    },
+    {
+      "session_id": "DS-BB-D6",
+      "program_id": "DS-BB",
+      "day_label": "Day 6",
+      "day_number": 6,
+      "title": "Fielding footwork & speed",
+      "focus": "fielding",
+      "load_areas": [
+        "legs"
+      ],
+      "intensity": "low",
+      "minutes": 25,
+      "operational": true
+    },
+    {
+      "session_id": "DS-BB-D7",
+      "program_id": "DS-BB",
+      "day_label": "Day 7",
+      "day_number": 7,
+      "title": "Throwing & arm care",
+      "focus": "throwing",
+      "load_areas": [
+        "arm"
+      ],
+      "intensity": "medium",
+      "minutes": 40,
+      "operational": true
+    },
+    {
+      "session_id": "DS-BB-D8",
+      "program_id": "DS-BB",
+      "day_label": "Day 8",
+      "day_number": 8,
+      "title": "Hitting",
+      "focus": "hitting",
+      "load_areas": [
+        "rotational"
+      ],
+      "intensity": "medium",
+      "minutes": 40,
+      "operational": true
+    },
+    {
+      "session_id": "DS-BB-D9",
+      "program_id": "DS-BB",
+      "day_label": "Day 9",
+      "day_number": 9,
+      "title": "Fielding footwork & speed",
+      "focus": "fielding",
+      "load_areas": [
+        "legs"
+      ],
+      "intensity": "medium",
+      "minutes": 35,
+      "operational": true
+    },
+    {
+      "session_id": "DS-BB-D10",
+      "program_id": "DS-BB",
+      "day_label": "Day 10",
+      "day_number": 10,
+      "title": "Throwing & arm care",
+      "focus": "throwing",
+      "load_areas": [
+        "arm"
+      ],
+      "intensity": "medium",
+      "minutes": 40,
+      "operational": true
+    },
+    {
+      "session_id": "DS-BB-D11",
+      "program_id": "DS-BB",
+      "day_label": "Day 11",
+      "day_number": 11,
+      "title": "Hitting",
+      "focus": "hitting",
+      "load_areas": [
+        "rotational"
+      ],
+      "intensity": "medium",
+      "minutes": 40,
+      "operational": true
+    },
+    {
+      "session_id": "DS-BB-D12",
+      "program_id": "DS-BB",
+      "day_label": "Day 12",
+      "day_number": 12,
+      "title": "Fielding footwork & speed",
+      "focus": "fielding",
+      "load_areas": [
+        "legs"
+      ],
+      "intensity": "medium",
+      "minutes": 35,
+      "operational": true
+    },
+    {
+      "session_id": "DS-BB-D13",
+      "program_id": "DS-BB",
+      "day_label": "Day 13",
+      "day_number": 13,
+      "title": "Throwing & arm care",
+      "focus": "throwing",
+      "load_areas": [
+        "arm"
+      ],
+      "intensity": "medium",
+      "minutes": 40,
+      "operational": true
+    },
+    {
+      "session_id": "DS-BB-D14",
+      "program_id": "DS-BB",
+      "day_label": "Day 14",
+      "day_number": 14,
+      "title": "Hitting",
+      "focus": "hitting",
+      "load_areas": [
+        "rotational"
+      ],
+      "intensity": "medium",
+      "minutes": 40,
+      "operational": true
+    },
+    {
+      "session_id": "DS-BB-D15",
+      "program_id": "DS-BB",
+      "day_label": "Day 15",
+      "day_number": 15,
+      "title": "Fielding footwork & speed",
+      "focus": "fielding",
+      "load_areas": [
+        "legs"
+      ],
+      "intensity": "high",
+      "minutes": 35,
+      "operational": true
+    },
+    {
+      "session_id": "DS-BB-D16",
+      "program_id": "DS-BB",
+      "day_label": "Day 16",
+      "day_number": 16,
+      "title": "Throwing & arm care",
+      "focus": "throwing",
+      "load_areas": [
+        "arm"
+      ],
+      "intensity": "high",
+      "minutes": 45,
+      "operational": true
+    },
+    {
+      "session_id": "DS-BB-D17",
+      "program_id": "DS-BB",
+      "day_label": "Day 17",
+      "day_number": 17,
+      "title": "Hitting",
+      "focus": "hitting",
+      "load_areas": [
+        "rotational"
+      ],
+      "intensity": "high",
+      "minutes": 40,
+      "operational": true
+    },
+    {
+      "session_id": "DS-BB-D18",
+      "program_id": "DS-BB",
+      "day_label": "Day 18",
+      "day_number": 18,
+      "title": "Fielding footwork & speed",
+      "focus": "fielding",
+      "load_areas": [
+        "legs"
+      ],
+      "intensity": "high",
+      "minutes": 35,
+      "operational": true
+    },
+    {
+      "session_id": "DS-BB-D19",
+      "program_id": "DS-BB",
+      "day_label": "Day 19",
+      "day_number": 19,
+      "title": "Throwing & arm care",
+      "focus": "throwing",
+      "load_areas": [
+        "arm"
+      ],
+      "intensity": "high",
+      "minutes": 45,
+      "operational": true
+    },
+    {
+      "session_id": "DS-BB-D20",
+      "program_id": "DS-BB",
+      "day_label": "Day 20",
+      "day_number": 20,
+      "title": "Hitting",
+      "focus": "hitting",
+      "load_areas": [
+        "rotational"
+      ],
+      "intensity": "high",
+      "minutes": 40,
+      "operational": true
+    },
+    {
+      "session_id": "MR-WR-D1",
+      "program_id": "MR-WR",
+      "day_label": "Day 1",
+      "day_number": 1,
+      "title": "Technique (solo)",
+      "focus": "wrestling_technique",
+      "load_areas": [
+        "legs",
+        "full"
+      ],
+      "intensity": "medium",
+      "minutes": 35,
+      "operational": true
+    },
+    {
+      "session_id": "MR-WR-D2",
+      "program_id": "MR-WR",
+      "day_label": "Day 2",
+      "day_number": 2,
+      "title": "Grip strength",
+      "focus": "grip",
+      "load_areas": [
+        "grip"
+      ],
+      "intensity": "low",
+      "minutes": 25,
+      "operational": true
+    },
+    {
+      "session_id": "MR-WR-D3",
+      "program_id": "MR-WR",
+      "day_label": "Day 3",
+      "day_number": 3,
+      "title": "Mat conditioning",
+      "focus": "conditioning",
+      "load_areas": [
+        "full",
+        "legs"
+      ],
+      "intensity": "medium",
+      "minutes": 30,
+      "operational": true
+    },
+    {
+      "session_id": "MR-WR-D4",
+      "program_id": "MR-WR",
+      "day_label": "Day 4",
+      "day_number": 4,
+      "title": "Mobility & recovery",
+      "focus": "mobility",
+      "load_areas": [
+        "mobility"
+      ],
+      "intensity": "low",
+      "minutes": 20,
+      "operational": true
+    },
+    {
+      "session_id": "MR-WR-D5",
+      "program_id": "MR-WR",
+      "day_label": "Day 5",
+      "day_number": 5,
+      "title": "Technique (solo)",
+      "focus": "wrestling_technique",
+      "load_areas": [
+        "legs",
+        "full"
+      ],
+      "intensity": "medium",
+      "minutes": 35,
+      "operational": true
+    },
+    {
+      "session_id": "MR-WR-D6",
+      "program_id": "MR-WR",
+      "day_label": "Day 6",
+      "day_number": 6,
+      "title": "Grip strength",
+      "focus": "grip",
+      "load_areas": [
+        "grip"
+      ],
+      "intensity": "low",
+      "minutes": 25,
+      "operational": true
+    },
+    {
+      "session_id": "MR-WR-D7",
+      "program_id": "MR-WR",
+      "day_label": "Day 7",
+      "day_number": 7,
+      "title": "Mat conditioning",
+      "focus": "conditioning",
+      "load_areas": [
+        "full",
+        "legs"
+      ],
+      "intensity": "high",
+      "minutes": 30,
+      "operational": true
+    },
+    {
+      "session_id": "MR-WR-D8",
+      "program_id": "MR-WR",
+      "day_label": "Day 8",
+      "day_number": 8,
+      "title": "Mobility & recovery",
+      "focus": "mobility",
+      "load_areas": [
+        "mobility"
+      ],
+      "intensity": "low",
+      "minutes": 20,
+      "operational": true
+    },
+    {
+      "session_id": "MR-WR-D9",
+      "program_id": "MR-WR",
+      "day_label": "Day 9",
+      "day_number": 9,
+      "title": "Technique (solo)",
+      "focus": "wrestling_technique",
+      "load_areas": [
+        "legs",
+        "full"
+      ],
+      "intensity": "medium",
+      "minutes": 35,
+      "operational": true
+    },
+    {
+      "session_id": "MR-WR-D10",
+      "program_id": "MR-WR",
+      "day_label": "Day 10",
+      "day_number": 10,
+      "title": "Grip strength",
+      "focus": "grip",
+      "load_areas": [
+        "grip"
+      ],
+      "intensity": "medium",
+      "minutes": 25,
+      "operational": true
+    },
+    {
+      "session_id": "MR-WR-D11",
+      "program_id": "MR-WR",
+      "day_label": "Day 11",
+      "day_number": 11,
+      "title": "Mat conditioning",
+      "focus": "conditioning",
+      "load_areas": [
+        "full",
+        "legs"
+      ],
+      "intensity": "high",
+      "minutes": 30,
+      "operational": true
+    },
+    {
+      "session_id": "MR-WR-D12",
+      "program_id": "MR-WR",
+      "day_label": "Day 12",
+      "day_number": 12,
+      "title": "Mobility & recovery",
+      "focus": "mobility",
+      "load_areas": [
+        "mobility"
+      ],
+      "intensity": "low",
+      "minutes": 20,
+      "operational": true
+    },
+    {
+      "session_id": "MR-WR-D13",
+      "program_id": "MR-WR",
+      "day_label": "Day 13",
+      "day_number": 13,
+      "title": "Technique (solo)",
+      "focus": "wrestling_technique",
+      "load_areas": [
+        "legs",
+        "full"
+      ],
+      "intensity": "medium",
+      "minutes": 35,
+      "operational": true
+    },
+    {
+      "session_id": "MR-WR-D14",
+      "program_id": "MR-WR",
+      "day_label": "Day 14",
+      "day_number": 14,
+      "title": "Grip strength",
+      "focus": "grip",
+      "load_areas": [
+        "grip"
+      ],
+      "intensity": "medium",
+      "minutes": 25,
+      "operational": true
+    },
+    {
+      "session_id": "MR-WR-D15",
+      "program_id": "MR-WR",
+      "day_label": "Day 15",
+      "day_number": 15,
+      "title": "Mat conditioning",
+      "focus": "conditioning",
+      "load_areas": [
+        "full",
+        "legs"
+      ],
+      "intensity": "high",
+      "minutes": 30,
+      "operational": true
+    },
+    {
+      "session_id": "MR-WR-D16",
+      "program_id": "MR-WR",
+      "day_label": "Day 16",
+      "day_number": 16,
+      "title": "Mobility & recovery",
+      "focus": "mobility",
+      "load_areas": [
+        "mobility"
+      ],
+      "intensity": "low",
+      "minutes": 20,
+      "operational": true
+    },
+    {
+      "session_id": "MR-WR-D17",
+      "program_id": "MR-WR",
+      "day_label": "Day 17",
+      "day_number": 17,
+      "title": "Technique (solo)",
+      "focus": "wrestling_technique",
+      "load_areas": [
+        "legs",
+        "full"
+      ],
+      "intensity": "medium",
+      "minutes": 35,
+      "operational": true
+    },
+    {
+      "session_id": "MR-WR-D18",
+      "program_id": "MR-WR",
+      "day_label": "Day 18",
+      "day_number": 18,
+      "title": "Grip strength",
+      "focus": "grip",
+      "load_areas": [
+        "grip"
+      ],
+      "intensity": "medium",
+      "minutes": 25,
+      "operational": true
+    },
+    {
+      "session_id": "MR-WR-D19",
+      "program_id": "MR-WR",
+      "day_label": "Day 19",
+      "day_number": 19,
+      "title": "Mat conditioning",
+      "focus": "conditioning",
+      "load_areas": [
+        "full",
+        "legs"
+      ],
+      "intensity": "high",
+      "minutes": 30,
+      "operational": true
+    },
+    {
+      "session_id": "MR-WR-D20",
+      "program_id": "MR-WR",
+      "day_label": "Day 20",
+      "day_number": 20,
+      "title": "Mobility & recovery",
+      "focus": "mobility",
+      "load_areas": [
+        "mobility"
+      ],
+      "intensity": "low",
+      "minutes": 20,
+      "operational": true
+    },
+    {
+      "session_id": "FN-SM-D1",
+      "program_id": "FN-SM",
+      "day_label": "Day 1",
+      "day_number": 1,
+      "title": "Strength",
+      "focus": "strength",
+      "load_areas": [
+        "legs",
+        "full"
+      ],
+      "intensity": "medium",
+      "minutes": 35,
+      "operational": true
+    },
+    {
+      "session_id": "FN-SM-D2",
+      "program_id": "FN-SM",
+      "day_label": "Day 2",
+      "day_number": 2,
+      "title": "Mobility",
+      "focus": "mobility",
+      "load_areas": [
+        "mobility"
+      ],
+      "intensity": "low",
+      "minutes": 20,
+      "operational": true
+    },
+    {
+      "session_id": "FN-SM-D3",
+      "program_id": "FN-SM",
+      "day_label": "Day 3",
+      "day_number": 3,
+      "title": "Strength",
+      "focus": "strength",
+      "load_areas": [
+        "legs",
+        "full"
+      ],
+      "intensity": "medium",
+      "minutes": 35,
+      "operational": true
+    },
+    {
+      "session_id": "FN-SM-D4",
+      "program_id": "FN-SM",
+      "day_label": "Day 4",
+      "day_number": 4,
+      "title": "Power & carries",
+      "focus": "power",
+      "load_areas": [
+        "legs",
+        "grip"
+      ],
+      "intensity": "medium",
+      "minutes": 30,
+      "operational": true
+    },
+    {
+      "session_id": "FN-SM-D5",
+      "program_id": "FN-SM",
+      "day_label": "Day 5",
+      "day_number": 5,
+      "title": "Strength",
+      "focus": "strength",
+      "load_areas": [
+        "legs",
+        "full"
+      ],
+      "intensity": "medium",
+      "minutes": 35,
+      "operational": true
+    },
+    {
+      "session_id": "FN-SM-D6",
+      "program_id": "FN-SM",
+      "day_label": "Day 6",
+      "day_number": 6,
+      "title": "Mobility",
+      "focus": "mobility",
+      "load_areas": [
+        "mobility"
+      ],
+      "intensity": "low",
+      "minutes": 20,
+      "operational": true
+    },
+    {
+      "session_id": "FN-SM-D7",
+      "program_id": "FN-SM",
+      "day_label": "Day 7",
+      "day_number": 7,
+      "title": "Strength",
+      "focus": "strength",
+      "load_areas": [
+        "legs",
+        "full"
+      ],
+      "intensity": "medium",
+      "minutes": 35,
+      "operational": true
+    },
+    {
+      "session_id": "FN-SM-D8",
+      "program_id": "FN-SM",
+      "day_label": "Day 8",
+      "day_number": 8,
+      "title": "Power & carries",
+      "focus": "power",
+      "load_areas": [
+        "legs",
+        "grip"
+      ],
+      "intensity": "high",
+      "minutes": 30,
+      "operational": true
+    },
+    {
+      "session_id": "FN-SM-D9",
+      "program_id": "FN-SM",
+      "day_label": "Day 9",
+      "day_number": 9,
+      "title": "Strength",
+      "focus": "strength",
+      "load_areas": [
+        "legs",
+        "full"
+      ],
+      "intensity": "medium",
+      "minutes": 35,
+      "operational": true
+    },
+    {
+      "session_id": "FN-SM-D10",
+      "program_id": "FN-SM",
+      "day_label": "Day 10",
+      "day_number": 10,
+      "title": "Mobility",
+      "focus": "mobility",
+      "load_areas": [
+        "mobility"
+      ],
+      "intensity": "low",
+      "minutes": 20,
+      "operational": true
+    },
+    {
+      "session_id": "FN-SM-D11",
+      "program_id": "FN-SM",
+      "day_label": "Day 11",
+      "day_number": 11,
+      "title": "Strength",
+      "focus": "strength",
+      "load_areas": [
+        "legs",
+        "full"
+      ],
+      "intensity": "medium",
+      "minutes": 35,
+      "operational": true
+    },
+    {
+      "session_id": "FN-SM-D12",
+      "program_id": "FN-SM",
+      "day_label": "Day 12",
+      "day_number": 12,
+      "title": "Power & carries",
+      "focus": "power",
+      "load_areas": [
+        "legs",
+        "grip"
+      ],
+      "intensity": "high",
+      "minutes": 30,
+      "operational": true
+    },
+    {
+      "session_id": "FN-SM-D13",
+      "program_id": "FN-SM",
+      "day_label": "Day 13",
+      "day_number": 13,
+      "title": "Strength",
+      "focus": "strength",
+      "load_areas": [
+        "legs",
+        "full"
+      ],
+      "intensity": "medium",
+      "minutes": 35,
+      "operational": true
+    },
+    {
+      "session_id": "FN-SM-D14",
+      "program_id": "FN-SM",
+      "day_label": "Day 14",
+      "day_number": 14,
+      "title": "Mobility",
+      "focus": "mobility",
+      "load_areas": [
+        "mobility"
+      ],
+      "intensity": "low",
+      "minutes": 20,
+      "operational": true
+    },
+    {
+      "session_id": "FN-SM-D15",
+      "program_id": "FN-SM",
+      "day_label": "Day 15",
+      "day_number": 15,
+      "title": "Strength",
+      "focus": "strength",
+      "load_areas": [
+        "legs",
+        "full"
+      ],
+      "intensity": "high",
+      "minutes": 35,
+      "operational": true
+    },
+    {
+      "session_id": "FN-SM-D16",
+      "program_id": "FN-SM",
+      "day_label": "Day 16",
+      "day_number": 16,
+      "title": "Power & carries",
+      "focus": "power",
+      "load_areas": [
+        "legs",
+        "grip"
+      ],
+      "intensity": "high",
+      "minutes": 30,
+      "operational": true
+    },
+    {
+      "session_id": "FN-SM-D17",
+      "program_id": "FN-SM",
+      "day_label": "Day 17",
+      "day_number": 17,
+      "title": "Strength",
+      "focus": "strength",
+      "load_areas": [
+        "legs",
+        "full"
+      ],
+      "intensity": "high",
+      "minutes": 35,
+      "operational": true
+    },
+    {
+      "session_id": "FN-SM-D18",
+      "program_id": "FN-SM",
+      "day_label": "Day 18",
+      "day_number": 18,
+      "title": "Mobility",
+      "focus": "mobility",
+      "load_areas": [
+        "mobility"
+      ],
+      "intensity": "low",
+      "minutes": 20,
+      "operational": true
+    },
+    {
+      "session_id": "FN-SM-D19",
+      "program_id": "FN-SM",
+      "day_label": "Day 19",
+      "day_number": 19,
+      "title": "Strength",
+      "focus": "strength",
+      "load_areas": [
+        "legs",
+        "full"
+      ],
+      "intensity": "high",
+      "minutes": 35,
+      "operational": true
+    },
+    {
+      "session_id": "FN-SM-D20",
+      "program_id": "FN-SM",
+      "day_label": "Day 20",
+      "day_number": 20,
+      "title": "Power & carries",
+      "focus": "power",
+      "load_areas": [
+        "legs",
+        "grip"
+      ],
+      "intensity": "high",
+      "minutes": 30,
+      "operational": true
+    },
+    {
+      "session_id": "RS-RC-D1",
+      "program_id": "RS-RC",
+      "day_label": "Day 1",
+      "day_number": 1,
+      "title": "Recovery & mobility",
+      "focus": "recovery",
+      "load_areas": [
+        "mobility"
+      ],
+      "intensity": "low",
+      "minutes": 15,
+      "operational": true
+    },
+    {
+      "session_id": "RS-RC-D2",
+      "program_id": "RS-RC",
+      "day_label": "Day 2",
+      "day_number": 2,
+      "title": "Recovery & mobility",
+      "focus": "recovery",
+      "load_areas": [
+        "mobility"
+      ],
+      "intensity": "low",
+      "minutes": 15,
+      "operational": true
+    },
+    {
+      "session_id": "RS-RC-D3",
+      "program_id": "RS-RC",
+      "day_label": "Day 3",
+      "day_number": 3,
+      "title": "Recovery & mobility",
+      "focus": "recovery",
+      "load_areas": [
+        "mobility"
+      ],
+      "intensity": "low",
+      "minutes": 15,
+      "operational": true
+    },
+    {
+      "session_id": "RS-RC-D4",
+      "program_id": "RS-RC",
+      "day_label": "Day 4",
+      "day_number": 4,
+      "title": "Recovery & mobility",
+      "focus": "recovery",
+      "load_areas": [
+        "mobility"
+      ],
+      "intensity": "low",
+      "minutes": 15,
+      "operational": true
+    },
+    {
+      "session_id": "RS-RC-D5",
+      "program_id": "RS-RC",
+      "day_label": "Day 5",
+      "day_number": 5,
+      "title": "Recovery & mobility",
+      "focus": "recovery",
+      "load_areas": [
+        "mobility"
+      ],
+      "intensity": "low",
+      "minutes": 15,
+      "operational": true
+    },
+    {
+      "session_id": "RS-RC-D6",
+      "program_id": "RS-RC",
+      "day_label": "Day 6",
+      "day_number": 6,
+      "title": "Recovery & mobility",
+      "focus": "recovery",
+      "load_areas": [
+        "mobility"
+      ],
+      "intensity": "low",
+      "minutes": 15,
+      "operational": true
+    },
+    {
+      "session_id": "RS-RC-D7",
+      "program_id": "RS-RC",
+      "day_label": "Day 7",
+      "day_number": 7,
+      "title": "Recovery & mobility",
+      "focus": "recovery",
+      "load_areas": [
+        "mobility"
+      ],
+      "intensity": "low",
+      "minutes": 20,
+      "operational": true
+    },
+    {
+      "session_id": "RS-RC-D8",
+      "program_id": "RS-RC",
+      "day_label": "Day 8",
+      "day_number": 8,
+      "title": "Recovery & mobility",
+      "focus": "recovery",
+      "load_areas": [
+        "mobility"
+      ],
+      "intensity": "low",
+      "minutes": 20,
+      "operational": true
+    },
+    {
+      "session_id": "RS-RC-D9",
+      "program_id": "RS-RC",
+      "day_label": "Day 9",
+      "day_number": 9,
+      "title": "Recovery & mobility",
+      "focus": "recovery",
+      "load_areas": [
+        "mobility"
+      ],
+      "intensity": "low",
+      "minutes": 20,
+      "operational": true
+    },
+    {
+      "session_id": "RS-RC-D10",
+      "program_id": "RS-RC",
+      "day_label": "Day 10",
+      "day_number": 10,
+      "title": "Recovery & mobility",
+      "focus": "recovery",
+      "load_areas": [
+        "mobility"
+      ],
+      "intensity": "low",
+      "minutes": 20,
+      "operational": true
+    },
+    {
+      "session_id": "RS-RC-D11",
+      "program_id": "RS-RC",
+      "day_label": "Day 11",
+      "day_number": 11,
+      "title": "Recovery & mobility",
+      "focus": "recovery",
+      "load_areas": [
+        "mobility"
+      ],
+      "intensity": "low",
+      "minutes": 20,
+      "operational": true
+    },
+    {
+      "session_id": "RS-RC-D12",
+      "program_id": "RS-RC",
+      "day_label": "Day 12",
+      "day_number": 12,
+      "title": "Recovery & mobility",
+      "focus": "recovery",
+      "load_areas": [
+        "mobility"
+      ],
+      "intensity": "low",
+      "minutes": 20,
+      "operational": true
+    }
+  ],
+  "exercises": [
+    {
+      "exercise_id": "DS-BB-E001",
+      "program_id": "DS-BB",
+      "name": "Easy jog and skips",
+      "load_area": "legs",
+      "how_to": "Jog 2 laps, then A-skips and side shuffles."
+    },
+    {
+      "exercise_id": "DS-BB-E002",
+      "program_id": "DS-BB",
+      "name": "Band arm-care series",
+      "load_area": "arm",
+      "how_to": "Light band: external rotation, pull-aparts, Ys and Ts, slow and controlled."
+    },
+    {
+      "exercise_id": "DS-BB-E003",
+      "program_id": "DS-BB",
+      "name": "Wrist weight flips",
+      "load_area": "arm",
+      "how_to": "Light (1 lb) wrist weight; flip forward/back and side to side."
+    },
+    {
+      "exercise_id": "DS-BB-E004",
+      "program_id": "DS-BB",
+      "name": "Progressive catch play",
+      "load_area": "arm",
+      "how_to": "Start at 30 ft, step back as the arm warms up; stop before any strain."
+    },
+    {
+      "exercise_id": "DS-BB-E005",
+      "program_id": "DS-BB",
+      "name": "Kneeling throws",
+      "load_area": "arm",
+      "how_to": "One knee down, throw to a partner at 30 ft focusing on upper-body path."
+    },
+    {
+      "exercise_id": "DS-BB-E006",
+      "program_id": "DS-BB",
+      "name": "Rocker throws",
+      "load_area": "arm",
+      "how_to": "Feet set, rock back and throw to a target; smooth tempo, not max effort."
+    },
+    {
+      "exercise_id": "DS-BB-E007",
+      "program_id": "DS-BB",
+      "name": "Long toss (arc)",
+      "load_area": "arm",
+      "how_to": "Throw with an arc out to a comfortable distance; never past 150 ft."
+    },
+    {
+      "exercise_id": "DS-BB-E008",
+      "program_id": "DS-BB",
+      "name": "Flat-ground pulldowns",
+      "load_area": "arm",
+      "how_to": "Throw on a line from long toss distance back in; moderate effort."
+    },
+    {
+      "exercise_id": "DS-BB-E009",
+      "program_id": "DS-BB",
+      "name": "Tee work – line drives",
+      "load_area": "rotational",
+      "how_to": "Hit off a tee into a net; aim for line drives up the middle."
+    },
+    {
+      "exercise_id": "DS-BB-E010",
+      "program_id": "DS-BB",
+      "name": "Front soft toss",
+      "load_area": "rotational",
+      "how_to": "Partner tosses from behind a screen; short, quick swings."
+    },
+    {
+      "exercise_id": "DS-BB-E011",
+      "program_id": "DS-BB",
+      "name": "One-hand drills",
+      "load_area": "rotational",
+      "how_to": "Top-hand and bottom-hand swings with a light bat off a tee."
+    },
+    {
+      "exercise_id": "DS-BB-E012",
+      "program_id": "DS-BB",
+      "name": "Med ball rotational throws",
+      "load_area": "rotational",
+      "how_to": "4–6 lb ball, side-on throws into a wall; drive from the back hip."
+    },
+    {
+      "exercise_id": "DS-BB-E013",
+      "program_id": "DS-BB",
+      "name": "Dry swings to a mirror",
+      "load_area": "rotational",
+      "how_to": "Slow swings checking stance, load and finish."
+    },
+    {
+      "exercise_id": "DS-BB-E014",
+      "program_id": "DS-BB",
+      "name": "Ground ball footwork",
+      "load_area": "legs",
+      "how_to": "Partner rolls grounders; field, set feet, mimic the throw without throwing."
+    },
+    {
+      "exercise_id": "DS-BB-E015",
+      "program_id": "DS-BB",
+      "name": "Agility ladder",
+      "load_area": "legs",
+      "how_to": "In-in-out-out, lateral shuffles, icky shuffle; quick feet."
+    },
+    {
+      "exercise_id": "DS-BB-E016",
+      "program_id": "DS-BB",
+      "name": "Base-running sprints",
+      "load_area": "legs",
+      "how_to": "Home to first at full speed, walk back to recover."
+    },
+    {
+      "exercise_id": "DS-BB-E017",
+      "program_id": "DS-BB",
+      "name": "Gentle shoulder stretches",
+      "load_area": "mobility",
+      "how_to": "Cross-body and doorway stretch; no pain, just a mild stretch."
+    },
+    {
+      "exercise_id": "DS-BB-E018",
+      "program_id": "DS-BB",
+      "name": "Walk and breathe",
+      "load_area": "mobility",
+      "how_to": "Easy walk with slow nasal breathing to cool down."
+    },
+    {
+      "exercise_id": "MR-WR-E001",
+      "program_id": "MR-WR",
+      "name": "Mat jog and partner-free stance walks",
+      "load_area": "legs",
+      "how_to": "Light jog then stance-and-motion walks around the room."
+    },
+    {
+      "exercise_id": "MR-WR-E002",
+      "program_id": "MR-WR",
+      "name": "Neck mobility circles",
+      "load_area": "mobility",
+      "how_to": "Slow neck rolls and gentle side bends; no bridging under load."
+    },
+    {
+      "exercise_id": "MR-WR-E003",
+      "program_id": "MR-WR",
+      "name": "Shadow wrestling",
+      "load_area": "full",
+      "how_to": "Shots, sprawls and stand-ups with no partner at a controlled pace."
+    },
+    {
+      "exercise_id": "MR-WR-E004",
+      "program_id": "MR-WR",
+      "name": "Stance and motion drill",
+      "load_area": "legs",
+      "how_to": "Hold a good stance, move forward/back/side for intervals."
+    },
+    {
+      "exercise_id": "MR-WR-E005",
+      "program_id": "MR-WR",
+      "name": "Penetration step reps",
+      "load_area": "legs",
+      "how_to": "Level change and penetration step, alternating lead leg."
+    },
+    {
+      "exercise_id": "MR-WR-E006",
+      "program_id": "MR-WR",
+      "name": "Sprawl intervals",
+      "load_area": "full",
+      "how_to": "Sprawl, return to stance; work/rest intervals."
+    },
+    {
+      "exercise_id": "MR-WR-E007",
+      "program_id": "MR-WR",
+      "name": "Stand-up from bottom (solo)",
+      "load_area": "full",
+      "how_to": "From referee's position, explode to a stand-up and hand fight."
+    },
+    {
+      "exercise_id": "MR-WR-E008",
+      "program_id": "MR-WR",
+      "name": "Towel grip hangs",
+      "load_area": "grip",
+      "how_to": "Hang from a towel over a bar or squeeze a towel hard for time."
+    },
+    {
+      "exercise_id": "MR-WR-E009",
+      "program_id": "MR-WR",
+      "name": "Plate or book pinch hold",
+      "load_area": "grip",
+      "how_to": "Pinch a light plate or thick book between fingers and thumb."
+    },
+    {
+      "exercise_id": "MR-WR-E010",
+      "program_id": "MR-WR",
+      "name": "Rope or band pulls",
+      "load_area": "grip",
+      "how_to": "Hand-over-hand pulls with a towel/rope looped on a post."
+    },
+    {
+      "exercise_id": "MR-WR-E011",
+      "program_id": "MR-WR",
+      "name": "Bear crawls",
+      "load_area": "full",
+      "how_to": "Crawl forward and back keeping hips low."
+    },
+    {
+      "exercise_id": "MR-WR-E012",
+      "program_id": "MR-WR",
+      "name": "Shuttle runs",
+      "load_area": "legs",
+      "how_to": "Short shuttles across the mat with full recovery."
+    },
+    {
+      "exercise_id": "MR-WR-E013",
+      "program_id": "MR-WR",
+      "name": "Hip heists",
+      "load_area": "full",
+      "how_to": "From seated, turn hips and switch base quickly, both sides."
+    },
+    {
+      "exercise_id": "MR-WR-E014",
+      "program_id": "MR-WR",
+      "name": "Hip and hamstring stretch",
+      "load_area": "mobility",
+      "how_to": "Butterfly, pigeon and seated hamstring stretch, 30 s each."
+    },
+    {
+      "exercise_id": "MR-WR-E015",
+      "program_id": "MR-WR",
+      "name": "Box breathing",
+      "load_area": "mobility",
+      "how_to": "Breathe in 4 s, hold 4 s, out 4 s, hold 4 s."
+    },
+    {
+      "exercise_id": "FN-SM-E001",
+      "program_id": "FN-SM",
+      "name": "World's greatest stretch",
+      "load_area": "mobility",
+      "how_to": "Lunge, elbow to instep, rotate and reach to the ceiling."
+    },
+    {
+      "exercise_id": "FN-SM-E002",
+      "program_id": "FN-SM",
+      "name": "Jumping jacks and skips",
+      "load_area": "full",
+      "how_to": "Easy rhythm to raise the heart rate."
+    },
+    {
+      "exercise_id": "FN-SM-E003",
+      "program_id": "FN-SM",
+      "name": "Goblet squat",
+      "load_area": "legs",
+      "how_to": "Light dumbbell at the chest; sit between the heels, chest tall."
+    },
+    {
+      "exercise_id": "FN-SM-E004",
+      "program_id": "FN-SM",
+      "name": "Split squat",
+      "load_area": "legs",
+      "how_to": "Long stance, lower the back knee gently toward the floor."
+    },
+    {
+      "exercise_id": "FN-SM-E005",
+      "program_id": "FN-SM",
+      "name": "Dowel hip hinge",
+      "load_area": "legs",
+      "how_to": "Dowel on the back, push hips back with a flat back."
+    },
+    {
+      "exercise_id": "FN-SM-E006",
+      "program_id": "FN-SM",
+      "name": "Single-leg RDL (bodyweight)",
+      "load_area": "legs",
+      "how_to": "Balance on one leg, hinge forward, return tall."
+    },
+    {
+      "exercise_id": "FN-SM-E007",
+      "program_id": "FN-SM",
+      "name": "Push-ups (incline if needed)",
+      "load_area": "full",
+      "how_to": "Straight body line; use a bench to make it easier."
+    },
+    {
+      "exercise_id": "FN-SM-E008",
+      "program_id": "FN-SM",
+      "name": "Band or dumbbell row",
+      "load_area": "full",
+      "how_to": "Pull elbow to the hip, squeeze shoulder blade."
+    },
+    {
+      "exercise_id": "FN-SM-E009",
+      "program_id": "FN-SM",
+      "name": "Plank and side plank",
+      "load_area": "full",
+      "how_to": "Hold a straight line; stop when form breaks."
+    },
+    {
+      "exercise_id": "FN-SM-E010",
+      "program_id": "FN-SM",
+      "name": "Dead bug",
+      "load_area": "full",
+      "how_to": "Back flat on the floor, opposite arm and leg extend slowly."
+    },
+    {
+      "exercise_id": "FN-SM-E011",
+      "program_id": "FN-SM",
+      "name": "Low box or line jumps",
+      "load_area": "legs",
+      "how_to": "Small jumps, soft landings, reset between reps."
+    },
+    {
+      "exercise_id": "FN-SM-E012",
+      "program_id": "FN-SM",
+      "name": "Farmer carry",
+      "load_area": "grip",
+      "how_to": "Moderate dumbbells, walk tall for distance."
+    },
+    {
+      "exercise_id": "FN-SM-E013",
+      "program_id": "FN-SM",
+      "name": "90/90 hip switches",
+      "load_area": "mobility",
+      "how_to": "Seated, rotate knees side to side with a tall back."
+    },
+    {
+      "exercise_id": "FN-SM-E014",
+      "program_id": "FN-SM",
+      "name": "Open-book T-spine rotations",
+      "load_area": "mobility",
+      "how_to": "Side-lying, rotate the top arm open and breathe."
+    },
+    {
+      "exercise_id": "FN-SM-E015",
+      "program_id": "FN-SM",
+      "name": "Foam roll",
+      "load_area": "mobility",
+      "how_to": "Quads, calves, upper back, 30 s each."
+    },
+    {
+      "exercise_id": "RS-RC-E001",
+      "program_id": "RS-RC",
+      "name": "Easy walk",
+      "load_area": "mobility",
+      "how_to": "Relaxed walk outside or on a treadmill."
+    },
+    {
+      "exercise_id": "RS-RC-E002",
+      "program_id": "RS-RC",
+      "name": "Foam roll",
+      "load_area": "mobility",
+      "how_to": "Quads, calves, glutes and upper back, 30-45 s each."
+    },
+    {
+      "exercise_id": "RS-RC-E003",
+      "program_id": "RS-RC",
+      "name": "Cat-cow",
+      "load_area": "mobility",
+      "how_to": "On hands and knees, slowly round and arch the back."
+    },
+    {
+      "exercise_id": "RS-RC-E004",
+      "program_id": "RS-RC",
+      "name": "Child's pose with side reach",
+      "load_area": "mobility",
+      "how_to": "Sit back on heels, reach arms long to each side."
+    },
+    {
+      "exercise_id": "RS-RC-E005",
+      "program_id": "RS-RC",
+      "name": "90/90 hip switches",
+      "load_area": "mobility",
+      "how_to": "Seated, rotate knees side to side with a tall back."
+    },
+    {
+      "exercise_id": "RS-RC-E006",
+      "program_id": "RS-RC",
+      "name": "Lying hamstring stretch with band",
+      "load_area": "mobility",
+      "how_to": "Keep the other leg flat; gentle stretch only."
+    },
+    {
+      "exercise_id": "RS-RC-E007",
+      "program_id": "RS-RC",
+      "name": "Thread the needle",
+      "load_area": "mobility",
+      "how_to": "On hands and knees, slide one arm under the body and rotate."
+    },
+    {
+      "exercise_id": "RS-RC-E008",
+      "program_id": "RS-RC",
+      "name": "Ankle circles and calf stretch",
+      "load_area": "mobility",
+      "how_to": "Slow circles, then wall calf stretch."
+    },
+    {
+      "exercise_id": "RS-RC-E009",
+      "program_id": "RS-RC",
+      "name": "Belly breathing",
+      "load_area": "mobility",
+      "how_to": "Lie on your back, slow breaths into the belly."
+    }
+  ],
+  "session_exercises": [
+    {
+      "session_id": "DS-BB-D1",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "DS-BB-D1",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E002",
+      "prescription": "2 x 12 each exercise"
+    },
+    {
+      "session_id": "DS-BB-D1",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "DS-BB-E003",
+      "prescription": "2 x 10 each direction"
+    },
+    {
+      "session_id": "DS-BB-D1",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "DS-BB-E005",
+      "prescription": "2 x 10 throws"
+    },
+    {
+      "session_id": "DS-BB-D1",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "DS-BB-E004",
+      "prescription": "25 throws, max 60 ft"
+    },
+    {
+      "session_id": "DS-BB-D1",
+      "sequence": 6,
+      "section": "Cool-down",
+      "exercise_id": "DS-BB-E017",
+      "prescription": "2 x 30 s each side"
+    },
+    {
+      "session_id": "DS-BB-D2",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "DS-BB-D2",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E013",
+      "prescription": "10 slow swings"
+    },
+    {
+      "session_id": "DS-BB-D2",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "DS-BB-E013",
+      "prescription": "2 x 10 swings"
+    },
+    {
+      "session_id": "DS-BB-D2",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "DS-BB-E011",
+      "prescription": "2 x 8 each hand"
+    },
+    {
+      "session_id": "DS-BB-D2",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "DS-BB-E009",
+      "prescription": "3 x 10 swings"
+    },
+    {
+      "session_id": "DS-BB-D2",
+      "sequence": 6,
+      "section": "Cool-down",
+      "exercise_id": "DS-BB-E018",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "DS-BB-D3",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "DS-BB-D3",
+      "sequence": 2,
+      "section": "Main",
+      "exercise_id": "DS-BB-E014",
+      "prescription": "3 x 8 grounders"
+    },
+    {
+      "session_id": "DS-BB-D3",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "DS-BB-E015",
+      "prescription": "4 patterns x 2"
+    },
+    {
+      "session_id": "DS-BB-D3",
+      "sequence": 4,
+      "section": "Cool-down",
+      "exercise_id": "DS-BB-E018",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "DS-BB-D4",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "DS-BB-D4",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E002",
+      "prescription": "2 x 12 each exercise"
+    },
+    {
+      "session_id": "DS-BB-D4",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "DS-BB-E003",
+      "prescription": "2 x 10 each direction"
+    },
+    {
+      "session_id": "DS-BB-D4",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "DS-BB-E005",
+      "prescription": "2 x 10 throws"
+    },
+    {
+      "session_id": "DS-BB-D4",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "DS-BB-E004",
+      "prescription": "25 throws, max 60 ft"
+    },
+    {
+      "session_id": "DS-BB-D4",
+      "sequence": 6,
+      "section": "Cool-down",
+      "exercise_id": "DS-BB-E017",
+      "prescription": "2 x 30 s each side"
+    },
+    {
+      "session_id": "DS-BB-D5",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "DS-BB-D5",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E013",
+      "prescription": "10 slow swings"
+    },
+    {
+      "session_id": "DS-BB-D5",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "DS-BB-E013",
+      "prescription": "2 x 10 swings"
+    },
+    {
+      "session_id": "DS-BB-D5",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "DS-BB-E011",
+      "prescription": "2 x 8 each hand"
+    },
+    {
+      "session_id": "DS-BB-D5",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "DS-BB-E009",
+      "prescription": "3 x 10 swings"
+    },
+    {
+      "session_id": "DS-BB-D5",
+      "sequence": 6,
+      "section": "Cool-down",
+      "exercise_id": "DS-BB-E018",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "DS-BB-D6",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "DS-BB-D6",
+      "sequence": 2,
+      "section": "Main",
+      "exercise_id": "DS-BB-E014",
+      "prescription": "3 x 8 grounders"
+    },
+    {
+      "session_id": "DS-BB-D6",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "DS-BB-E015",
+      "prescription": "4 patterns x 2"
+    },
+    {
+      "session_id": "DS-BB-D6",
+      "sequence": 4,
+      "section": "Cool-down",
+      "exercise_id": "DS-BB-E018",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "DS-BB-D7",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "DS-BB-D7",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E002",
+      "prescription": "2 x 12 each exercise"
+    },
+    {
+      "session_id": "DS-BB-D7",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "DS-BB-E003",
+      "prescription": "2 x 12 each direction"
+    },
+    {
+      "session_id": "DS-BB-D7",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "DS-BB-E006",
+      "prescription": "2 x 10 throws"
+    },
+    {
+      "session_id": "DS-BB-D7",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "DS-BB-E004",
+      "prescription": "30 throws, max 90 ft"
+    },
+    {
+      "session_id": "DS-BB-D7",
+      "sequence": 6,
+      "section": "Main",
+      "exercise_id": "DS-BB-E007",
+      "prescription": "10 throws, max 120 ft"
+    },
+    {
+      "session_id": "DS-BB-D7",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "DS-BB-E017",
+      "prescription": "2 x 30 s each side"
+    },
+    {
+      "session_id": "DS-BB-D8",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "DS-BB-D8",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E013",
+      "prescription": "10 slow swings"
+    },
+    {
+      "session_id": "DS-BB-D8",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "DS-BB-E011",
+      "prescription": "2 x 10 each hand"
+    },
+    {
+      "session_id": "DS-BB-D8",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "DS-BB-E009",
+      "prescription": "3 x 12 swings"
+    },
+    {
+      "session_id": "DS-BB-D8",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "DS-BB-E010",
+      "prescription": "3 x 10 swings"
+    },
+    {
+      "session_id": "DS-BB-D8",
+      "sequence": 6,
+      "section": "Main",
+      "exercise_id": "DS-BB-E012",
+      "prescription": "2 x 6 each side"
+    },
+    {
+      "session_id": "DS-BB-D8",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "DS-BB-E018",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "DS-BB-D9",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "DS-BB-D9",
+      "sequence": 2,
+      "section": "Main",
+      "exercise_id": "DS-BB-E014",
+      "prescription": "4 x 8 grounders"
+    },
+    {
+      "session_id": "DS-BB-D9",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "DS-BB-E015",
+      "prescription": "5 patterns x 2"
+    },
+    {
+      "session_id": "DS-BB-D9",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "DS-BB-E016",
+      "prescription": "4 sprints"
+    },
+    {
+      "session_id": "DS-BB-D9",
+      "sequence": 5,
+      "section": "Cool-down",
+      "exercise_id": "DS-BB-E018",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "DS-BB-D10",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "DS-BB-D10",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E002",
+      "prescription": "2 x 12 each exercise"
+    },
+    {
+      "session_id": "DS-BB-D10",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "DS-BB-E003",
+      "prescription": "2 x 12 each direction"
+    },
+    {
+      "session_id": "DS-BB-D10",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "DS-BB-E006",
+      "prescription": "2 x 10 throws"
+    },
+    {
+      "session_id": "DS-BB-D10",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "DS-BB-E004",
+      "prescription": "30 throws, max 90 ft"
+    },
+    {
+      "session_id": "DS-BB-D10",
+      "sequence": 6,
+      "section": "Main",
+      "exercise_id": "DS-BB-E007",
+      "prescription": "10 throws, max 120 ft"
+    },
+    {
+      "session_id": "DS-BB-D10",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "DS-BB-E017",
+      "prescription": "2 x 30 s each side"
+    },
+    {
+      "session_id": "DS-BB-D11",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "DS-BB-D11",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E013",
+      "prescription": "10 slow swings"
+    },
+    {
+      "session_id": "DS-BB-D11",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "DS-BB-E011",
+      "prescription": "2 x 10 each hand"
+    },
+    {
+      "session_id": "DS-BB-D11",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "DS-BB-E009",
+      "prescription": "3 x 12 swings"
+    },
+    {
+      "session_id": "DS-BB-D11",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "DS-BB-E010",
+      "prescription": "3 x 10 swings"
+    },
+    {
+      "session_id": "DS-BB-D11",
+      "sequence": 6,
+      "section": "Main",
+      "exercise_id": "DS-BB-E012",
+      "prescription": "2 x 6 each side"
+    },
+    {
+      "session_id": "DS-BB-D11",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "DS-BB-E018",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "DS-BB-D12",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "DS-BB-D12",
+      "sequence": 2,
+      "section": "Main",
+      "exercise_id": "DS-BB-E014",
+      "prescription": "4 x 8 grounders"
+    },
+    {
+      "session_id": "DS-BB-D12",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "DS-BB-E015",
+      "prescription": "5 patterns x 2"
+    },
+    {
+      "session_id": "DS-BB-D12",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "DS-BB-E016",
+      "prescription": "4 sprints"
+    },
+    {
+      "session_id": "DS-BB-D12",
+      "sequence": 5,
+      "section": "Cool-down",
+      "exercise_id": "DS-BB-E018",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "DS-BB-D13",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "DS-BB-D13",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E002",
+      "prescription": "2 x 12 each exercise"
+    },
+    {
+      "session_id": "DS-BB-D13",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "DS-BB-E003",
+      "prescription": "2 x 12 each direction"
+    },
+    {
+      "session_id": "DS-BB-D13",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "DS-BB-E006",
+      "prescription": "2 x 10 throws"
+    },
+    {
+      "session_id": "DS-BB-D13",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "DS-BB-E004",
+      "prescription": "30 throws, max 90 ft"
+    },
+    {
+      "session_id": "DS-BB-D13",
+      "sequence": 6,
+      "section": "Main",
+      "exercise_id": "DS-BB-E007",
+      "prescription": "10 throws, max 120 ft"
+    },
+    {
+      "session_id": "DS-BB-D13",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "DS-BB-E017",
+      "prescription": "2 x 30 s each side"
+    },
+    {
+      "session_id": "DS-BB-D14",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "DS-BB-D14",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E013",
+      "prescription": "10 slow swings"
+    },
+    {
+      "session_id": "DS-BB-D14",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "DS-BB-E011",
+      "prescription": "2 x 10 each hand"
+    },
+    {
+      "session_id": "DS-BB-D14",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "DS-BB-E009",
+      "prescription": "3 x 12 swings"
+    },
+    {
+      "session_id": "DS-BB-D14",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "DS-BB-E010",
+      "prescription": "3 x 10 swings"
+    },
+    {
+      "session_id": "DS-BB-D14",
+      "sequence": 6,
+      "section": "Main",
+      "exercise_id": "DS-BB-E012",
+      "prescription": "2 x 6 each side"
+    },
+    {
+      "session_id": "DS-BB-D14",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "DS-BB-E018",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "DS-BB-D15",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "DS-BB-D15",
+      "sequence": 2,
+      "section": "Main",
+      "exercise_id": "DS-BB-E014",
+      "prescription": "4 x 10 grounders"
+    },
+    {
+      "session_id": "DS-BB-D15",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "DS-BB-E015",
+      "prescription": "6 patterns x 2"
+    },
+    {
+      "session_id": "DS-BB-D15",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "DS-BB-E016",
+      "prescription": "6 sprints"
+    },
+    {
+      "session_id": "DS-BB-D15",
+      "sequence": 5,
+      "section": "Cool-down",
+      "exercise_id": "DS-BB-E018",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "DS-BB-D16",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "DS-BB-D16",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E002",
+      "prescription": "2 x 12 each exercise"
+    },
+    {
+      "session_id": "DS-BB-D16",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "DS-BB-E006",
+      "prescription": "2 x 10 throws"
+    },
+    {
+      "session_id": "DS-BB-D16",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "DS-BB-E007",
+      "prescription": "12 throws, max 150 ft"
+    },
+    {
+      "session_id": "DS-BB-D16",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "DS-BB-E008",
+      "prescription": "8 throws, moderate effort"
+    },
+    {
+      "session_id": "DS-BB-D16",
+      "sequence": 6,
+      "section": "Cool-down",
+      "exercise_id": "DS-BB-E017",
+      "prescription": "2 x 30 s each side"
+    },
+    {
+      "session_id": "DS-BB-D17",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "DS-BB-D17",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E013",
+      "prescription": "10 slow swings"
+    },
+    {
+      "session_id": "DS-BB-D17",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "DS-BB-E009",
+      "prescription": "2 x 12 swings"
+    },
+    {
+      "session_id": "DS-BB-D17",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "DS-BB-E010",
+      "prescription": "4 x 10 swings"
+    },
+    {
+      "session_id": "DS-BB-D17",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "DS-BB-E012",
+      "prescription": "3 x 6 each side"
+    },
+    {
+      "session_id": "DS-BB-D17",
+      "sequence": 6,
+      "section": "Cool-down",
+      "exercise_id": "DS-BB-E018",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "DS-BB-D18",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "DS-BB-D18",
+      "sequence": 2,
+      "section": "Main",
+      "exercise_id": "DS-BB-E014",
+      "prescription": "4 x 10 grounders"
+    },
+    {
+      "session_id": "DS-BB-D18",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "DS-BB-E015",
+      "prescription": "6 patterns x 2"
+    },
+    {
+      "session_id": "DS-BB-D18",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "DS-BB-E016",
+      "prescription": "6 sprints"
+    },
+    {
+      "session_id": "DS-BB-D18",
+      "sequence": 5,
+      "section": "Cool-down",
+      "exercise_id": "DS-BB-E018",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "DS-BB-D19",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "DS-BB-D19",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E002",
+      "prescription": "2 x 12 each exercise"
+    },
+    {
+      "session_id": "DS-BB-D19",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "DS-BB-E006",
+      "prescription": "2 x 10 throws"
+    },
+    {
+      "session_id": "DS-BB-D19",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "DS-BB-E007",
+      "prescription": "12 throws, max 150 ft"
+    },
+    {
+      "session_id": "DS-BB-D19",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "DS-BB-E008",
+      "prescription": "8 throws, moderate effort"
+    },
+    {
+      "session_id": "DS-BB-D19",
+      "sequence": 6,
+      "section": "Cool-down",
+      "exercise_id": "DS-BB-E017",
+      "prescription": "2 x 30 s each side"
+    },
+    {
+      "session_id": "DS-BB-D20",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "DS-BB-D20",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "DS-BB-E013",
+      "prescription": "10 slow swings"
+    },
+    {
+      "session_id": "DS-BB-D20",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "DS-BB-E009",
+      "prescription": "2 x 12 swings"
+    },
+    {
+      "session_id": "DS-BB-D20",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "DS-BB-E010",
+      "prescription": "4 x 10 swings"
+    },
+    {
+      "session_id": "DS-BB-D20",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "DS-BB-E012",
+      "prescription": "3 x 6 each side"
+    },
+    {
+      "session_id": "DS-BB-D20",
+      "sequence": 6,
+      "section": "Cool-down",
+      "exercise_id": "DS-BB-E018",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "MR-WR-D1",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "MR-WR-D1",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E002",
+      "prescription": "1 min"
+    },
+    {
+      "session_id": "MR-WR-D1",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "MR-WR-E004",
+      "prescription": "4 x 30 s"
+    },
+    {
+      "session_id": "MR-WR-D1",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "MR-WR-E005",
+      "prescription": "3 x 8 each leg"
+    },
+    {
+      "session_id": "MR-WR-D1",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "MR-WR-E007",
+      "prescription": "3 x 8"
+    },
+    {
+      "session_id": "MR-WR-D1",
+      "sequence": 6,
+      "section": "Main",
+      "exercise_id": "MR-WR-E003",
+      "prescription": "3 x 1 min"
+    },
+    {
+      "session_id": "MR-WR-D1",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "MR-WR-E014",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "MR-WR-D1",
+      "sequence": 8,
+      "section": "Cool-down",
+      "exercise_id": "MR-WR-E015",
+      "prescription": "2 min"
+    },
+    {
+      "session_id": "MR-WR-D2",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "MR-WR-D2",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E002",
+      "prescription": "1 min"
+    },
+    {
+      "session_id": "MR-WR-D2",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "MR-WR-E008",
+      "prescription": "3 x 20 s"
+    },
+    {
+      "session_id": "MR-WR-D2",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "MR-WR-E009",
+      "prescription": "3 x 20 s"
+    },
+    {
+      "session_id": "MR-WR-D2",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "MR-WR-E010",
+      "prescription": "2 x 30 s"
+    },
+    {
+      "session_id": "MR-WR-D2",
+      "sequence": 6,
+      "section": "Cool-down",
+      "exercise_id": "MR-WR-E014",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "MR-WR-D2",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "MR-WR-E015",
+      "prescription": "2 min"
+    },
+    {
+      "session_id": "MR-WR-D3",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "MR-WR-D3",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E002",
+      "prescription": "1 min"
+    },
+    {
+      "session_id": "MR-WR-D3",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "MR-WR-E006",
+      "prescription": "6 x 20 s on / 40 s off"
+    },
+    {
+      "session_id": "MR-WR-D3",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "MR-WR-E011",
+      "prescription": "3 x 10 m"
+    },
+    {
+      "session_id": "MR-WR-D3",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "MR-WR-E012",
+      "prescription": "4 shuttles"
+    },
+    {
+      "session_id": "MR-WR-D3",
+      "sequence": 6,
+      "section": "Main",
+      "exercise_id": "MR-WR-E013",
+      "prescription": "3 x 8 each side"
+    },
+    {
+      "session_id": "MR-WR-D3",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "MR-WR-E014",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "MR-WR-D3",
+      "sequence": 8,
+      "section": "Cool-down",
+      "exercise_id": "MR-WR-E015",
+      "prescription": "2 min"
+    },
+    {
+      "session_id": "MR-WR-D4",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E002",
+      "prescription": "2 min"
+    },
+    {
+      "session_id": "MR-WR-D4",
+      "sequence": 2,
+      "section": "Main",
+      "exercise_id": "MR-WR-E013",
+      "prescription": "2 x 6 each side, slow"
+    },
+    {
+      "session_id": "MR-WR-D4",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "MR-WR-E014",
+      "prescription": "10 min"
+    },
+    {
+      "session_id": "MR-WR-D4",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "MR-WR-E015",
+      "prescription": "3 min"
+    },
+    {
+      "session_id": "MR-WR-D5",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "MR-WR-D5",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E002",
+      "prescription": "1 min"
+    },
+    {
+      "session_id": "MR-WR-D5",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "MR-WR-E004",
+      "prescription": "4 x 30 s"
+    },
+    {
+      "session_id": "MR-WR-D5",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "MR-WR-E005",
+      "prescription": "3 x 8 each leg"
+    },
+    {
+      "session_id": "MR-WR-D5",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "MR-WR-E007",
+      "prescription": "3 x 8"
+    },
+    {
+      "session_id": "MR-WR-D5",
+      "sequence": 6,
+      "section": "Main",
+      "exercise_id": "MR-WR-E003",
+      "prescription": "3 x 1 min"
+    },
+    {
+      "session_id": "MR-WR-D5",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "MR-WR-E014",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "MR-WR-D5",
+      "sequence": 8,
+      "section": "Cool-down",
+      "exercise_id": "MR-WR-E015",
+      "prescription": "2 min"
+    },
+    {
+      "session_id": "MR-WR-D6",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "MR-WR-D6",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E002",
+      "prescription": "1 min"
+    },
+    {
+      "session_id": "MR-WR-D6",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "MR-WR-E008",
+      "prescription": "3 x 20 s"
+    },
+    {
+      "session_id": "MR-WR-D6",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "MR-WR-E009",
+      "prescription": "3 x 20 s"
+    },
+    {
+      "session_id": "MR-WR-D6",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "MR-WR-E010",
+      "prescription": "2 x 30 s"
+    },
+    {
+      "session_id": "MR-WR-D6",
+      "sequence": 6,
+      "section": "Cool-down",
+      "exercise_id": "MR-WR-E014",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "MR-WR-D6",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "MR-WR-E015",
+      "prescription": "2 min"
+    },
+    {
+      "session_id": "MR-WR-D7",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "MR-WR-D7",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E002",
+      "prescription": "1 min"
+    },
+    {
+      "session_id": "MR-WR-D7",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "MR-WR-E006",
+      "prescription": "8 x 20 s on / 40 s off"
+    },
+    {
+      "session_id": "MR-WR-D7",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "MR-WR-E011",
+      "prescription": "4 x 10 m"
+    },
+    {
+      "session_id": "MR-WR-D7",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "MR-WR-E012",
+      "prescription": "5 shuttles"
+    },
+    {
+      "session_id": "MR-WR-D7",
+      "sequence": 6,
+      "section": "Main",
+      "exercise_id": "MR-WR-E013",
+      "prescription": "3 x 8 each side"
+    },
+    {
+      "session_id": "MR-WR-D7",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "MR-WR-E014",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "MR-WR-D7",
+      "sequence": 8,
+      "section": "Cool-down",
+      "exercise_id": "MR-WR-E015",
+      "prescription": "2 min"
+    },
+    {
+      "session_id": "MR-WR-D8",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E002",
+      "prescription": "2 min"
+    },
+    {
+      "session_id": "MR-WR-D8",
+      "sequence": 2,
+      "section": "Main",
+      "exercise_id": "MR-WR-E013",
+      "prescription": "2 x 6 each side, slow"
+    },
+    {
+      "session_id": "MR-WR-D8",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "MR-WR-E014",
+      "prescription": "10 min"
+    },
+    {
+      "session_id": "MR-WR-D8",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "MR-WR-E015",
+      "prescription": "3 min"
+    },
+    {
+      "session_id": "MR-WR-D9",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "MR-WR-D9",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E002",
+      "prescription": "1 min"
+    },
+    {
+      "session_id": "MR-WR-D9",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "MR-WR-E004",
+      "prescription": "4 x 30 s"
+    },
+    {
+      "session_id": "MR-WR-D9",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "MR-WR-E005",
+      "prescription": "4 x 8 each leg"
+    },
+    {
+      "session_id": "MR-WR-D9",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "MR-WR-E007",
+      "prescription": "4 x 8"
+    },
+    {
+      "session_id": "MR-WR-D9",
+      "sequence": 6,
+      "section": "Main",
+      "exercise_id": "MR-WR-E003",
+      "prescription": "4 x 1 min"
+    },
+    {
+      "session_id": "MR-WR-D9",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "MR-WR-E014",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "MR-WR-D9",
+      "sequence": 8,
+      "section": "Cool-down",
+      "exercise_id": "MR-WR-E015",
+      "prescription": "2 min"
+    },
+    {
+      "session_id": "MR-WR-D10",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "MR-WR-D10",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E002",
+      "prescription": "1 min"
+    },
+    {
+      "session_id": "MR-WR-D10",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "MR-WR-E008",
+      "prescription": "4 x 20 s"
+    },
+    {
+      "session_id": "MR-WR-D10",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "MR-WR-E009",
+      "prescription": "4 x 20 s"
+    },
+    {
+      "session_id": "MR-WR-D10",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "MR-WR-E010",
+      "prescription": "3 x 30 s"
+    },
+    {
+      "session_id": "MR-WR-D10",
+      "sequence": 6,
+      "section": "Cool-down",
+      "exercise_id": "MR-WR-E014",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "MR-WR-D10",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "MR-WR-E015",
+      "prescription": "2 min"
+    },
+    {
+      "session_id": "MR-WR-D11",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "MR-WR-D11",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E002",
+      "prescription": "1 min"
+    },
+    {
+      "session_id": "MR-WR-D11",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "MR-WR-E006",
+      "prescription": "8 x 20 s on / 40 s off"
+    },
+    {
+      "session_id": "MR-WR-D11",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "MR-WR-E011",
+      "prescription": "4 x 10 m"
+    },
+    {
+      "session_id": "MR-WR-D11",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "MR-WR-E012",
+      "prescription": "5 shuttles"
+    },
+    {
+      "session_id": "MR-WR-D11",
+      "sequence": 6,
+      "section": "Main",
+      "exercise_id": "MR-WR-E013",
+      "prescription": "3 x 8 each side"
+    },
+    {
+      "session_id": "MR-WR-D11",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "MR-WR-E014",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "MR-WR-D11",
+      "sequence": 8,
+      "section": "Cool-down",
+      "exercise_id": "MR-WR-E015",
+      "prescription": "2 min"
+    },
+    {
+      "session_id": "MR-WR-D12",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E002",
+      "prescription": "2 min"
+    },
+    {
+      "session_id": "MR-WR-D12",
+      "sequence": 2,
+      "section": "Main",
+      "exercise_id": "MR-WR-E013",
+      "prescription": "2 x 6 each side, slow"
+    },
+    {
+      "session_id": "MR-WR-D12",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "MR-WR-E014",
+      "prescription": "10 min"
+    },
+    {
+      "session_id": "MR-WR-D12",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "MR-WR-E015",
+      "prescription": "3 min"
+    },
+    {
+      "session_id": "MR-WR-D13",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "MR-WR-D13",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E002",
+      "prescription": "1 min"
+    },
+    {
+      "session_id": "MR-WR-D13",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "MR-WR-E004",
+      "prescription": "4 x 30 s"
+    },
+    {
+      "session_id": "MR-WR-D13",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "MR-WR-E005",
+      "prescription": "4 x 8 each leg"
+    },
+    {
+      "session_id": "MR-WR-D13",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "MR-WR-E007",
+      "prescription": "4 x 8"
+    },
+    {
+      "session_id": "MR-WR-D13",
+      "sequence": 6,
+      "section": "Main",
+      "exercise_id": "MR-WR-E003",
+      "prescription": "4 x 1 min"
+    },
+    {
+      "session_id": "MR-WR-D13",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "MR-WR-E014",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "MR-WR-D13",
+      "sequence": 8,
+      "section": "Cool-down",
+      "exercise_id": "MR-WR-E015",
+      "prescription": "2 min"
+    },
+    {
+      "session_id": "MR-WR-D14",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "MR-WR-D14",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E002",
+      "prescription": "1 min"
+    },
+    {
+      "session_id": "MR-WR-D14",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "MR-WR-E008",
+      "prescription": "4 x 20 s"
+    },
+    {
+      "session_id": "MR-WR-D14",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "MR-WR-E009",
+      "prescription": "4 x 20 s"
+    },
+    {
+      "session_id": "MR-WR-D14",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "MR-WR-E010",
+      "prescription": "3 x 30 s"
+    },
+    {
+      "session_id": "MR-WR-D14",
+      "sequence": 6,
+      "section": "Cool-down",
+      "exercise_id": "MR-WR-E014",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "MR-WR-D14",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "MR-WR-E015",
+      "prescription": "2 min"
+    },
+    {
+      "session_id": "MR-WR-D15",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "MR-WR-D15",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E002",
+      "prescription": "1 min"
+    },
+    {
+      "session_id": "MR-WR-D15",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "MR-WR-E006",
+      "prescription": "8 x 30 s on / 30 s off"
+    },
+    {
+      "session_id": "MR-WR-D15",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "MR-WR-E011",
+      "prescription": "5 x 10 m"
+    },
+    {
+      "session_id": "MR-WR-D15",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "MR-WR-E012",
+      "prescription": "6 shuttles"
+    },
+    {
+      "session_id": "MR-WR-D15",
+      "sequence": 6,
+      "section": "Main",
+      "exercise_id": "MR-WR-E013",
+      "prescription": "3 x 8 each side"
+    },
+    {
+      "session_id": "MR-WR-D15",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "MR-WR-E014",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "MR-WR-D15",
+      "sequence": 8,
+      "section": "Cool-down",
+      "exercise_id": "MR-WR-E015",
+      "prescription": "2 min"
+    },
+    {
+      "session_id": "MR-WR-D16",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E002",
+      "prescription": "2 min"
+    },
+    {
+      "session_id": "MR-WR-D16",
+      "sequence": 2,
+      "section": "Main",
+      "exercise_id": "MR-WR-E013",
+      "prescription": "2 x 6 each side, slow"
+    },
+    {
+      "session_id": "MR-WR-D16",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "MR-WR-E014",
+      "prescription": "10 min"
+    },
+    {
+      "session_id": "MR-WR-D16",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "MR-WR-E015",
+      "prescription": "3 min"
+    },
+    {
+      "session_id": "MR-WR-D17",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "MR-WR-D17",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E002",
+      "prescription": "1 min"
+    },
+    {
+      "session_id": "MR-WR-D17",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "MR-WR-E004",
+      "prescription": "4 x 30 s"
+    },
+    {
+      "session_id": "MR-WR-D17",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "MR-WR-E005",
+      "prescription": "4 x 10 each leg"
+    },
+    {
+      "session_id": "MR-WR-D17",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "MR-WR-E007",
+      "prescription": "4 x 10"
+    },
+    {
+      "session_id": "MR-WR-D17",
+      "sequence": 6,
+      "section": "Main",
+      "exercise_id": "MR-WR-E003",
+      "prescription": "5 x 1 min"
+    },
+    {
+      "session_id": "MR-WR-D17",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "MR-WR-E014",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "MR-WR-D17",
+      "sequence": 8,
+      "section": "Cool-down",
+      "exercise_id": "MR-WR-E015",
+      "prescription": "2 min"
+    },
+    {
+      "session_id": "MR-WR-D18",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "MR-WR-D18",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E002",
+      "prescription": "1 min"
+    },
+    {
+      "session_id": "MR-WR-D18",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "MR-WR-E008",
+      "prescription": "5 x 20 s"
+    },
+    {
+      "session_id": "MR-WR-D18",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "MR-WR-E009",
+      "prescription": "5 x 20 s"
+    },
+    {
+      "session_id": "MR-WR-D18",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "MR-WR-E010",
+      "prescription": "4 x 30 s"
+    },
+    {
+      "session_id": "MR-WR-D18",
+      "sequence": 6,
+      "section": "Cool-down",
+      "exercise_id": "MR-WR-E014",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "MR-WR-D18",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "MR-WR-E015",
+      "prescription": "2 min"
+    },
+    {
+      "session_id": "MR-WR-D19",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "MR-WR-D19",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E002",
+      "prescription": "1 min"
+    },
+    {
+      "session_id": "MR-WR-D19",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "MR-WR-E006",
+      "prescription": "8 x 30 s on / 30 s off"
+    },
+    {
+      "session_id": "MR-WR-D19",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "MR-WR-E011",
+      "prescription": "5 x 10 m"
+    },
+    {
+      "session_id": "MR-WR-D19",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "MR-WR-E012",
+      "prescription": "6 shuttles"
+    },
+    {
+      "session_id": "MR-WR-D19",
+      "sequence": 6,
+      "section": "Main",
+      "exercise_id": "MR-WR-E013",
+      "prescription": "3 x 8 each side"
+    },
+    {
+      "session_id": "MR-WR-D19",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "MR-WR-E014",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "MR-WR-D19",
+      "sequence": 8,
+      "section": "Cool-down",
+      "exercise_id": "MR-WR-E015",
+      "prescription": "2 min"
+    },
+    {
+      "session_id": "MR-WR-D20",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "MR-WR-E002",
+      "prescription": "2 min"
+    },
+    {
+      "session_id": "MR-WR-D20",
+      "sequence": 2,
+      "section": "Main",
+      "exercise_id": "MR-WR-E013",
+      "prescription": "2 x 6 each side, slow"
+    },
+    {
+      "session_id": "MR-WR-D20",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "MR-WR-E014",
+      "prescription": "10 min"
+    },
+    {
+      "session_id": "MR-WR-D20",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "MR-WR-E015",
+      "prescription": "3 min"
+    },
+    {
+      "session_id": "FN-SM-D1",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E002",
+      "prescription": "3 min"
+    },
+    {
+      "session_id": "FN-SM-D1",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E001",
+      "prescription": "4 each side"
+    },
+    {
+      "session_id": "FN-SM-D1",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "FN-SM-E003",
+      "prescription": "2 x 8"
+    },
+    {
+      "session_id": "FN-SM-D1",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "FN-SM-E007",
+      "prescription": "2 x 8"
+    },
+    {
+      "session_id": "FN-SM-D1",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "FN-SM-E008",
+      "prescription": "2 x 10"
+    },
+    {
+      "session_id": "FN-SM-D1",
+      "sequence": 6,
+      "section": "Main",
+      "exercise_id": "FN-SM-E009",
+      "prescription": "2 x 30 s"
+    },
+    {
+      "session_id": "FN-SM-D1",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "FN-SM-E015",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "FN-SM-D2",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E001",
+      "prescription": "4 each side"
+    },
+    {
+      "session_id": "FN-SM-D2",
+      "sequence": 2,
+      "section": "Main",
+      "exercise_id": "FN-SM-E013",
+      "prescription": "2 x 6 each side"
+    },
+    {
+      "session_id": "FN-SM-D2",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "FN-SM-E014",
+      "prescription": "2 x 8 each side"
+    },
+    {
+      "session_id": "FN-SM-D2",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "FN-SM-E006",
+      "prescription": "2 x 6 each leg, slow"
+    },
+    {
+      "session_id": "FN-SM-D2",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "FN-SM-E010",
+      "prescription": "2 x 6 each side"
+    },
+    {
+      "session_id": "FN-SM-D2",
+      "sequence": 6,
+      "section": "Cool-down",
+      "exercise_id": "FN-SM-E015",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "FN-SM-D3",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E002",
+      "prescription": "3 min"
+    },
+    {
+      "session_id": "FN-SM-D3",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E001",
+      "prescription": "4 each side"
+    },
+    {
+      "session_id": "FN-SM-D3",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "FN-SM-E004",
+      "prescription": "2 x 6 each leg"
+    },
+    {
+      "session_id": "FN-SM-D3",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "FN-SM-E005",
+      "prescription": "2 x 10"
+    },
+    {
+      "session_id": "FN-SM-D3",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "FN-SM-E008",
+      "prescription": "2 x 10"
+    },
+    {
+      "session_id": "FN-SM-D3",
+      "sequence": 6,
+      "section": "Main",
+      "exercise_id": "FN-SM-E010",
+      "prescription": "2 x 6 each side"
+    },
+    {
+      "session_id": "FN-SM-D3",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "FN-SM-E015",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "FN-SM-D4",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E002",
+      "prescription": "3 min"
+    },
+    {
+      "session_id": "FN-SM-D4",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E001",
+      "prescription": "4 each side"
+    },
+    {
+      "session_id": "FN-SM-D4",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "FN-SM-E011",
+      "prescription": "2 x 5"
+    },
+    {
+      "session_id": "FN-SM-D4",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "FN-SM-E003",
+      "prescription": "2 x 6"
+    },
+    {
+      "session_id": "FN-SM-D4",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "FN-SM-E012",
+      "prescription": "2 x 20 m"
+    },
+    {
+      "session_id": "FN-SM-D4",
+      "sequence": 6,
+      "section": "Main",
+      "exercise_id": "FN-SM-E009",
+      "prescription": "2 x side plank 20 s each"
+    },
+    {
+      "session_id": "FN-SM-D4",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "FN-SM-E015",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "FN-SM-D5",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E002",
+      "prescription": "3 min"
+    },
+    {
+      "session_id": "FN-SM-D5",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E001",
+      "prescription": "4 each side"
+    },
+    {
+      "session_id": "FN-SM-D5",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "FN-SM-E004",
+      "prescription": "2 x 6 each leg"
+    },
+    {
+      "session_id": "FN-SM-D5",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "FN-SM-E005",
+      "prescription": "2 x 10"
+    },
+    {
+      "session_id": "FN-SM-D5",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "FN-SM-E008",
+      "prescription": "2 x 10"
+    },
+    {
+      "session_id": "FN-SM-D5",
+      "sequence": 6,
+      "section": "Main",
+      "exercise_id": "FN-SM-E010",
+      "prescription": "2 x 6 each side"
+    },
+    {
+      "session_id": "FN-SM-D5",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "FN-SM-E015",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "FN-SM-D6",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E001",
+      "prescription": "4 each side"
+    },
+    {
+      "session_id": "FN-SM-D6",
+      "sequence": 2,
+      "section": "Main",
+      "exercise_id": "FN-SM-E013",
+      "prescription": "2 x 6 each side"
+    },
+    {
+      "session_id": "FN-SM-D6",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "FN-SM-E014",
+      "prescription": "2 x 8 each side"
+    },
+    {
+      "session_id": "FN-SM-D6",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "FN-SM-E006",
+      "prescription": "2 x 6 each leg, slow"
+    },
+    {
+      "session_id": "FN-SM-D6",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "FN-SM-E010",
+      "prescription": "2 x 6 each side"
+    },
+    {
+      "session_id": "FN-SM-D6",
+      "sequence": 6,
+      "section": "Cool-down",
+      "exercise_id": "FN-SM-E015",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "FN-SM-D7",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E002",
+      "prescription": "3 min"
+    },
+    {
+      "session_id": "FN-SM-D7",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E001",
+      "prescription": "4 each side"
+    },
+    {
+      "session_id": "FN-SM-D7",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "FN-SM-E004",
+      "prescription": "3 x 6 each leg"
+    },
+    {
+      "session_id": "FN-SM-D7",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "FN-SM-E005",
+      "prescription": "3 x 10"
+    },
+    {
+      "session_id": "FN-SM-D7",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "FN-SM-E008",
+      "prescription": "3 x 10"
+    },
+    {
+      "session_id": "FN-SM-D7",
+      "sequence": 6,
+      "section": "Main",
+      "exercise_id": "FN-SM-E010",
+      "prescription": "3 x 6 each side"
+    },
+    {
+      "session_id": "FN-SM-D7",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "FN-SM-E015",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "FN-SM-D8",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E002",
+      "prescription": "3 min"
+    },
+    {
+      "session_id": "FN-SM-D8",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E001",
+      "prescription": "4 each side"
+    },
+    {
+      "session_id": "FN-SM-D8",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "FN-SM-E011",
+      "prescription": "3 x 5"
+    },
+    {
+      "session_id": "FN-SM-D8",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "FN-SM-E003",
+      "prescription": "3 x 6"
+    },
+    {
+      "session_id": "FN-SM-D8",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "FN-SM-E012",
+      "prescription": "3 x 20 m"
+    },
+    {
+      "session_id": "FN-SM-D8",
+      "sequence": 6,
+      "section": "Main",
+      "exercise_id": "FN-SM-E009",
+      "prescription": "2 x side plank 20 s each"
+    },
+    {
+      "session_id": "FN-SM-D8",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "FN-SM-E015",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "FN-SM-D9",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E002",
+      "prescription": "3 min"
+    },
+    {
+      "session_id": "FN-SM-D9",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E001",
+      "prescription": "4 each side"
+    },
+    {
+      "session_id": "FN-SM-D9",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "FN-SM-E003",
+      "prescription": "3 x 8"
+    },
+    {
+      "session_id": "FN-SM-D9",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "FN-SM-E007",
+      "prescription": "3 x 8"
+    },
+    {
+      "session_id": "FN-SM-D9",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "FN-SM-E008",
+      "prescription": "3 x 10"
+    },
+    {
+      "session_id": "FN-SM-D9",
+      "sequence": 6,
+      "section": "Main",
+      "exercise_id": "FN-SM-E009",
+      "prescription": "3 x 30 s"
+    },
+    {
+      "session_id": "FN-SM-D9",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "FN-SM-E015",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "FN-SM-D10",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E001",
+      "prescription": "4 each side"
+    },
+    {
+      "session_id": "FN-SM-D10",
+      "sequence": 2,
+      "section": "Main",
+      "exercise_id": "FN-SM-E013",
+      "prescription": "2 x 6 each side"
+    },
+    {
+      "session_id": "FN-SM-D10",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "FN-SM-E014",
+      "prescription": "2 x 8 each side"
+    },
+    {
+      "session_id": "FN-SM-D10",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "FN-SM-E006",
+      "prescription": "2 x 6 each leg, slow"
+    },
+    {
+      "session_id": "FN-SM-D10",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "FN-SM-E010",
+      "prescription": "2 x 6 each side"
+    },
+    {
+      "session_id": "FN-SM-D10",
+      "sequence": 6,
+      "section": "Cool-down",
+      "exercise_id": "FN-SM-E015",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "FN-SM-D11",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E002",
+      "prescription": "3 min"
+    },
+    {
+      "session_id": "FN-SM-D11",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E001",
+      "prescription": "4 each side"
+    },
+    {
+      "session_id": "FN-SM-D11",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "FN-SM-E004",
+      "prescription": "3 x 6 each leg"
+    },
+    {
+      "session_id": "FN-SM-D11",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "FN-SM-E005",
+      "prescription": "3 x 10"
+    },
+    {
+      "session_id": "FN-SM-D11",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "FN-SM-E008",
+      "prescription": "3 x 10"
+    },
+    {
+      "session_id": "FN-SM-D11",
+      "sequence": 6,
+      "section": "Main",
+      "exercise_id": "FN-SM-E010",
+      "prescription": "3 x 6 each side"
+    },
+    {
+      "session_id": "FN-SM-D11",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "FN-SM-E015",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "FN-SM-D12",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E002",
+      "prescription": "3 min"
+    },
+    {
+      "session_id": "FN-SM-D12",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E001",
+      "prescription": "4 each side"
+    },
+    {
+      "session_id": "FN-SM-D12",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "FN-SM-E011",
+      "prescription": "3 x 5"
+    },
+    {
+      "session_id": "FN-SM-D12",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "FN-SM-E003",
+      "prescription": "3 x 6"
+    },
+    {
+      "session_id": "FN-SM-D12",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "FN-SM-E012",
+      "prescription": "3 x 20 m"
+    },
+    {
+      "session_id": "FN-SM-D12",
+      "sequence": 6,
+      "section": "Main",
+      "exercise_id": "FN-SM-E009",
+      "prescription": "2 x side plank 20 s each"
+    },
+    {
+      "session_id": "FN-SM-D12",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "FN-SM-E015",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "FN-SM-D13",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E002",
+      "prescription": "3 min"
+    },
+    {
+      "session_id": "FN-SM-D13",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E001",
+      "prescription": "4 each side"
+    },
+    {
+      "session_id": "FN-SM-D13",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "FN-SM-E004",
+      "prescription": "3 x 6 each leg"
+    },
+    {
+      "session_id": "FN-SM-D13",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "FN-SM-E005",
+      "prescription": "3 x 10"
+    },
+    {
+      "session_id": "FN-SM-D13",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "FN-SM-E008",
+      "prescription": "3 x 10"
+    },
+    {
+      "session_id": "FN-SM-D13",
+      "sequence": 6,
+      "section": "Main",
+      "exercise_id": "FN-SM-E010",
+      "prescription": "3 x 6 each side"
+    },
+    {
+      "session_id": "FN-SM-D13",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "FN-SM-E015",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "FN-SM-D14",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E001",
+      "prescription": "4 each side"
+    },
+    {
+      "session_id": "FN-SM-D14",
+      "sequence": 2,
+      "section": "Main",
+      "exercise_id": "FN-SM-E013",
+      "prescription": "2 x 6 each side"
+    },
+    {
+      "session_id": "FN-SM-D14",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "FN-SM-E014",
+      "prescription": "2 x 8 each side"
+    },
+    {
+      "session_id": "FN-SM-D14",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "FN-SM-E006",
+      "prescription": "2 x 6 each leg, slow"
+    },
+    {
+      "session_id": "FN-SM-D14",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "FN-SM-E010",
+      "prescription": "2 x 6 each side"
+    },
+    {
+      "session_id": "FN-SM-D14",
+      "sequence": 6,
+      "section": "Cool-down",
+      "exercise_id": "FN-SM-E015",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "FN-SM-D15",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E002",
+      "prescription": "3 min"
+    },
+    {
+      "session_id": "FN-SM-D15",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E001",
+      "prescription": "4 each side"
+    },
+    {
+      "session_id": "FN-SM-D15",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "FN-SM-E004",
+      "prescription": "4 x 6 each leg"
+    },
+    {
+      "session_id": "FN-SM-D15",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "FN-SM-E005",
+      "prescription": "4 x 10"
+    },
+    {
+      "session_id": "FN-SM-D15",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "FN-SM-E008",
+      "prescription": "4 x 10"
+    },
+    {
+      "session_id": "FN-SM-D15",
+      "sequence": 6,
+      "section": "Main",
+      "exercise_id": "FN-SM-E010",
+      "prescription": "4 x 6 each side"
+    },
+    {
+      "session_id": "FN-SM-D15",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "FN-SM-E015",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "FN-SM-D16",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E002",
+      "prescription": "3 min"
+    },
+    {
+      "session_id": "FN-SM-D16",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E001",
+      "prescription": "4 each side"
+    },
+    {
+      "session_id": "FN-SM-D16",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "FN-SM-E011",
+      "prescription": "4 x 5"
+    },
+    {
+      "session_id": "FN-SM-D16",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "FN-SM-E003",
+      "prescription": "4 x 6"
+    },
+    {
+      "session_id": "FN-SM-D16",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "FN-SM-E012",
+      "prescription": "4 x 20 m"
+    },
+    {
+      "session_id": "FN-SM-D16",
+      "sequence": 6,
+      "section": "Main",
+      "exercise_id": "FN-SM-E009",
+      "prescription": "2 x side plank 20 s each"
+    },
+    {
+      "session_id": "FN-SM-D16",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "FN-SM-E015",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "FN-SM-D17",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E002",
+      "prescription": "3 min"
+    },
+    {
+      "session_id": "FN-SM-D17",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E001",
+      "prescription": "4 each side"
+    },
+    {
+      "session_id": "FN-SM-D17",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "FN-SM-E003",
+      "prescription": "4 x 8"
+    },
+    {
+      "session_id": "FN-SM-D17",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "FN-SM-E007",
+      "prescription": "4 x 8"
+    },
+    {
+      "session_id": "FN-SM-D17",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "FN-SM-E008",
+      "prescription": "4 x 10"
+    },
+    {
+      "session_id": "FN-SM-D17",
+      "sequence": 6,
+      "section": "Main",
+      "exercise_id": "FN-SM-E009",
+      "prescription": "4 x 30 s"
+    },
+    {
+      "session_id": "FN-SM-D17",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "FN-SM-E015",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "FN-SM-D18",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E001",
+      "prescription": "4 each side"
+    },
+    {
+      "session_id": "FN-SM-D18",
+      "sequence": 2,
+      "section": "Main",
+      "exercise_id": "FN-SM-E013",
+      "prescription": "2 x 6 each side"
+    },
+    {
+      "session_id": "FN-SM-D18",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "FN-SM-E014",
+      "prescription": "2 x 8 each side"
+    },
+    {
+      "session_id": "FN-SM-D18",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "FN-SM-E006",
+      "prescription": "2 x 6 each leg, slow"
+    },
+    {
+      "session_id": "FN-SM-D18",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "FN-SM-E010",
+      "prescription": "2 x 6 each side"
+    },
+    {
+      "session_id": "FN-SM-D18",
+      "sequence": 6,
+      "section": "Cool-down",
+      "exercise_id": "FN-SM-E015",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "FN-SM-D19",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E002",
+      "prescription": "3 min"
+    },
+    {
+      "session_id": "FN-SM-D19",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E001",
+      "prescription": "4 each side"
+    },
+    {
+      "session_id": "FN-SM-D19",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "FN-SM-E004",
+      "prescription": "4 x 6 each leg"
+    },
+    {
+      "session_id": "FN-SM-D19",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "FN-SM-E005",
+      "prescription": "4 x 10"
+    },
+    {
+      "session_id": "FN-SM-D19",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "FN-SM-E008",
+      "prescription": "4 x 10"
+    },
+    {
+      "session_id": "FN-SM-D19",
+      "sequence": 6,
+      "section": "Main",
+      "exercise_id": "FN-SM-E010",
+      "prescription": "4 x 6 each side"
+    },
+    {
+      "session_id": "FN-SM-D19",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "FN-SM-E015",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "FN-SM-D20",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E002",
+      "prescription": "3 min"
+    },
+    {
+      "session_id": "FN-SM-D20",
+      "sequence": 2,
+      "section": "Warm-up",
+      "exercise_id": "FN-SM-E001",
+      "prescription": "4 each side"
+    },
+    {
+      "session_id": "FN-SM-D20",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "FN-SM-E011",
+      "prescription": "4 x 5"
+    },
+    {
+      "session_id": "FN-SM-D20",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "FN-SM-E003",
+      "prescription": "4 x 6"
+    },
+    {
+      "session_id": "FN-SM-D20",
+      "sequence": 5,
+      "section": "Main",
+      "exercise_id": "FN-SM-E012",
+      "prescription": "4 x 20 m"
+    },
+    {
+      "session_id": "FN-SM-D20",
+      "sequence": 6,
+      "section": "Main",
+      "exercise_id": "FN-SM-E009",
+      "prescription": "2 x side plank 20 s each"
+    },
+    {
+      "session_id": "FN-SM-D20",
+      "sequence": 7,
+      "section": "Cool-down",
+      "exercise_id": "FN-SM-E015",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "RS-RC-D1",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "RS-RC-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "RS-RC-D1",
+      "sequence": 2,
+      "section": "Main",
+      "exercise_id": "RS-RC-E003",
+      "prescription": "8 slow reps"
+    },
+    {
+      "session_id": "RS-RC-D1",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "RS-RC-E007",
+      "prescription": "5 each side"
+    },
+    {
+      "session_id": "RS-RC-D1",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "RS-RC-E005",
+      "prescription": "6 each side"
+    },
+    {
+      "session_id": "RS-RC-D1",
+      "sequence": 5,
+      "section": "Cool-down",
+      "exercise_id": "RS-RC-E009",
+      "prescription": "2 min"
+    },
+    {
+      "session_id": "RS-RC-D2",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "RS-RC-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "RS-RC-D2",
+      "sequence": 2,
+      "section": "Main",
+      "exercise_id": "RS-RC-E002",
+      "prescription": "6 min total"
+    },
+    {
+      "session_id": "RS-RC-D2",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "RS-RC-E006",
+      "prescription": "30 s each leg x 2"
+    },
+    {
+      "session_id": "RS-RC-D2",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "RS-RC-E008",
+      "prescription": "10 each way"
+    },
+    {
+      "session_id": "RS-RC-D2",
+      "sequence": 5,
+      "section": "Cool-down",
+      "exercise_id": "RS-RC-E009",
+      "prescription": "2 min"
+    },
+    {
+      "session_id": "RS-RC-D3",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "RS-RC-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "RS-RC-D3",
+      "sequence": 2,
+      "section": "Main",
+      "exercise_id": "RS-RC-E004",
+      "prescription": "3 x 30 s"
+    },
+    {
+      "session_id": "RS-RC-D3",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "RS-RC-E005",
+      "prescription": "6 each side"
+    },
+    {
+      "session_id": "RS-RC-D3",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "RS-RC-E007",
+      "prescription": "5 each side"
+    },
+    {
+      "session_id": "RS-RC-D3",
+      "sequence": 5,
+      "section": "Cool-down",
+      "exercise_id": "RS-RC-E009",
+      "prescription": "2 min"
+    },
+    {
+      "session_id": "RS-RC-D4",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "RS-RC-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "RS-RC-D4",
+      "sequence": 2,
+      "section": "Main",
+      "exercise_id": "RS-RC-E003",
+      "prescription": "8 slow reps"
+    },
+    {
+      "session_id": "RS-RC-D4",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "RS-RC-E007",
+      "prescription": "5 each side"
+    },
+    {
+      "session_id": "RS-RC-D4",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "RS-RC-E005",
+      "prescription": "6 each side"
+    },
+    {
+      "session_id": "RS-RC-D4",
+      "sequence": 5,
+      "section": "Cool-down",
+      "exercise_id": "RS-RC-E009",
+      "prescription": "2 min"
+    },
+    {
+      "session_id": "RS-RC-D5",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "RS-RC-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "RS-RC-D5",
+      "sequence": 2,
+      "section": "Main",
+      "exercise_id": "RS-RC-E002",
+      "prescription": "6 min total"
+    },
+    {
+      "session_id": "RS-RC-D5",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "RS-RC-E006",
+      "prescription": "30 s each leg x 2"
+    },
+    {
+      "session_id": "RS-RC-D5",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "RS-RC-E008",
+      "prescription": "10 each way"
+    },
+    {
+      "session_id": "RS-RC-D5",
+      "sequence": 5,
+      "section": "Cool-down",
+      "exercise_id": "RS-RC-E009",
+      "prescription": "2 min"
+    },
+    {
+      "session_id": "RS-RC-D6",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "RS-RC-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "RS-RC-D6",
+      "sequence": 2,
+      "section": "Main",
+      "exercise_id": "RS-RC-E004",
+      "prescription": "3 x 30 s"
+    },
+    {
+      "session_id": "RS-RC-D6",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "RS-RC-E005",
+      "prescription": "6 each side"
+    },
+    {
+      "session_id": "RS-RC-D6",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "RS-RC-E007",
+      "prescription": "5 each side"
+    },
+    {
+      "session_id": "RS-RC-D6",
+      "sequence": 5,
+      "section": "Cool-down",
+      "exercise_id": "RS-RC-E009",
+      "prescription": "2 min"
+    },
+    {
+      "session_id": "RS-RC-D7",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "RS-RC-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "RS-RC-D7",
+      "sequence": 2,
+      "section": "Main",
+      "exercise_id": "RS-RC-E003",
+      "prescription": "8 slow reps"
+    },
+    {
+      "session_id": "RS-RC-D7",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "RS-RC-E007",
+      "prescription": "5 each side"
+    },
+    {
+      "session_id": "RS-RC-D7",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "RS-RC-E005",
+      "prescription": "6 each side"
+    },
+    {
+      "session_id": "RS-RC-D7",
+      "sequence": 5,
+      "section": "Cool-down",
+      "exercise_id": "RS-RC-E009",
+      "prescription": "2 min"
+    },
+    {
+      "session_id": "RS-RC-D8",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "RS-RC-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "RS-RC-D8",
+      "sequence": 2,
+      "section": "Main",
+      "exercise_id": "RS-RC-E002",
+      "prescription": "6 min total"
+    },
+    {
+      "session_id": "RS-RC-D8",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "RS-RC-E006",
+      "prescription": "30 s each leg x 2"
+    },
+    {
+      "session_id": "RS-RC-D8",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "RS-RC-E008",
+      "prescription": "10 each way"
+    },
+    {
+      "session_id": "RS-RC-D8",
+      "sequence": 5,
+      "section": "Cool-down",
+      "exercise_id": "RS-RC-E009",
+      "prescription": "2 min"
+    },
+    {
+      "session_id": "RS-RC-D9",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "RS-RC-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "RS-RC-D9",
+      "sequence": 2,
+      "section": "Main",
+      "exercise_id": "RS-RC-E004",
+      "prescription": "3 x 30 s"
+    },
+    {
+      "session_id": "RS-RC-D9",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "RS-RC-E005",
+      "prescription": "6 each side"
+    },
+    {
+      "session_id": "RS-RC-D9",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "RS-RC-E007",
+      "prescription": "5 each side"
+    },
+    {
+      "session_id": "RS-RC-D9",
+      "sequence": 5,
+      "section": "Cool-down",
+      "exercise_id": "RS-RC-E009",
+      "prescription": "2 min"
+    },
+    {
+      "session_id": "RS-RC-D10",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "RS-RC-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "RS-RC-D10",
+      "sequence": 2,
+      "section": "Main",
+      "exercise_id": "RS-RC-E003",
+      "prescription": "8 slow reps"
+    },
+    {
+      "session_id": "RS-RC-D10",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "RS-RC-E007",
+      "prescription": "5 each side"
+    },
+    {
+      "session_id": "RS-RC-D10",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "RS-RC-E005",
+      "prescription": "6 each side"
+    },
+    {
+      "session_id": "RS-RC-D10",
+      "sequence": 5,
+      "section": "Cool-down",
+      "exercise_id": "RS-RC-E009",
+      "prescription": "2 min"
+    },
+    {
+      "session_id": "RS-RC-D11",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "RS-RC-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "RS-RC-D11",
+      "sequence": 2,
+      "section": "Main",
+      "exercise_id": "RS-RC-E002",
+      "prescription": "6 min total"
+    },
+    {
+      "session_id": "RS-RC-D11",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "RS-RC-E006",
+      "prescription": "30 s each leg x 2"
+    },
+    {
+      "session_id": "RS-RC-D11",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "RS-RC-E008",
+      "prescription": "10 each way"
+    },
+    {
+      "session_id": "RS-RC-D11",
+      "sequence": 5,
+      "section": "Cool-down",
+      "exercise_id": "RS-RC-E009",
+      "prescription": "2 min"
+    },
+    {
+      "session_id": "RS-RC-D12",
+      "sequence": 1,
+      "section": "Warm-up",
+      "exercise_id": "RS-RC-E001",
+      "prescription": "5 min"
+    },
+    {
+      "session_id": "RS-RC-D12",
+      "sequence": 2,
+      "section": "Main",
+      "exercise_id": "RS-RC-E004",
+      "prescription": "3 x 30 s"
+    },
+    {
+      "session_id": "RS-RC-D12",
+      "sequence": 3,
+      "section": "Main",
+      "exercise_id": "RS-RC-E005",
+      "prescription": "6 each side"
+    },
+    {
+      "session_id": "RS-RC-D12",
+      "sequence": 4,
+      "section": "Main",
+      "exercise_id": "RS-RC-E007",
+      "prescription": "5 each side"
+    },
+    {
+      "session_id": "RS-RC-D12",
+      "sequence": 5,
+      "section": "Cool-down",
+      "exercise_id": "RS-RC-E009",
+      "prescription": "2 min"
+    }
+  ]
+}

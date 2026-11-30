@@ -1,0 +1,38 @@
+PART 1 – rule checks (no Claude calls)
+  PASS  session on a competition day is refused
+  PASS  skipping ahead in a program is refused
+  PASS  medium session on a light-only day is refused
+  PASS  drill already covered by team practice is refused
+  PASS  arm work during Pitch Smart rest is refused
+  PASS  training over the weekly hours cap is refused
+  PASS  two sessions on one day are refused
+  PASS  planned rest day is kept free
+  PASS  weight-cutting wording is caught
+  PASS  tip citing a file that was not retrieved is caught
+  PASS  a valid plan passes
+  PASS  Pitch Smart: 14 y/o, 55 pitches -> 3 days
+  PASS  Pitch Smart: 14 y/o, 20 pitches -> 0 days
+  PASS  Pitch Smart: 16 y/o, 61 pitches -> 3 days
+  PASS  pain note 'my elbow hurts' -> arm
+  PASS  pain note 'sharp pain' (no body part) -> all
+  PASS  'arm is sore' -> arm
+  PASS  'legs a bit sore' -> nothing held
+  PASS  'felt great' -> nothing held
+  19/19 passed
+
+PART 2 – scenarios (one planner request each)
+  PASS  quiet-week: Normal in-season week with a dual match Wednesday and a baseball game Sunday.
+        4 sessions, retry=no, dropped=0, 8010+2612 tokens
+  PASS  packed-week: Tri-meet, tournament and a game (40 pitches the Sunday before): only light recovery fits.
+        3 sessions, retry=no, dropped=0, 7944+1372 tokens
+  PASS  exam-week: Midterm exams Mon-Thu and 60 pitches on Sun Dec 13 (3 days of arm rest).
+        2 sessions, retry=no, dropped=0, 8063+1807 tokens
+  PASS  pain-arm: Elbow pain reported Fri Dec 18: arm and rotational work held through Thu Dec 24.
+        3 sessions, retry=no, dropped=0, 8196+1907 tokens
+  PASS  fatigue: Two sessions rated 9-10 and a note about poor sleep: weekly cap cut by 25%.
+        2 sessions, retry=no, dropped=0, 8329+1747 tokens
+  PASS  progression: Baseball days 1-3 and strength day 1 done; a skipped wrestling session is offered again.
+        3 sessions, retry=no, dropped=0, 7937+1844 tokens
+  6/6 passed
+
+TOTAL: 25/25 passed

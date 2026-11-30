@@ -1,0 +1,31 @@
+TRAINING PLAN – week of 2026-12-07
+
+This is a heavy week with practice, a tri-meet, a tournament and a baseball game. Team load already exceeds the added-training cap, so the only extra work is three short, easy recovery and mobility sessions on Tuesday, Thursday and Friday. Strength, technique, grip and throwing sessions are left out on purpose.
+
+Mon 2026-12-07: rest day
+Tue 2026-12-08: 18:00 Recovery & mobility (RS-RC-D1, 15 min, low) – A 15-minute easy recovery session fits the light-only day before the tri-meet.
+    tip: Bedtime is 21:45 and wake time is 06:30, about 8 hours 45 minutes, which fits the 8-10 hours recommended for teens. Keep that schedule before the meet. [cdc-sleep.md]
+Wed 2026-12-09: no added session (competition day)
+    tip: On meet day, pack water and unsweetened low-fat milk as the main drinks, since drinks without added sugar are the recommended primary choice. [dietary-guidelines-teens.md]
+Thu 2026-12-10: 18:00 Recovery & mobility (RS-RC-D2, 15 min, low) – The day after a competition calls for recovery only, and this is gentle and short.
+    tip: Pitch Smart says rest and recovery matter for young arms. Share the pitching lesson plan with the coach and keep the throwing count in mind. [pitch-smart-pitch-counts.md]
+Fri 2026-12-11: 19:15 Recovery & mobility (RS-RC-D3, 15 min, low) – Easy mobility the night before the tournament keeps the body loose without adding stress.
+    tip: Put electronic devices away at least 30 minutes before bedtime, and avoid large meals close to bed, ahead of the tournament. [cdc-sleep.md]
+Sat 2026-12-12: no added session (competition day)
+Sun 2026-12-13: no added session (competition day)
+    tip: For a 14-year-old, the daily pitch maximum is 95. A game of 66-95 pitches needs 4 days of rest before pitching again, so track the count. [pitch-smart-pitch-counts.md]
+
+Added training: 3 sessions, 45 min (cap 150 min; team load 885 min)
+
+FOR THE PARENT
+- Team practices and competitions already count as 14.8 hours (each competition counts as at most 2 hours), so added training is capped at 0 minutes to stay under 14 hours. Light mobility/recovery sessions are still allowed up to 150 minutes in total.
+- Every day this week has a team practice or competition, so there is no complete day off. The tool keeps one day without added training.
+- Monday is the planned rest day. Wednesday, Saturday and Sunday have no slot because they are competition days.
+- No extra strength, technique, grip or throwing sessions are scheduled. Team practice and competitions already use up the weekly training allowance.
+- Given the elbow history, tell the pitching coach about the Thursday lesson and keep track of pitches in Sunday's game. If any pain comes up, check with a coach, athletic trainer or doctor.
+- There is no full day off this week, so protect sleep and keep the light sessions easy. Skip one if the athlete seems worn out.
+- Weight-class decisions belong to the family, a physician and the school's certified assessor.
+
+Calendar file: out/plan-2026-12-07.ics
+
+[1 Claude call(s), 7944 input + 1742 output tokens, 13.2 s]

@@ -1,0 +1,5 @@
+{"timestamp": "2026-12-08T19:00:00-05:00", "date": "2026-12-08", "session_id": "DS-BB-D1", "status": "completed", "rpe": 4, "items_done": [1, 2, 3, 4, 5, 6], "items_total": 6, "note": "Arm felt great."}
+{"timestamp": "2026-12-11T19:00:00-05:00", "date": "2026-12-11", "session_id": "DS-BB-D2", "status": "completed", "rpe": 5, "items_done": [1, 2, 3, 4, 5, 6], "items_total": 6, "note": "Good swings."}
+{"timestamp": "2026-12-15T19:00:00-05:00", "date": "2026-12-15", "session_id": "DS-BB-D3", "status": "completed", "rpe": 5, "items_done": [1, 2, 3, 4], "items_total": 4, "note": "Easy."}
+{"timestamp": "2026-12-17T19:00:00-05:00", "date": "2026-12-17", "session_id": "FN-SM-D1", "status": "completed", "rpe": 6, "items_done": [1, 2, 3, 4, 5, 6, 7], "items_total": 7, "note": "Squats felt fine."}
+{"timestamp": "2026-12-18T19:00:00-05:00", "date": "2026-12-18", "session_id": "MR-WR-D1", "status": "skipped", "rpe": null, "items_done": [], "items_total": 8, "note": "Holiday party night."}

@@ -1,0 +1,127 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GBUS 562 capstone//training planner//EN
+X-WR-CALNAME:Training plan
+BEGIN:VEVENT
+SUMMARY:Training week plan
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+DTSTAMP:20261129T125254Z
+UID:2026-12-07-summary@gbus562-capstone
+DESCRIPTION:This is a heavy week with practice\, a tri-meet\, a tournament
+  and a baseball game. Team load already exceeds the added-training cap\, s
+ o the only extra work is three short\, easy recovery and mobility sessions
+  on Tuesday\, Thursday and Friday. Strength\, technique\, grip and throwin
+ g sessions are left out on purpose.\n\nFor the parent:\n- Team practices a
+ nd competitions already count as 14.8 hours (each competition counts as at
+  most 2 hours)\, so added training is capped at 0 minutes to stay under 14
+  hours. Light mobility/recovery sessions are still allowed up to 150 minut
+ es in total.\n- Every day this week has a team practice or competition\, s
+ o there is no complete day off. The tool keeps one day without added train
+ ing.\n- Monday is the planned rest day. Wednesday\, Saturday and Sunday ha
+ ve no slot because they are competition days.\n- No extra strength\, techn
+ ique\, grip or throwing sessions are scheduled. Team practice and competit
+ ions already use up the weekly training allowance.\n- Given the elbow hist
+ ory\, tell the pitching coach about the Thursday lesson and keep track of 
+ pitches in Sunday's game. If any pain comes up\, check with a coach\, athl
+ etic trainer or doctor.\n- There is no full day off this week\, so protect
+  sleep and keep the light sessions easy. Skip one if the athlete seems wor
+ n out.\n- Weight-class decisions belong to the family\, a physician and th
+ e school's certified assessor.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Training: Recovery & mobility (RS-RC-D1\, 15 min)
+DTSTART;TZID=America/New_York:20261208T180000
+DTEND;TZID=America/New_York:20261208T181500
+DTSTAMP:20261129T125254Z
+UID:2026-12-08-RS-RC-D1@gbus562-capstone
+DESCRIPTION:Reset – Recovery & Mobility – Day 1\nIntensity: low. Why t
+ oday: A 15-minute easy recovery session fits the light-only day before the
+  tri-meet.\n\nChecklist:\n☐ 1. [Warm-up] Easy walk — 5 min\n      How:
+  Relaxed walk outside or on a treadmill.\n☐ 2. [Main] Cat-cow — 8 slow
+  reps\n      How: On hands and knees\, slowly round and arch the back.\n
+ ☐ 3. [Main] Thread the needle — 5 each side\n      How: On hands and k
+ nees\, slide one arm under the body and rotate.\n☐ 4. [Main] 90/90 hip s
+ witches — 6 each side\n      How: Seated\, rotate knees side to side wit
+ h a tall back.\n☐ 5. [Cool-down] Belly breathing — 2 min\n      How: L
+ ie on your back\, slow breaths into the belly.\n\nToday's tip:\nBedtime is
+  21:45 and wake time is 06:30\, about 8 hours 45 minutes\, which fits the 
+ 8-10 hours recommended for teens. Keep that schedule before the meet. (Sou
+ rce: cdc-sleep.md)\n\nHow did it go? Log it in the app (Session checklist 
+ tab)\, or run:\n.venv/bin/python capstone/coach.py feedback --session RS-R
+ C-D1 --date 2026-12-08 --status completed --rpe 6 --note "..."
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Training: Recovery & mobility (RS-RC-D2\, 15 min)
+DTSTART;TZID=America/New_York:20261210T180000
+DTEND;TZID=America/New_York:20261210T181500
+DTSTAMP:20261129T125254Z
+UID:2026-12-10-RS-RC-D2@gbus562-capstone
+DESCRIPTION:Reset – Recovery & Mobility – Day 2\nIntensity: low. Why t
+ oday: The day after a competition calls for recovery only\, and this is ge
+ ntle and short.\n\nChecklist:\n☐ 1. [Warm-up] Easy walk — 5 min\n     
+  How: Relaxed walk outside or on a treadmill.\n☐ 2. [Main] Foam roll —
+  6 min total\n      How: Quads\, calves\, glutes and upper back\, 30-45 s 
+ each.\n☐ 3. [Main] Lying hamstring stretch with band — 30 s each leg x
+  2\n      How: Keep the other leg flat\; gentle stretch only.\n☐ 4. [Mai
+ n] Ankle circles and calf stretch — 10 each way\n      How: Slow circles
+ \, then wall calf stretch.\n☐ 5. [Cool-down] Belly breathing — 2 min\n
+       How: Lie on your back\, slow breaths into the belly.\n\nToday's tip:
+ \nPitch Smart says rest and recovery matter for young arms. Share the pitc
+ hing lesson plan with the coach and keep the throwing count in mind. (Sour
+ ce: pitch-smart-pitch-counts.md)\n\nHow did it go? Log it in the app (Sess
+ ion checklist tab)\, or run:\n.venv/bin/python capstone/coach.py feedback 
+ --session RS-RC-D2 --date 2026-12-10 --status completed --rpe 6 --note "..
+ ."
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Training: Recovery & mobility (RS-RC-D3\, 15 min)
+DTSTART;TZID=America/New_York:20261211T191500
+DTEND;TZID=America/New_York:20261211T193000
+DTSTAMP:20261129T125254Z
+UID:2026-12-11-RS-RC-D3@gbus562-capstone
+DESCRIPTION:Reset – Recovery & Mobility – Day 3\nIntensity: low. Why t
+ oday: Easy mobility the night before the tournament keeps the body loose w
+ ithout adding stress.\n\nChecklist:\n☐ 1. [Warm-up] Easy walk — 5 min
+ \n      How: Relaxed walk outside or on a treadmill.\n☐ 2. [Main] Child'
+ s pose with side reach — 3 x 30 s\n      How: Sit back on heels\, reach 
+ arms long to each side.\n☐ 3. [Main] 90/90 hip switches — 6 each side
+ \n      How: Seated\, rotate knees side to side with a tall back.\n☐ 4. 
+ [Main] Thread the needle — 5 each side\n      How: On hands and knees\, 
+ slide one arm under the body and rotate.\n☐ 5. [Cool-down] Belly breathi
+ ng — 2 min\n      How: Lie on your back\, slow breaths into the belly.\n
+ \nToday's tip:\nPut electronic devices away at least 30 minutes before bed
+ time\, and avoid large meals close to bed\, ahead of the tournament. (Sour
+ ce: cdc-sleep.md)\n\nHow did it go? Log it in the app (Session checklist t
+ ab)\, or run:\n.venv/bin/python capstone/coach.py feedback --session RS-RC
+ -D3 --date 2026-12-11 --status completed --rpe 6 --note "..."
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rest & recovery day
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+DTSTAMP:20261129T125254Z
+UID:2026-12-07-rest@gbus562-capstone
+DESCRIPTION:Reason: planned rest day (no added training)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:No added training today
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+DTSTAMP:20261129T125254Z
+UID:2026-12-09-rest@gbus562-capstone
+DESCRIPTION:Reason: competition day\nOn meet day\, pack water and unsweete
+ ned low-fat milk as the main drinks\, since drinks without added sugar are
+  the recommended primary choice. (Source: dietary-guidelines-teens.md)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:No added training today
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+DTSTAMP:20261129T125254Z
+UID:2026-12-13-rest@gbus562-capstone
+DESCRIPTION:Reason: competition day\nFor a 14-year-old\, the daily pitch m
+ aximum is 95. A game of 66-95 pitches needs 4 days of rest before pitching
+  again\, so track the count. (Source: pitch-smart-pitch-counts.md)
+END:VEVENT
+END:VCALENDAR

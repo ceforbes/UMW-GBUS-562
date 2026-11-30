@@ -1,0 +1,114 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GBUS 562 capstone//training planner//EN
+X-WR-CALNAME:Training plan
+BEGIN:VEVENT
+SUMMARY:Training week plan
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+DTSTAMP:20261129T125307Z
+UID:2026-12-14-summary@gbus562-capstone
+DESCRIPTION:This is a heavy week with exams\, a dual match\, a tournament 
+ and a baseball game. Team practices and competitions already use up the tr
+ aining-hours limit\, so the plan adds only two short recovery sessions and
+  leaves the rest of the week free.\n\nFor the parent:\n- Team practices an
+ d competitions already count as 14.0 hours (each competition counts as at 
+ most 2 hours)\, so added training is capped at 0 minutes to stay under 14 
+ hours. Light mobility/recovery sessions are still allowed up to 150 minute
+ s in total.\n- Team holiday party on Fri Dec 18 ends at 22:30\, after the 
+ usual 21:45 bedtime.\n- Every day this week has a team practice or competi
+ tion\, so there is no complete day off. The tool keeps one day without add
+ ed training.\n- Monday\, Wednesday\, Friday\, Saturday and Sunday have no 
+ added training. Monday is a planned rest day\, Wednesday\, Saturday and Su
+ nday are competition days\, and Friday is left open because of practice an
+ d the late party.\n- No extra strength\, wrestling or throwing sessions we
+ re added. Team practices and competitions already fill the weekly training
+ -hours limit\, and only light recovery sessions are allowed.\n- There is n
+ o full day off this week\, so keep the added work light and protect sleep.
+ \n- Because of his past elbow soreness\, talk with the baseball coach abou
+ t his throwing and pitch count for Sunday. If he mentions any pain\, check
+  with a coach\, athletic trainer or doctor.\n- No weight change is planned
+ . Any weight-class decisions belong to the family\, a physician and the sc
+ hool's certified assessor.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Training: Recovery & mobility (RS-RC-D1\, 15 min)
+DTSTART;TZID=America/New_York:20261215T180000
+DTEND;TZID=America/New_York:20261215T181500
+DTSTAMP:20261129T125307Z
+UID:2026-12-15-RS-RC-D1@gbus562-capstone
+DESCRIPTION:Reset – Recovery & Mobility – Day 1\nIntensity: low. Why t
+ oday: A short\, gentle recovery session fits on an exam day before tomorro
+ w's wrestling match.\n\nChecklist:\n☐ 1. [Warm-up] Easy walk — 5 min\n
+       How: Relaxed walk outside or on a treadmill.\n☐ 2. [Main] Cat-cow 
+ — 8 slow reps\n      How: On hands and knees\, slowly round and arch the
+  back.\n☐ 3. [Main] Thread the needle — 5 each side\n      How: On han
+ ds and knees\, slide one arm under the body and rotate.\n☐ 4. [Main] 90/
+ 90 hip switches — 6 each side\n      How: Seated\, rotate knees side to 
+ side with a tall back.\n☐ 5. [Cool-down] Belly breathing — 2 min\n    
+   How: Lie on your back\, slow breaths into the belly.\n\nHow did it go? L
+ og it in the app (Session checklist tab)\, or run:\n.venv/bin/python capst
+ one/coach.py feedback --session RS-RC-D1 --date 2026-12-15 --status comple
+ ted --rpe 6 --note "..."
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Training: Recovery & mobility (RS-RC-D2\, 15 min)
+DTSTART;TZID=America/New_York:20261217T180000
+DTEND;TZID=America/New_York:20261217T181500
+DTSTAMP:20261129T125307Z
+UID:2026-12-17-RS-RC-D2@gbus562-capstone
+DESCRIPTION:Reset – Recovery & Mobility – Day 2\nIntensity: low. Why t
+ oday: Easy recovery work is the right choice the day after a match and dur
+ ing exams.\n\nChecklist:\n☐ 1. [Warm-up] Easy walk — 5 min\n      How:
+  Relaxed walk outside or on a treadmill.\n☐ 2. [Main] Foam roll — 6 mi
+ n total\n      How: Quads\, calves\, glutes and upper back\, 30-45 s each.
+ \n☐ 3. [Main] Lying hamstring stretch with band — 30 s each leg x 2\n 
+      How: Keep the other leg flat\; gentle stretch only.\n☐ 4. [Main] An
+ kle circles and calf stretch — 10 each way\n      How: Slow circles\, th
+ en wall calf stretch.\n☐ 5. [Cool-down] Belly breathing — 2 min\n     
+  How: Lie on your back\, slow breaths into the belly.\n\nHow did it go? Lo
+ g it in the app (Session checklist tab)\, or run:\n.venv/bin/python capsto
+ ne/coach.py feedback --session RS-RC-D2 --date 2026-12-17 --status complet
+ ed --rpe 6 --note "..."
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rest & recovery day
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+DTSTAMP:20261129T125307Z
+UID:2026-12-14-rest@gbus562-capstone
+DESCRIPTION:Reason: planned rest day (no added training)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:No added training today
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+DTSTAMP:20261129T125307Z
+UID:2026-12-18-rest@gbus562-capstone
+DESCRIPTION:Reason: none planned\nThe team party runs past the usual 21:45
+  bedtime\, and teens need 8-10 hours of sleep. Try to get home early and k
+ eep bedtime and wake time as steady as you can before tomorrow's tournamen
+ t. (Source: cdc-sleep.md)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:No added training today
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+DTSTAMP:20261129T125307Z
+UID:2026-12-19-rest@gbus562-capstone
+DESCRIPTION:Reason: competition day\nFor tournament day\, choose drinks wi
+ th no added sugar as the main choice\, such as water or low-fat milk. (Sou
+ rce: dietary-guidelines-teens.md)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:No added training today
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+DTSTAMP:20261129T125307Z
+UID:2026-12-20-rest@gbus562-capstone
+DESCRIPTION:Reason: competition day\nPitch Smart says a 14-year-old who th
+ rew 51-65 pitches needs 3 days of rest before pitching again. Check the De
+ c 13 count against the rest guideline before he pitches in the Sunday game
+ . (Source: pitch-smart-pitch-counts.md)
+END:VEVENT
+END:VCALENDAR

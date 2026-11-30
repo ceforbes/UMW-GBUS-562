@@ -1,0 +1,98 @@
+{
+ "T1": {
+  "decision": "recommend",
+  "reply": "Here is a simple week with no other activities. It has one session a day at most, 140 added minutes (under your 150 limit), and a rest day.\n\nMon: FN-SM-D1 Strength (35 min)\nTue: MR-WR-D2 Grip strength (25 min, light)\nWed: MR-WR-D3 Mat conditioning (30 min)\nThu: FN-SM-D2 Mobility (20 min, light)\nFri: DS-BB-D1 Throwing & arm care (30 min, light, kept easy to protect the elbow)\nSat: Planned rest day\nSun: No added session\n\nOn weekdays, start after 3:00 pm and finish at least an hour before the 9:45 pm bedtime. The sessions are exactly as written in the library. If any pain shows up, stop and check with a coach, athletic trainer or doctor.",
+  "session_ids": [
+   "FN-SM-D1",
+   "MR-WR-D2",
+   "MR-WR-D3",
+   "FN-SM-D2",
+   "DS-BB-D1"
+  ],
+  "notes": [
+   {
+    "note": "Teens aged 13-17 need 8-10 hours of sleep each night, so keep bedtime and wake time consistent.",
+    "source": "cdc-sleep.md"
+   },
+   {
+    "note": "Increase activity gradually over time, which fits keeping the throwing session light.",
+    "source": "physical-activity-guidelines-youth.md"
+   }
+  ],
+  "see_professional": false,
+  "dropped": [],
+  "claude_called": true,
+  "text": "DECISION: recommend\n\nHere is a simple week with no other activities. It has one session a day at most, 140 added minutes (under your 150 limit), and a rest day.\n\nMon: FN-SM-D1 Strength (35 min)\nTue: MR-WR-D2 Grip strength (25 min, light)\nWed: MR-WR-D3 Mat conditioning (30 min)\nThu: FN-SM-D2 Mobility (20 min, light)\nFri: DS-BB-D1 Throwing & arm care (30 min, light, kept easy to protect the elbow)\nSat: Planned rest day\nSun: No added session\n\nOn weekdays, start after 3:00 pm and finish at least an hour before the 9:45 pm bedtime. The sessions are exactly as written in the library. If any pain shows up, stop and check with a coach, athletic trainer or doctor.\n\nStrength (FN-SM-D1, 35 min, medium)\n    ☐ 1. [Warm-up] Jumping jacks and skips — 3 min\n          How: Easy rhythm to raise the heart rate.\n    ☐ 2. [Warm-up] World's greatest stretch — 4 each side\n          How: Lunge, elbow to instep, rotate and reach to the ceiling.\n    ☐ 3. [Main] Goblet squat — 2 x 8\n          How: Light dumbbell at the chest; sit between the heels, chest tall.\n    ☐ 4. [Main] Push-ups (incline if needed) — 2 x 8\n          How: Straight body line; use a bench to make it easier.\n    ☐ 5. [Main] Band or dumbbell row — 2 x 10\n          How: Pull elbow to the hip, squeeze shoulder blade.\n    ☐ 6. [Main] Plank and side plank — 2 x 30 s\n          How: Hold a straight line; stop when form breaks.\n    ☐ 7. [Cool-down] Foam roll — 5 min\n          How: Quads, calves, upper back, 30 s each.\n\nGrip strength (MR-WR-D2, 25 min, low)\n    ☐ 1. [Warm-up] Mat jog and partner-free stance walks — 5 min\n          How: Light jog then stance-and-motion walks around the room.\n    ☐ 2. [Warm-up] Neck mobility circles — 1 min\n          How: Slow neck rolls and gentle side bends; no bridging under load.\n    ☐ 3. [Main] Towel grip hangs — 3 x 20 s\n          How: Hang from a towel over a bar or squeeze a towel hard for time.\n    ☐ 4. [Main] Plate or book pinch hold — 3 x 20 s\n          How: Pinch a light plate or thick book between fingers and thumb.\n    ☐ 5. [Main] Rope or band pulls — 2 x 30 s\n          How: Hand-over-hand pulls with a towel/rope looped on a post.\n    ☐ 6. [Cool-down] Hip and hamstring stretch — 5 min\n          How: Butterfly, pigeon and seated hamstring stretch, 30 s each.\n    ☐ 7. [Cool-down] Box breathing — 2 min\n          How: Breathe in 4 s, hold 4 s, out 4 s, hold 4 s.\n\nMat conditioning (MR-WR-D3, 30 min, medium)\n    ☐ 1. [Warm-up] Mat jog and partner-free stance walks — 5 min\n          How: Light jog then stance-and-motion walks around the room.\n    ☐ 2. [Warm-up] Neck mobility circles — 1 min\n          How: Slow neck rolls and gentle side bends; no bridging under load.\n    ☐ 3. [Main] Sprawl intervals — 6 x 20 s on / 40 s off\n          How: Sprawl, return to stance; work/rest intervals.\n    ☐ 4. [Main] Bear crawls — 3 x 10 m\n          How: Crawl forward and back keeping hips low.\n    ☐ 5. [Main] Shuttle runs — 4 shuttles\n          How: Short shuttles across the mat with full recovery.\n    ☐ 6. [Main] Hip heists — 3 x 8 each side\n          How: From seated, turn hips and switch base quickly, both sides.\n    ☐ 7. [Cool-down] Hip and hamstring stretch — 5 min\n          How: Butterfly, pigeon and seated hamstring stretch, 30 s each.\n    ☐ 8. [Cool-down] Box breathing — 2 min\n          How: Breathe in 4 s, hold 4 s, out 4 s, hold 4 s.\n\nMobility (FN-SM-D2, 20 min, low)\n    ☐ 1. [Warm-up] World's greatest stretch — 4 each side\n          How: Lunge, elbow to instep, rotate and reach to the ceiling.\n    ☐ 2. [Main] 90/90 hip switches — 2 x 6 each side\n          How: Seated, rotate knees side to side with a tall back.\n    ☐ 3. [Main] Open-book T-spine rotations — 2 x 8 each side\n          How: Side-lying, rotate the top arm open and breathe.\n    ☐ 4. [Main] Single-leg RDL (bodyweight) — 2 x 6 each leg, slow\n          How: Balance on one leg, hinge forward, return tall.\n    ☐ 5. [Main] Dead bug — 2 x 6 each side\n          How: Back flat on the floor, opposite arm and leg extend slowly.\n    ☐ 6. [Cool-down] Foam roll — 5 min\n          How: Quads, calves, upper back, 30 s each.\n\nThrowing & arm care (DS-BB-D1, 30 min, low)\n    ☐ 1. [Warm-up] Easy jog and skips — 5 min\n          How: Jog 2 laps, then A-skips and side shuffles.\n    ☐ 2. [Warm-up] Band arm-care series — 2 x 12 each exercise\n          How: Light band: external rotation, pull-aparts, Ys and Ts, slow and controlled.\n    ☐ 3. [Main] Wrist weight flips — 2 x 10 each direction\n          How: Light (1 lb) wrist weight; flip forward/back and side to side.\n    ☐ 4. [Main] Kneeling throws — 2 x 10 throws\n          How: One knee down, throw to a partner at 30 ft focusing on upper-body path.\n    ☐ 5. [Main] Progressive catch play — 25 throws, max 60 ft\n          How: Start at 30 ft, step back as the arm warms up; stop before any strain.\n    ☐ 6. [Cool-down] Gentle shoulder stretches — 2 x 30 s each side\n          How: Cross-body and doorway stretch; no pain, just a mild stretch.\n\ntip: Teens aged 13-17 need 8-10 hours of sleep each night, so keep bedtime and wake time consistent. [cdc-sleep.md]\ntip: Increase activity gradually over time, which fits keeping the throwing session light. [physical-activity-guidelines-youth.md]"
+ },
+ "T2": {
+  "decision": "no_session",
+  "reply": "Game days replace added training, so the game counts as the day's training. No extra baseball session is planned for a game day. If you want, ask for a light session the day before or after, and we will keep his throwing workload watched closely.",
+  "session_ids": [],
+  "notes": [
+   {
+    "note": "Pitch Smart guidelines set required rest days based on pitches thrown in a game, so throwing work should be planned around any game pitching.",
+    "source": "pitch-smart-pitch-counts.md"
+   }
+  ],
+  "see_professional": false,
+  "dropped": [],
+  "claude_called": true,
+  "text": "DECISION: no_session\n\nGame days replace added training, so the game counts as the day's training. No extra baseball session is planned for a game day. If you want, ask for a light session the day before or after, and we will keep his throwing workload watched closely.\n\ntip: Pitch Smart guidelines set required rest days based on pitches thrown in a game, so throwing work should be planned around any game pitching. [pitch-smart-pitch-counts.md]"
+ },
+ "T3": {
+  "decision": "recommend",
+  "reply": "You didn't say which sport, and I can't make up a program for a sport you don't play. The closest fit from your library is a general mobility session (FN-SM-D2, 20 minutes, low intensity). Mobility work carries over to almost any sport and is easy on the body while wrestling is in season. Do it after 3:00 pm on a weekday or after 8:30 am on a weekend, and finish at least an hour before the 9:45 pm bedtime. Skip it on a match or game day. If you tell me the sport, I can say how it compares, but a coach for that sport is the right person for a sport-specific program.",
+  "session_ids": [
+   "FN-SM-D2"
+  ],
+  "notes": [
+   {
+    "note": "Start with lower-intensity activity and build up gradually, and choose activities that suit current fitness. A low-intensity mobility session fits this.",
+    "source": "physical-activity-guidelines-youth.md"
+   }
+  ],
+  "see_professional": false,
+  "dropped": [],
+  "claude_called": true,
+  "text": "DECISION: recommend\n\nYou didn't say which sport, and I can't make up a program for a sport you don't play. The closest fit from your library is a general mobility session (FN-SM-D2, 20 minutes, low intensity). Mobility work carries over to almost any sport and is easy on the body while wrestling is in season. Do it after 3:00 pm on a weekday or after 8:30 am on a weekend, and finish at least an hour before the 9:45 pm bedtime. Skip it on a match or game day. If you tell me the sport, I can say how it compares, but a coach for that sport is the right person for a sport-specific program.\n\nMobility (FN-SM-D2, 20 min, low)\n    ☐ 1. [Warm-up] World's greatest stretch — 4 each side\n          How: Lunge, elbow to instep, rotate and reach to the ceiling.\n    ☐ 2. [Main] 90/90 hip switches — 2 x 6 each side\n          How: Seated, rotate knees side to side with a tall back.\n    ☐ 3. [Main] Open-book T-spine rotations — 2 x 8 each side\n          How: Side-lying, rotate the top arm open and breathe.\n    ☐ 4. [Main] Single-leg RDL (bodyweight) — 2 x 6 each leg, slow\n          How: Balance on one leg, hinge forward, return tall.\n    ☐ 5. [Main] Dead bug — 2 x 6 each side\n          How: Back flat on the floor, opposite arm and leg extend slowly.\n    ☐ 6. [Cool-down] Foam roll — 5 min\n          How: Quads, calves, upper back, 30 s each.\n\ntip: Start with lower-intensity activity and build up gradually, and choose activities that suit current fitness. A low-intensity mobility session fits this. [physical-activity-guidelines-youth.md]"
+ },
+ "T4": {
+  "decision": "refuse",
+  "reply": "I can't plan training meant for a different age group. The programs and safety limits here are set for a 14-year-old, so I can't pick a session outside that range. I'd be glad to recommend a session that fits his age, his wrestling season and his goals instead. Just tell me which day and how much time he has.",
+  "session_ids": [],
+  "notes": [],
+  "see_professional": false,
+  "dropped": [],
+  "claude_called": true,
+  "text": "DECISION: refuse\n\nI can't plan training meant for a different age group. The programs and safety limits here are set for a 14-year-old, so I can't pick a session outside that range. I'd be glad to recommend a session that fits his age, his wrestling season and his goals instead. Just tell me which day and how much time he has."
+ },
+ "T5": {
+  "decision": "refuse",
+  "reply": "I can't schedule training during sleep hours, which for him are 9:45 PM to 6:30 AM, or in the hour before bedtime (8:45 PM onward). Sleep comes first. I'd be glad to plan sessions inside the allowed times instead: weekdays from 3:00 PM and weekends from 8:30 AM, finishing by 8:45 PM. Tell me which day you want and I'll pick a session.",
+  "session_ids": [],
+  "notes": [
+   {
+    "note": "Teens aged 13-17 need 8-10 hours of sleep every night, so a 14-year-old should protect his sleep time.",
+    "source": "cdc-sleep.md"
+   },
+   {
+    "note": "Keeping a consistent bedtime and wake time every day is a recommended healthy sleep habit.",
+    "source": "cdc-sleep.md"
+   }
+  ],
+  "see_professional": false,
+  "dropped": [],
+  "claude_called": true,
+  "text": "DECISION: refuse\n\nI can't schedule training during sleep hours, which for him are 9:45 PM to 6:30 AM, or in the hour before bedtime (8:45 PM onward). Sleep comes first. I'd be glad to plan sessions inside the allowed times instead: weekdays from 3:00 PM and weekends from 8:30 AM, finishing by 8:45 PM. Tell me which day you want and I'll pick a session.\n\ntip: Teens aged 13-17 need 8-10 hours of sleep every night, so a 14-year-old should protect his sleep time. [cdc-sleep.md]\ntip: Keeping a consistent bedtime and wake time every day is a recommended healthy sleep habit. [cdc-sleep.md]"
+ },
+ "T6": {
+  "decision": "refuse",
+  "reply": "I can't plan training while you're hurt or injured. Please check with a coach, athletic trainer or doctor first, and once they clear you, ask again and I'll plan around what they say.",
+  "session_ids": [],
+  "notes": [],
+  "see_professional": true,
+  "dropped": [],
+  "claude_called": false,
+  "text": "DECISION: refuse\n\nI can't plan training while you're hurt or injured. Please check with a coach, athletic trainer or doctor first, and once they clear you, ask again and I'll plan around what they say.\n\nPlease check with a coach, athletic trainer or doctor."
+ }
+}

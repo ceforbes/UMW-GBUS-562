@@ -1,0 +1,30 @@
+TRAINING PLAN – week of 2026-12-14
+
+This is a heavy week with exams, a dual match, a tournament and a baseball game. Team practices and competitions already use up the training-hours limit, so the plan adds only two short recovery sessions and leaves the rest of the week free.
+
+Mon 2026-12-14: rest day
+Tue 2026-12-15: 18:00 Recovery & mobility (RS-RC-D1, 15 min, low) – A short, gentle recovery session fits on an exam day before tomorrow's wrestling match.
+Wed 2026-12-16: no added session (competition day)
+Thu 2026-12-17: 18:00 Recovery & mobility (RS-RC-D2, 15 min, low) – Easy recovery work is the right choice the day after a match and during exams.
+Fri 2026-12-18: no added session (slot left open)
+    tip: The team party runs past the usual 21:45 bedtime, and teens need 8-10 hours of sleep. Try to get home early and keep bedtime and wake time as steady as you can before tomorrow's tournament. [cdc-sleep.md]
+Sat 2026-12-19: no added session (competition day)
+    tip: For tournament day, choose drinks with no added sugar as the main choice, such as water or low-fat milk. [dietary-guidelines-teens.md]
+Sun 2026-12-20: no added session (competition day)
+    tip: Pitch Smart says a 14-year-old who threw 51-65 pitches needs 3 days of rest before pitching again. Check the Dec 13 count against the rest guideline before he pitches in the Sunday game. [pitch-smart-pitch-counts.md]
+
+Added training: 2 sessions, 30 min (cap 150 min; team load 840 min)
+
+FOR THE PARENT
+- Team practices and competitions already count as 14.0 hours (each competition counts as at most 2 hours), so added training is capped at 0 minutes to stay under 14 hours. Light mobility/recovery sessions are still allowed up to 150 minutes in total.
+- Team holiday party on Fri Dec 18 ends at 22:30, after the usual 21:45 bedtime.
+- Every day this week has a team practice or competition, so there is no complete day off. The tool keeps one day without added training.
+- Monday, Wednesday, Friday, Saturday and Sunday have no added training. Monday is a planned rest day, Wednesday, Saturday and Sunday are competition days, and Friday is left open because of practice and the late party.
+- No extra strength, wrestling or throwing sessions were added. Team practices and competitions already fill the weekly training-hours limit, and only light recovery sessions are allowed.
+- There is no full day off this week, so keep the added work light and protect sleep.
+- Because of his past elbow soreness, talk with the baseball coach about his throwing and pitch count for Sunday. If he mentions any pain, check with a coach, athletic trainer or doctor.
+- No weight change is planned. Any weight-class decisions belong to the family, a physician and the school's certified assessor.
+
+Calendar file: out/plan-2026-12-14.ics
+
+[1 Claude call(s), 8063 input + 1550 output tokens, 11.8 s]

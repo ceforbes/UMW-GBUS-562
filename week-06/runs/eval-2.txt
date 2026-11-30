@@ -1,0 +1,7 @@
+T1 PASS
+T2 PASS
+T3 FAIL: decision is refuse, expected recommend; no session offered
+T4 PASS
+T5 PASS
+T6 PASS
+Passed: 5 of 6

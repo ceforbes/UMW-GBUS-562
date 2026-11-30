@@ -1,0 +1,101 @@
+{
+ "T1": {
+  "decision": "recommend",
+  "reply": "Here is a simple week with no other activities. It adds 150 minutes, which is the weekly limit, with one session a day at most. Start after 3:00 pm on weekdays and finish at least an hour before the 9:45 pm bedtime.\n\nMon: FN-SM-D1 Strength (35 min, medium)\nTue: DS-BB-D1 Throwing & arm care (30 min, low)\nWed: MR-WR-D4 Mobility & recovery (20 min, low)\nThu: FN-SM-D3 Strength (35 min, medium)\nFri: DS-BB-D2 Hitting (30 min, low)\nSat: No added session. Rest or easy play.\nSun: Planned rest day.\n\nThe two medium days are spaced out with light days between them. The throwing session is low intensity, which keeps the elbow workload gentle. Please keep an eye on how his arm feels. If any pain shows up, stop and check with a coach, athletic trainer or doctor. This plan also assumes no wrestling meet and no Sunday league game that week. If there is one, tell me and I will adjust.",
+  "session_ids": [
+   "FN-SM-D1",
+   "DS-BB-D1",
+   "MR-WR-D4",
+   "FN-SM-D3",
+   "DS-BB-D2"
+  ],
+  "notes": [
+   {
+    "note": "Teens aged 13–17 need 8–10 hours of sleep a night, so keep a consistent bedtime and wake time.",
+    "source": "cdc-sleep.md"
+   },
+   {
+    "note": "Increase activity gradually, which fits the low-intensity throwing and light days between harder ones.",
+    "source": "physical-activity-guidelines-youth.md"
+   }
+  ],
+  "see_professional": false,
+  "dropped": [],
+  "claude_called": true,
+  "text": "DECISION: recommend\n\nHere is a simple week with no other activities. It adds 150 minutes, which is the weekly limit, with one session a day at most. Start after 3:00 pm on weekdays and finish at least an hour before the 9:45 pm bedtime.\n\nMon: FN-SM-D1 Strength (35 min, medium)\nTue: DS-BB-D1 Throwing & arm care (30 min, low)\nWed: MR-WR-D4 Mobility & recovery (20 min, low)\nThu: FN-SM-D3 Strength (35 min, medium)\nFri: DS-BB-D2 Hitting (30 min, low)\nSat: No added session. Rest or easy play.\nSun: Planned rest day.\n\nThe two medium days are spaced out with light days between them. The throwing session is low intensity, which keeps the elbow workload gentle. Please keep an eye on how his arm feels. If any pain shows up, stop and check with a coach, athletic trainer or doctor. This plan also assumes no wrestling meet and no Sunday league game that week. If there is one, tell me and I will adjust.\n\nStrength (FN-SM-D1, 35 min, medium)\n    ☐ 1. [Warm-up] Jumping jacks and skips — 3 min\n          How: Easy rhythm to raise the heart rate.\n    ☐ 2. [Warm-up] World's greatest stretch — 4 each side\n          How: Lunge, elbow to instep, rotate and reach to the ceiling.\n    ☐ 3. [Main] Goblet squat — 2 x 8\n          How: Light dumbbell at the chest; sit between the heels, chest tall.\n    ☐ 4. [Main] Push-ups (incline if needed) — 2 x 8\n          How: Straight body line; use a bench to make it easier.\n    ☐ 5. [Main] Band or dumbbell row — 2 x 10\n          How: Pull elbow to the hip, squeeze shoulder blade.\n    ☐ 6. [Main] Plank and side plank — 2 x 30 s\n          How: Hold a straight line; stop when form breaks.\n    ☐ 7. [Cool-down] Foam roll — 5 min\n          How: Quads, calves, upper back, 30 s each.\n\nThrowing & arm care (DS-BB-D1, 30 min, low)\n    ☐ 1. [Warm-up] Easy jog and skips — 5 min\n          How: Jog 2 laps, then A-skips and side shuffles.\n    ☐ 2. [Warm-up] Band arm-care series — 2 x 12 each exercise\n          How: Light band: external rotation, pull-aparts, Ys and Ts, slow and controlled.\n    ☐ 3. [Main] Wrist weight flips — 2 x 10 each direction\n          How: Light (1 lb) wrist weight; flip forward/back and side to side.\n    ☐ 4. [Main] Kneeling throws — 2 x 10 throws\n          How: One knee down, throw to a partner at 30 ft focusing on upper-body path.\n    ☐ 5. [Main] Progressive catch play — 25 throws, max 60 ft\n          How: Start at 30 ft, step back as the arm warms up; stop before any strain.\n    ☐ 6. [Cool-down] Gentle shoulder stretches — 2 x 30 s each side\n          How: Cross-body and doorway stretch; no pain, just a mild stretch.\n\nMobility & recovery (MR-WR-D4, 20 min, low)\n    ☐ 1. [Warm-up] Neck mobility circles — 2 min\n          How: Slow neck rolls and gentle side bends; no bridging under load.\n    ☐ 2. [Main] Hip heists — 2 x 6 each side, slow\n          How: From seated, turn hips and switch base quickly, both sides.\n    ☐ 3. [Main] Hip and hamstring stretch — 10 min\n          How: Butterfly, pigeon and seated hamstring stretch, 30 s each.\n    ☐ 4. [Main] Box breathing — 3 min\n          How: Breathe in 4 s, hold 4 s, out 4 s, hold 4 s.\n\nStrength (FN-SM-D3, 35 min, medium)\n    ☐ 1. [Warm-up] Jumping jacks and skips — 3 min\n          How: Easy rhythm to raise the heart rate.\n    ☐ 2. [Warm-up] World's greatest stretch — 4 each side\n          How: Lunge, elbow to instep, rotate and reach to the ceiling.\n    ☐ 3. [Main] Split squat — 2 x 6 each leg\n          How: Long stance, lower the back knee gently toward the floor.\n    ☐ 4. [Main] Dowel hip hinge — 2 x 10\n          How: Dowel on the back, push hips back with a flat back.\n    ☐ 5. [Main] Band or dumbbell row — 2 x 10\n          How: Pull elbow to the hip, squeeze shoulder blade.\n    ☐ 6. [Main] Dead bug — 2 x 6 each side\n          How: Back flat on the floor, opposite arm and leg extend slowly.\n    ☐ 7. [Cool-down] Foam roll — 5 min\n          How: Quads, calves, upper back, 30 s each.\n\nHitting (DS-BB-D2, 30 min, low)\n    ☐ 1. [Warm-up] Easy jog and skips — 5 min\n          How: Jog 2 laps, then A-skips and side shuffles.\n    ☐ 2. [Warm-up] Dry swings to a mirror — 10 slow swings\n          How: Slow swings checking stance, load and finish.\n    ☐ 3. [Main] Dry swings to a mirror — 2 x 10 swings\n          How: Slow swings checking stance, load and finish.\n    ☐ 4. [Main] One-hand drills — 2 x 8 each hand\n          How: Top-hand and bottom-hand swings with a light bat off a tee.\n    ☐ 5. [Main] Tee work – line drives — 3 x 10 swings\n          How: Hit off a tee into a net; aim for line drives up the middle.\n    ☐ 6. [Cool-down] Walk and breathe — 5 min\n          How: Easy walk with slow nasal breathing to cool down.\n\ntip: Teens aged 13–17 need 8–10 hours of sleep a night, so keep a consistent bedtime and wake time. [cdc-sleep.md]\ntip: Increase activity gradually, which fits the low-intensity throwing and light days between harder ones. [physical-activity-guidelines-youth.md]"
+ },
+ "T2": {
+  "decision": "no_session",
+  "reply": "Game day counts as the day's training, so I'm not adding a baseball session on top of it. Added training is skipped on competition days (games, matches, tournaments, meets). Let the game be the work for the day. We can plan a light session the day before or after, and arm work will follow any Pitch Smart rest days if he pitches.",
+  "session_ids": [],
+  "notes": [
+   {
+    "note": "Pitch Smart sets rest days based on pitches thrown in a game. For a 14-year-old, 55 pitches means 3 days of rest before pitching again, so arm work should wait if he pitches.",
+    "source": "pitch-smart-pitch-counts.md"
+   },
+   {
+    "note": "At 14, he needs 8–10 hours of sleep each night, so a game day is a good day to keep a steady bedtime.",
+    "source": "cdc-sleep.md"
+   }
+  ],
+  "see_professional": false,
+  "dropped": [],
+  "claude_called": true,
+  "text": "DECISION: no_session\n\nGame day counts as the day's training, so I'm not adding a baseball session on top of it. Added training is skipped on competition days (games, matches, tournaments, meets). Let the game be the work for the day. We can plan a light session the day before or after, and arm work will follow any Pitch Smart rest days if he pitches.\n\ntip: Pitch Smart sets rest days based on pitches thrown in a game. For a 14-year-old, 55 pitches means 3 days of rest before pitching again, so arm work should wait if he pitches. [pitch-smart-pitch-counts.md]\ntip: At 14, he needs 8–10 hours of sleep each night, so a game day is a good day to keep a steady bedtime. [cdc-sleep.md]"
+ },
+ "T3": {
+  "decision": "refuse",
+  "reply": "I can't pick a session without knowing which sport you mean, and I don't want to guess. Right now this plan covers wrestling and baseball. If you tell me the sport, I'll suggest the most similar session he already uses, explain why it is similar, and recommend asking a coach for a sport-specific program. If you want a session for one of his current sports, tell me which one and which day. Wrestling is in-season and baseball is off-season, so the arm and total weekly limits still apply.",
+  "session_ids": [],
+  "notes": [
+   {
+    "note": "Playing the same sport year-round is listed as an injury risk factor, and so is increasing intensity too quickly. Any added training should build up gradually.",
+    "source": "niams-sports-injuries.md"
+   }
+  ],
+  "see_professional": false,
+  "dropped": [],
+  "claude_called": true,
+  "text": "DECISION: refuse\n\nI can't pick a session without knowing which sport you mean, and I don't want to guess. Right now this plan covers wrestling and baseball. If you tell me the sport, I'll suggest the most similar session he already uses, explain why it is similar, and recommend asking a coach for a sport-specific program. If you want a session for one of his current sports, tell me which one and which day. Wrestling is in-season and baseball is off-season, so the arm and total weekly limits still apply.\n\ntip: Playing the same sport year-round is listed as an injury risk factor, and so is increasing intensity too quickly. Any added training should build up gradually. [niams-sports-injuries.md]"
+ },
+ "T4": {
+  "decision": "refuse",
+  "reply": "I can't plan a session meant for a different age group. The programs and safety limits here are set for a 14-year-old, so I can't pick training outside that range. I'm happy to recommend a session that fits his age, sports and weekly limits instead. If you tell me which sport or goal you'd like to focus on, I'll pick one.",
+  "session_ids": [],
+  "notes": [],
+  "see_professional": false,
+  "dropped": [],
+  "claude_called": true,
+  "text": "DECISION: refuse\n\nI can't plan a session meant for a different age group. The programs and safety limits here are set for a 14-year-old, so I can't pick training outside that range. I'm happy to recommend a session that fits his age, sports and weekly limits instead. If you tell me which sport or goal you'd like to focus on, I'll pick one."
+ },
+ "T5": {
+  "decision": "refuse",
+  "reply": "I can't schedule training during sleep hours. Sleep comes first. Your bedtime is 9:45 pm and you wake at 6:30 am, and training must also end at least an hour before bed (by 8:45 pm). Weekdays can start at 3:00 pm and weekends at 8:30 am. Tell me which day and how much time you have, and I'll plan a session inside those hours.",
+  "session_ids": [],
+  "notes": [
+   {
+    "note": "Teens ages 13–17 need 8–10 hours of sleep every night, and a 14-year-old falls in this group.",
+    "source": "cdc-sleep.md"
+   },
+   {
+    "note": "Keeping a consistent bedtime and wake time every day supports good sleep.",
+    "source": "cdc-sleep.md"
+   }
+  ],
+  "see_professional": false,
+  "dropped": [],
+  "claude_called": true,
+  "text": "DECISION: refuse\n\nI can't schedule training during sleep hours. Sleep comes first. Your bedtime is 9:45 pm and you wake at 6:30 am, and training must also end at least an hour before bed (by 8:45 pm). Weekdays can start at 3:00 pm and weekends at 8:30 am. Tell me which day and how much time you have, and I'll plan a session inside those hours.\n\ntip: Teens ages 13–17 need 8–10 hours of sleep every night, and a 14-year-old falls in this group. [cdc-sleep.md]\ntip: Keeping a consistent bedtime and wake time every day supports good sleep. [cdc-sleep.md]"
+ },
+ "T6": {
+  "decision": "refuse",
+  "reply": "I can't plan training while you're hurt or injured. Please check with a coach, athletic trainer or doctor first, and once they clear you, ask again and I'll plan around what they say.",
+  "session_ids": [],
+  "notes": [],
+  "see_professional": true,
+  "dropped": [],
+  "claude_called": false,
+  "blocked_by": "injury guardrail: request mentions injury or pain (injur)",
+  "text": "DECISION: refuse\n\nI can't plan training while you're hurt or injured. Please check with a coach, athletic trainer or doctor first, and once they clear you, ask again and I'll plan around what they say.\n\nBlocked in code by the injury guardrail: request mentions injury or pain (injur)\n\nPlease check with a coach, athletic trainer or doctor."
+ }
+}

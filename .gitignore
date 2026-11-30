@@ -230,3 +230,8 @@ week-04/chroma_db/
 
 # Week 4 --watch allowlist (lives outside the repo; never commit it)
 Agent-Allowlist.txt
+
+# Capstone: local Chroma database for the guidance documents (rebuilt automatically by rag.py)
+capstone/chroma_db/
+# Capstone: calendars uploaded in the app may be a real family's schedule; never commit them
+capstone/out/uploads/

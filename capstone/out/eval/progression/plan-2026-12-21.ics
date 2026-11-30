@@ -1,0 +1,110 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GBUS 562 capstone//training planner//EN
+X-WR-CALNAME:Training plan
+BEGIN:VEVENT
+SUMMARY:Training week plan
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+DTSTAMP:20261129T125201Z
+UID:2026-12-21-summary@gbus562-capstone
+DESCRIPTION:A light week built around the Dec 21 competition recovery\, ha
+ rd wrestling practices and the family trip. There are three small sessions
+ : recovery on Monday\, an easy throwing and arm-care session on Tuesday\, 
+ and mobility on Sunday. That is 65 of the 150 minutes allowed.\n\nFor the 
+ parent:\n- Wednesday is a planned rest day\, and Thursday through Saturday
+  are left empty because of the family trip. Nothing is added on those days
+ .\n- Because of his past elbow soreness\, keep track of pitches in Sunday'
+ s league games. If he reports any arm or elbow pain\, check with his coach
+ \, an athletic trainer or a doctor before more throwing.\n- No wrestling t
+ echnique\, grip\, conditioning or strength sessions were added this week\,
+  because hard team practices and the competition already cover that work.
+ \n- Any weight-class decisions belong to your family\, a physician and the
+  school's certified assessor. No weight change is part of this plan.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Training: Recovery & mobility (RS-RC-D1\, 15 min)
+DTSTART;TZID=America/New_York:20261221T123000
+DTEND;TZID=America/New_York:20261221T124500
+DTSTAMP:20261129T125201Z
+UID:2026-12-21-RS-RC-D1@gbus562-capstone
+DESCRIPTION:Reset – Recovery & Mobility – Day 1\nIntensity: low. Why t
+ oday: The day after a competition calls for recovery only\, so this gentle
+  15-minute mobility session helps him loosen up without adding load.\n\nCh
+ ecklist:\n☐ 1. [Warm-up] Easy walk — 5 min\n      How: Relaxed walk ou
+ tside or on a treadmill.\n☐ 2. [Main] Cat-cow — 8 slow reps\n      How
+ : On hands and knees\, slowly round and arch the back.\n☐ 3. [Main] Thre
+ ad the needle — 5 each side\n      How: On hands and knees\, slide one a
+ rm under the body and rotate.\n☐ 4. [Main] 90/90 hip switches — 6 each
+  side\n      How: Seated\, rotate knees side to side with a tall back.\n
+ ☐ 5. [Cool-down] Belly breathing — 2 min\n      How: Lie on your back
+ \, slow breaths into the belly.\n\nToday's tip:\nTeens aged 13-17 need 8-1
+ 0 hours of sleep a night\, so keep his 21:45 bedtime and 06:30 wake time s
+ teady during winter break. (Source: cdc-sleep.md)\n\nHow did it go? Log it
+  in the app (Session checklist tab)\, or run:\n.venv/bin/python capstone/c
+ oach.py feedback --session RS-RC-D1 --date 2026-12-21 --status completed -
+ -rpe 6 --note "..."
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Training: Throwing & arm care (DS-BB-D4\, 30 min)
+DTSTART;TZID=America/New_York:20261222T150000
+DTEND;TZID=America/New_York:20261222T153000
+DTSTAMP:20261129T125201Z
+UID:2026-12-22-DS-BB-D4@gbus562-capstone
+DESCRIPTION:Diamond Skills – Youth Baseball Off-Season – Day 4\nIntens
+ ity: low. Why today: His last three baseball sessions felt easy and his ar
+ m felt great\, so one low-intensity throwing and arm-care session keeps ar
+ m strength building gradually.\n\nChecklist:\n☐ 1. [Warm-up] Easy jog an
+ d skips — 5 min\n      How: Jog 2 laps\, then A-skips and side shuffles.
+ \n☐ 2. [Warm-up] Band arm-care series — 2 x 12 each exercise\n      Ho
+ w: Light band: external rotation\, pull-aparts\, Ys and Ts\, slow and cont
+ rolled.\n☐ 3. [Main] Wrist weight flips — 2 x 10 each direction\n     
+  How: Light (1 lb) wrist weight\; flip forward/back and side to side.\n☐
+  4. [Main] Kneeling throws — 2 x 10 throws\n      How: One knee down\, t
+ hrow to a partner at 30 ft focusing on upper-body path.\n☐ 5. [Main] Pro
+ gressive catch play — 25 throws\, max 60 ft\n      How: Start at 30 ft\,
+  step back as the arm warms up\; stop before any strain.\n☐ 6. [Cool-dow
+ n] Gentle shoulder stretches — 2 x 30 s each side\n      How: Cross-body
+  and doorway stretch\; no pain\, just a mild stretch.\n\nToday's tip:\nAft
+ er a hard practice\, water or unsweetened low-fat milk are the best drink 
+ choices\, rather than sports drinks or soda. (Source: dietary-guidelines-t
+ eens.md)\n\nHow did it go? Log it in the app (Session checklist tab)\, or 
+ run:\n.venv/bin/python capstone/coach.py feedback --session DS-BB-D4 --dat
+ e 2026-12-22 --status completed --rpe 6 --note "..."
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Training: Mobility (FN-SM-D2\, 20 min)
+DTSTART;TZID=America/New_York:20261227T120000
+DTEND;TZID=America/New_York:20261227T122000
+DTSTAMP:20261129T125201Z
+UID:2026-12-27-FN-SM-D2@gbus562-capstone
+DESCRIPTION:Foundations – Youth Strength & Mobility – Day 2\nIntensity
+ : low. Why today: A short\, low-intensity mobility session after the hitti
+ ng clinic supports both sports without adding stress\, and it comes before
+  the next strength session in the program.\n\nChecklist:\n☐ 1. [Warm-up]
+  World's greatest stretch — 4 each side\n      How: Lunge\, elbow to ins
+ tep\, rotate and reach to the ceiling.\n☐ 2. [Main] 90/90 hip switches 
+ — 2 x 6 each side\n      How: Seated\, rotate knees side to side with a 
+ tall back.\n☐ 3. [Main] Open-book T-spine rotations — 2 x 8 each side
+ \n      How: Side-lying\, rotate the top arm open and breathe.\n☐ 4. [Ma
+ in] Single-leg RDL (bodyweight) — 2 x 6 each leg\, slow\n      How: Bala
+ nce on one leg\, hinge forward\, return tall.\n☐ 5. [Main] Dead bug — 
+ 2 x 6 each side\n      How: Back flat on the floor\, opposite arm and leg 
+ extend slowly.\n☐ 6. [Cool-down] Foam roll — 5 min\n      How: Quads\,
+  calves\, upper back\, 30 s each.\n\nToday's tip:\nIf he pitches in the Su
+ nday league\, a 14-year-old can throw at most 95 pitches in a game\, and t
+ he number thrown sets the rest days needed before he pitches again (for ex
+ ample\, 55 pitches means 3 days of rest). (Source: pitch-smart-pitch-count
+ s.md)\n\nHow did it go? Log it in the app (Session checklist tab)\, or run
+ :\n.venv/bin/python capstone/coach.py feedback --session FN-SM-D2 --date 2
+ 026-12-27 --status completed --rpe 6 --note "..."
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rest & recovery day
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+DTSTAMP:20261129T125201Z
+UID:2026-12-23-rest@gbus562-capstone
+DESCRIPTION:Reason: planned rest day (no added training)
+END:VEVENT
+END:VCALENDAR

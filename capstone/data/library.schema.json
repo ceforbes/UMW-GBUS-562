@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Training Library v1.2 (capstone)",
+  "description": "Slimmed from Training Library v1.1: keeps programs, sessions, exercises and session_exercises, drops the spreadsheet audit tables, and adds the fields scheduling needs (title, focus, load_areas, intensity, minutes, how_to).",
+  "type": "object",
+  "required": ["schema_version", "source_file", "programs", "sessions", "exercises", "session_exercises"],
+  "additionalProperties": false,
+  "$defs": {
+    "load_area": {"enum": ["arm", "rotational", "legs", "grip", "full", "mobility"]}
+  },
+  "properties": {
+    "schema_version": {"const": "1.2"},
+    "source_file": {"type": "string"},
+    "programs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["program_id", "name", "provider", "sport"],
+        "additionalProperties": false,
+        "properties": {
+          "program_id": {"type": "string"},
+          "name": {"type": "string"},
+          "provider": {"type": "string"},
+          "sport": {"type": "string"}
+        }
+      }
+    },
+    "sessions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["session_id", "program_id", "day_label", "day_number", "title", "focus",
+                     "load_areas", "intensity", "minutes", "operational"],
+        "additionalProperties": false,
+        "properties": {
+          "session_id": {"type": "string"},
+          "program_id": {"type": "string"},
+          "day_label": {"type": "string"},
+          "day_number": {"type": "integer", "minimum": 1},
+          "title": {"type": "string"},
+          "focus": {"type": "string"},
+          "load_areas": {"type": "array", "items": {"$ref": "#/$defs/load_area"}, "minItems": 1},
+          "intensity": {"enum": ["low", "medium", "high"]},
+          "minutes": {"type": "integer", "minimum": 5, "maximum": 120},
+          "operational": {"type": "boolean"}
+        }
+      }
+    },
+    "exercises": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["exercise_id", "program_id", "name", "load_area", "how_to"],
+        "additionalProperties": false,
+        "properties": {
+          "exercise_id": {"type": "string"},
+          "program_id": {"type": "string"},
+          "name": {"type": "string"},
+          "load_area": {"$ref": "#/$defs/load_area"},
+          "how_to": {"type": "string"}
+        }
+      }
+    },
+    "session_exercises": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["session_id", "sequence", "section", "exercise_id", "prescription"],
+        "additionalProperties": false,
+        "properties": {
+          "session_id": {"type": "string"},
+          "sequence": {"type": "integer", "minimum": 1},
+          "section": {"enum": ["Warm-up", "Main", "Cool-down"]},
+          "exercise_id": {"type": "string"},
+          "prescription": {"type": "string"}
+        }
+      }
+    }
+  }
+}

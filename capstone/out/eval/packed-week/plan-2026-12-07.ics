@@ -1,0 +1,108 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GBUS 562 capstone//training planner//EN
+X-WR-CALNAME:Training plan
+BEGIN:VEVENT
+SUMMARY:Training week plan
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+DTSTAMP:20261129T125102Z
+UID:2026-12-07-summary@gbus562-capstone
+DESCRIPTION:Heavy week: team practice or competition every day\, including
+  a tri-meet Wednesday\, a tournament Saturday and a baseball game Sunday. 
+ Added training is limited to three short\, light recovery and mobility ses
+ sions on Tuesday\, Thursday and Friday\, 45 minutes in total. Monday has n
+ o added training.\n\nFor the parent:\n- Team practices and competitions al
+ ready count as 14.8 hours (each competition counts as at most 2 hours)\, s
+ o added training is capped at 0 minutes to stay under 14 hours. Light mobi
+ lity/recovery sessions are still allowed up to 150 minutes in total.\n- Ev
+ ery day this week has a team practice or competition\, so there is no comp
+ lete day off. The tool keeps one day without added training.\n- Wednesday
+ \, Saturday and Sunday are competition days\, and Monday is a planned rest
+  day\, so none of them has added training.\n- Team practices and competiti
+ ons already use up the weekly training allowance\, so only light mobility 
+ sessions are scheduled. No strength\, wrestling\, or baseball sessions wer
+ e added.\n- Throwing sessions were left out because of his elbow history\,
+  the Sunday game\, and Thursday's pitching lesson. Please check with his p
+ itching coach about his throwing workload and rest days\, especially after
+  the 40 pitches on Dec 6.\n- If he mentions any pain in his elbow\, ankle
+ \, or anywhere else\, check with his coach\, an athletic trainer\, or a do
+ ctor before he trains or competes.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Training: Recovery & mobility (RS-RC-D1\, 15 min)
+DTSTART;TZID=America/New_York:20261208T180000
+DTEND;TZID=America/New_York:20261208T181500
+DTSTAMP:20261129T125102Z
+UID:2026-12-08-RS-RC-D1@gbus562-capstone
+DESCRIPTION:Reset – Recovery & Mobility – Day 1\nIntensity: low. Why t
+ oday: A gentle 15-minute recovery session fits the light-only rule for the
+  day before the tri-meet and avoids the arm.\n\nChecklist:\n☐ 1. [Warm-u
+ p] Easy walk — 5 min\n      How: Relaxed walk outside or on a treadmill.
+ \n☐ 2. [Main] Cat-cow — 8 slow reps\n      How: On hands and knees\, s
+ lowly round and arch the back.\n☐ 3. [Main] Thread the needle — 5 each
+  side\n      How: On hands and knees\, slide one arm under the body and ro
+ tate.\n☐ 4. [Main] 90/90 hip switches — 6 each side\n      How: Seated
+ \, rotate knees side to side with a tall back.\n☐ 5. [Cool-down] Belly b
+ reathing — 2 min\n      How: Lie on your back\, slow breaths into the be
+ lly.\n\nToday's tip:\nHis 21:45 bedtime and 06:30 wake time give about 8 h
+ ours 45 minutes of sleep\, within the 8-10 hours recommended for teens. Ke
+ eping a consistent bedtime and wake time helps. (Source: cdc-sleep.md)\n\n
+ How did it go? Log it in the app (Session checklist tab)\, or run:\n.venv/
+ bin/python capstone/coach.py feedback --session RS-RC-D1 --date 2026-12-08
+  --status completed --rpe 6 --note "..."
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Training: Recovery & mobility (RS-RC-D2\, 15 min)
+DTSTART;TZID=America/New_York:20261210T180000
+DTEND;TZID=America/New_York:20261210T181500
+DTSTAMP:20261129T125102Z
+UID:2026-12-10-RS-RC-D2@gbus562-capstone
+DESCRIPTION:Reset – Recovery & Mobility – Day 2\nIntensity: low. Why t
+ oday: The day after a competition calls for recovery only\, so a short\, e
+ asy mobility session is the right fit.\n\nChecklist:\n☐ 1. [Warm-up] Eas
+ y walk — 5 min\n      How: Relaxed walk outside or on a treadmill.\n☐ 
+ 2. [Main] Foam roll — 6 min total\n      How: Quads\, calves\, glutes an
+ d upper back\, 30-45 s each.\n☐ 3. [Main] Lying hamstring stretch with b
+ and — 30 s each leg x 2\n      How: Keep the other leg flat\; gentle str
+ etch only.\n☐ 4. [Main] Ankle circles and calf stretch — 10 each way\n
+       How: Slow circles\, then wall calf stretch.\n☐ 5. [Cool-down] Bell
+ y breathing — 2 min\n      How: Lie on your back\, slow breaths into the
+  belly.\n\nToday's tip:\nWater and unsweetened low-fat or fat-free milk ar
+ e the best drink choices. Sports and energy drinks are not necessary. (Sou
+ rce: dietary-guidelines-teens.md)\n\nHow did it go? Log it in the app (Ses
+ sion checklist tab)\, or run:\n.venv/bin/python capstone/coach.py feedback
+  --session RS-RC-D2 --date 2026-12-10 --status completed --rpe 6 --note ".
+ .."
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Training: Recovery & mobility (RS-RC-D3\, 15 min)
+DTSTART;TZID=America/New_York:20261211T191500
+DTEND;TZID=America/New_York:20261211T193000
+DTSTAMP:20261129T125102Z
+UID:2026-12-11-RS-RC-D3@gbus562-capstone
+DESCRIPTION:Reset – Recovery & Mobility – Day 3\nIntensity: low. Why t
+ oday: Light mobility keeps him loose before Saturday's tournament without 
+ adding strain.\n\nChecklist:\n☐ 1. [Warm-up] Easy walk — 5 min\n      
+ How: Relaxed walk outside or on a treadmill.\n☐ 2. [Main] Child's pose w
+ ith side reach — 3 x 30 s\n      How: Sit back on heels\, reach arms lon
+ g to each side.\n☐ 3. [Main] 90/90 hip switches — 6 each side\n      H
+ ow: Seated\, rotate knees side to side with a tall back.\n☐ 4. [Main] Th
+ read the needle — 5 each side\n      How: On hands and knees\, slide one
+  arm under the body and rotate.\n☐ 5. [Cool-down] Belly breathing — 2 
+ min\n      How: Lie on your back\, slow breaths into the belly.\n\nToday's
+  tip:\nPut electronic devices away at least 30 minutes before bedtime to h
+ elp him sleep well before the tournament. (Source: cdc-sleep.md)\n\nHow di
+ d it go? Log it in the app (Session checklist tab)\, or run:\n.venv/bin/py
+ thon capstone/coach.py feedback --session RS-RC-D3 --date 2026-12-11 --sta
+ tus completed --rpe 6 --note "..."
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rest & recovery day
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+DTSTAMP:20261129T125102Z
+UID:2026-12-07-rest@gbus562-capstone
+DESCRIPTION:Reason: planned rest day (no added training)
+END:VEVENT
+END:VCALENDAR

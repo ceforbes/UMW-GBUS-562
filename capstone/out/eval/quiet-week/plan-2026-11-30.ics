@@ -1,0 +1,150 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GBUS 562 capstone//training planner//EN
+X-WR-CALNAME:Training plan
+BEGIN:VEVENT
+SUMMARY:Training week plan
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+DTSTAMP:20261129T125052Z
+UID:2026-11-30-summary@gbus562-capstone
+DESCRIPTION:Heavy week with a dual meet Wednesday\, a baseball game Sunday
+  and practice most days. The plan adds three short recovery sessions and o
+ ne strength session\, 80 minutes in total (35 of them training). It leaves
+  the throwing and wrestling-technique sessions out so he stays fresh and t
+ he elbow is protected.\n\nFor the parent:\n- Team practices and competitio
+ ns already count as 12.8 hours (each competition counts as at most 2 hours
+ )\, so added training is capped at 75 minutes to stay under 14 hours. Ligh
+ t mobility/recovery sessions are still allowed up to 150 minutes in total.
+ \n- Wednesday and Sunday are competition days and Saturday is a planned re
+ st day\, so no sessions are added on those days.\n- No wrestling supplemen
+ t session fits. The first one in order is technique\, and team practice al
+ ready covers that every day with an open slot.\n- The first baseball sessi
+ on is throwing. It was left out because Thursday's pitching lesson already
+  covers throwing and Monday follows Sunday's game. Ask his pitching coach 
+ how to fit arm work in around the lesson and the game.\n- Since he has had
+  elbow soreness before\, tell his coach\, athletic trainer or doctor if he
+  reports any arm pain.\n- Saturday is a full day off\, which helps recover
+ y.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Training: Recovery & mobility (RS-RC-D1\, 15 min)
+DTSTART;TZID=America/New_York:20261130T180000
+DTEND;TZID=America/New_York:20261130T181500
+DTSTAMP:20261129T125052Z
+UID:2026-11-30-RS-RC-D1@gbus562-capstone
+DESCRIPTION:Reset – Recovery & Mobility – Day 1\nIntensity: low. Why t
+ oday: A short\, easy mobility session after Sunday's game and before a har
+ d practice\, with no extra load on the arm.\n\nChecklist:\n☐ 1. [Warm-up
+ ] Easy walk — 5 min\n      How: Relaxed walk outside or on a treadmill.
+ \n☐ 2. [Main] Cat-cow — 8 slow reps\n      How: On hands and knees\, s
+ lowly round and arch the back.\n☐ 3. [Main] Thread the needle — 5 each
+  side\n      How: On hands and knees\, slide one arm under the body and ro
+ tate.\n☐ 4. [Main] 90/90 hip switches — 6 each side\n      How: Seated
+ \, rotate knees side to side with a tall back.\n☐ 5. [Cool-down] Belly b
+ reathing — 2 min\n      How: Lie on your back\, slow breaths into the be
+ lly.\n\nToday's tip:\nHis 21:45 bedtime and 06:30 wake time give about 8 h
+ ours 45 minutes\, inside the 8-10 hours recommended for teens\, so keep th
+ at routine. (Source: cdc-sleep.md)\n\nHow did it go? Log it in the app (Se
+ ssion checklist tab)\, or run:\n.venv/bin/python capstone/coach.py feedbac
+ k --session RS-RC-D1 --date 2026-11-30 --status completed --rpe 6 --note "
+ ..."
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Training: Recovery & mobility (RS-RC-D2\, 15 min)
+DTSTART;TZID=America/New_York:20261201T180000
+DTEND;TZID=America/New_York:20261201T181500
+DTSTAMP:20261129T125052Z
+UID:2026-12-01-RS-RC-D2@gbus562-capstone
+DESCRIPTION:Reset – Recovery & Mobility – Day 2\nIntensity: low. Why t
+ oday: Only light work is allowed the day before the dual meet\, so this ke
+ eps him loose without tiring him.\n\nChecklist:\n☐ 1. [Warm-up] Easy wal
+ k — 5 min\n      How: Relaxed walk outside or on a treadmill.\n☐ 2. [M
+ ain] Foam roll — 6 min total\n      How: Quads\, calves\, glutes and upp
+ er back\, 30-45 s each.\n☐ 3. [Main] Lying hamstring stretch with band 
+ — 30 s each leg x 2\n      How: Keep the other leg flat\; gentle stretch
+  only.\n☐ 4. [Main] Ankle circles and calf stretch — 10 each way\n    
+   How: Slow circles\, then wall calf stretch.\n☐ 5. [Cool-down] Belly br
+ eathing — 2 min\n      How: Lie on your back\, slow breaths into the bel
+ ly.\n\nHow did it go? Log it in the app (Session checklist tab)\, or run:
+ \n.venv/bin/python capstone/coach.py feedback --session RS-RC-D2 --date 20
+ 26-12-01 --status completed --rpe 6 --note "..."
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Training: Recovery & mobility (RS-RC-D3\, 15 min)
+DTSTART;TZID=America/New_York:20261203T180000
+DTEND;TZID=America/New_York:20261203T181500
+DTSTAMP:20261129T125052Z
+UID:2026-12-03-RS-RC-D3@gbus562-capstone
+DESCRIPTION:Reset – Recovery & Mobility – Day 3\nIntensity: low. Why t
+ oday: Easy recovery work the day after the meet\, on a day with practice a
+ nd a pitching lesson.\n\nChecklist:\n☐ 1. [Warm-up] Easy walk — 5 min
+ \n      How: Relaxed walk outside or on a treadmill.\n☐ 2. [Main] Child'
+ s pose with side reach — 3 x 30 s\n      How: Sit back on heels\, reach 
+ arms long to each side.\n☐ 3. [Main] 90/90 hip switches — 6 each side
+ \n      How: Seated\, rotate knees side to side with a tall back.\n☐ 4. 
+ [Main] Thread the needle — 5 each side\n      How: On hands and knees\, 
+ slide one arm under the body and rotate.\n☐ 5. [Cool-down] Belly breathi
+ ng — 2 min\n      How: Lie on your back\, slow breaths into the belly.\n
+ \nToday's tip:\nPitch Smart gives 14-year-olds a 95-pitch daily maximum an
+ d requires rest days after higher pitch counts\, so check the lesson's thr
+ ow count with the coach. (Source: pitch-smart-pitch-counts.md)\n\nHow did 
+ it go? Log it in the app (Session checklist tab)\, or run:\n.venv/bin/pyth
+ on capstone/coach.py feedback --session RS-RC-D3 --date 2026-12-03 --statu
+ s completed --rpe 6 --note "..."
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Training: Strength (FN-SM-D1\, 35 min)
+DTSTART;TZID=America/New_York:20261204T191500
+DTEND;TZID=America/New_York:20261204T195000
+DTSTAMP:20261129T125052Z
+UID:2026-12-04-FN-SM-D1@gbus562-capstone
+DESCRIPTION:Foundations – Youth Strength & Mobility – Day 1\nIntensity
+ : medium. Why today: A medium strength session fits Friday's longer window
+  and builds general strength for both sports\, followed by a rest day Satu
+ rday.\n\nChecklist:\n☐ 1. [Warm-up] Jumping jacks and skips — 3 min\n 
+      How: Easy rhythm to raise the heart rate.\n☐ 2. [Warm-up] World's g
+ reatest stretch — 4 each side\n      How: Lunge\, elbow to instep\, rota
+ te and reach to the ceiling.\n☐ 3. [Main] Goblet squat — 2 x 8\n      
+ How: Light dumbbell at the chest\; sit between the heels\, chest tall.\n
+ ☐ 4. [Main] Push-ups (incline if needed) — 2 x 8\n      How: Straight 
+ body line\; use a bench to make it easier.\n☐ 5. [Main] Band or dumbbell
+  row — 2 x 10\n      How: Pull elbow to the hip\, squeeze shoulder blade
+ .\n☐ 6. [Main] Plank and side plank — 2 x 30 s\n      How: Hold a stra
+ ight line\; stop when form breaks.\n☐ 7. [Cool-down] Foam roll — 5 min
+ \n      How: Quads\, calves\, upper back\, 30 s each.\n\nToday's tip:\nPut
+  screens away at least 30 minutes before bedtime and avoid large meals clo
+ se to bedtime to support good sleep. (Source: cdc-sleep.md)\n\nHow did it 
+ go? Log it in the app (Session checklist tab)\, or run:\n.venv/bin/python 
+ capstone/coach.py feedback --session FN-SM-D1 --date 2026-12-04 --status c
+ ompleted --rpe 6 --note "..."
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:No added training today
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+DTSTAMP:20261129T125052Z
+UID:2026-12-02-rest@gbus562-capstone
+DESCRIPTION:Reason: competition day\nOn meet day\, water or unsweetened lo
+ w-fat milk are the best drink choices\; sports and energy drinks are not n
+ ecessary. (Source: dietary-guidelines-teens.md)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rest & recovery day
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+DTSTAMP:20261129T125052Z
+UID:2026-12-05-rest@gbus562-capstone
+DESCRIPTION:Reason: planned rest day (no added training)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:No added training today
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+DTSTAMP:20261129T125052Z
+UID:2026-12-06-rest@gbus562-capstone
+DESCRIPTION:Reason: competition day\nIf he pitches in Sunday's game\, a 14
+ -year-old's limit is 95 pitches. A count of 51-65 pitches needs 3 days of 
+ rest before he pitches again. (Source: pitch-smart-pitch-counts.md)
+END:VEVENT
+END:VCALENDAR

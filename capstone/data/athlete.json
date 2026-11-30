@@ -1,0 +1,190 @@
+{
+  "name": "Jordan Lee (made-up athlete)",
+  "age": 14,
+  "sex": "male",
+  "timezone": "America/New_York",
+  "sports": [
+    {
+      "sport": "wrestling",
+      "season": "in-season",
+      "notes": "School team, 120 lb class at natural weight. No weight descent is planned."
+    },
+    {
+      "sport": "baseball",
+      "season": "off-season",
+      "notes": "Pitcher and second baseman. Indoor winter league on Sundays; spring tryouts in March."
+    }
+  ],
+  "goals": [
+    "Stay healthy and fresh for the wrestling season.",
+    "Build arm strength gradually for spring baseball tryouts without overloading the elbow.",
+    "Build general strength and mobility that helps both sports."
+  ],
+  "baseline": {
+    "resting_heart_rate_bpm": 62,
+    "sleep": {
+      "bedtime": "21:45",
+      "wake": "06:30"
+    },
+    "injury_history": [
+      {
+        "area": "arm",
+        "note": "Medial elbow soreness at age 12, resolved with rest. Parent wants throwing workload watched closely."
+      },
+      {
+        "area": "legs",
+        "note": "Mild left ankle sprain in September 2026; cleared to play."
+      }
+    ],
+    "allergies": [
+      "peanuts"
+    ],
+    "conditions": []
+  },
+  "programs": [
+    {
+      "program_id": "DS-BB",
+      "max_sessions_per_week": 3
+    },
+    {
+      "program_id": "MR-WR",
+      "max_sessions_per_week": 2
+    },
+    {
+      "program_id": "FN-SM",
+      "max_sessions_per_week": 2
+    },
+    {
+      "program_id": "RS-RC",
+      "max_sessions_per_week": 3
+    }
+  ],
+  "limits": {
+    "max_added_sessions_per_day": 1,
+    "max_added_minutes_per_week": 150,
+    "max_total_training_hours_per_week": 14,
+    "max_session_minutes": 45,
+    "min_session_minutes": 20,
+    "exam_day_max_minutes": 30,
+    "no_training_minutes_before_bed": 60,
+    "weekday_earliest": "15:00",
+    "weekend_earliest": "08:30",
+    "fatigue_minutes_reduction": 0.25,
+    "pain_hold_days": 7
+  },
+  "event_rules": [
+    {
+      "keywords": [
+        "wrestling practice"
+      ],
+      "type": "practice",
+      "sport": "wrestling",
+      "intensity": "high",
+      "load_areas": [
+        "full",
+        "legs",
+        "grip"
+      ],
+      "covers": [
+        "wrestling_technique",
+        "conditioning"
+      ],
+      "buffer_minutes": 30
+    },
+    {
+      "keywords": [
+        "match",
+        "tournament",
+        "dual",
+        "tri-meet"
+      ],
+      "type": "competition",
+      "sport": "wrestling",
+      "intensity": "high",
+      "load_areas": [
+        "full",
+        "legs",
+        "grip"
+      ],
+      "covers": [
+        "wrestling_technique",
+        "conditioning"
+      ],
+      "buffer_minutes": 30,
+      "load_minutes": 120
+    },
+    {
+      "keywords": [
+        "pitching lesson",
+        "bullpen"
+      ],
+      "type": "practice",
+      "sport": "baseball",
+      "intensity": "medium",
+      "load_areas": [
+        "arm"
+      ],
+      "covers": [
+        "throwing"
+      ],
+      "buffer_minutes": 30
+    },
+    {
+      "keywords": [
+        "hitting clinic",
+        "batting cage"
+      ],
+      "type": "practice",
+      "sport": "baseball",
+      "intensity": "medium",
+      "load_areas": [
+        "rotational"
+      ],
+      "covers": [
+        "hitting"
+      ],
+      "buffer_minutes": 30
+    },
+    {
+      "keywords": [
+        "game"
+      ],
+      "type": "competition",
+      "sport": "baseball",
+      "intensity": "high",
+      "load_areas": [
+        "arm",
+        "rotational",
+        "legs"
+      ],
+      "covers": [
+        "throwing",
+        "hitting",
+        "fielding"
+      ],
+      "buffer_minutes": 30,
+      "load_minutes": 120
+    },
+    {
+      "keywords": [
+        "exam",
+        "midterm"
+      ],
+      "type": "exam"
+    },
+    {
+      "keywords": [
+        "trip",
+        "vacation",
+        "away"
+      ],
+      "type": "unavailable"
+    },
+    {
+      "keywords": [
+        "school"
+      ],
+      "type": "school"
+    }
+  ]
+}

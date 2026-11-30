@@ -1,0 +1,26 @@
+TRAINING PLAN – week of 2026-12-21
+
+A light week built around a busy wrestling break and family travel. Monday is easy recovery, Tuesday adds gentle arm care, and Sunday adds one strength session. Three sessions total, 80 minutes, with Wednesday as rest and Thursday to Saturday left empty for family travel.
+
+Mon 2026-12-21: 12:30 Recovery & mobility (RS-RC-D1, 15 min, low) – The day after a competition and a morning of wrestling practice calls for easy recovery and mobility only.
+    tip: Keep the usual 9:45 pm bedtime and 6:30 am wake time, which gives about 8 hours 45 minutes, inside the 8-10 hours recommended for teens. [cdc-sleep.md]
+Tue 2026-12-22: 15:00 Throwing & arm care (DS-BB-D1, 30 min, low) – A short, low-intensity throwing and arm-care session builds baseball arm strength gradually without adding to the hard wrestling practice.
+    tip: Parents, coaches and players all share the job of watching throwing workload, and rest and recovery make a real difference for young arms. [pitch-smart-pitch-counts.md]
+Wed 2026-12-23: rest day
+Thu 2026-12-24: no added session (away / unavailable)
+Fri 2026-12-25: no added session (away / unavailable)
+Sat 2026-12-26: no added session (away / unavailable)
+Sun 2026-12-27: 12:00 Strength (FN-SM-D1, 35 min, medium) – After a full rest week and a hitting clinic that day, a medium strength session builds general strength for both sports.
+    tip: Water and unsweetened low-fat milk are the best drink choices; sports drinks and other sugary drinks are not necessary. [dietary-guidelines-teens.md]
+
+Added training: 3 sessions, 80 min (cap 150 min; team load 330 min)
+
+FOR THE PARENT
+- Wednesday is a planned rest day, and Thursday to Saturday are empty because of the family trip. No sessions are scheduled on those days.
+- Please keep an eye on throwing volume, including the Sunday indoor league, and check Pitch Smart rest-day guidance for his age before he pitches again.
+- If he mentions any arm, elbow or ankle pain, check with his coach, an athletic trainer or a doctor before continuing.
+- No weight change is planned; any weight-class decisions belong to the family, a physician and the school's certified assessor.
+
+Calendar file: out/plan-2026-12-21.ics
+
+[1 Claude call(s), 7597 input + 1498 output tokens, 12.2 s]
