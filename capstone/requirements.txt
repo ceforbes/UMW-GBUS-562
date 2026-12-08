@@ -1,6 +1,2 @@
 anthropic==2.5.0
-chromadb==1.5.9
-icalendar==7.3.2
-recurring-ical-events==3.8.2
-jsonschema==4.26.0
 streamlit==1.67.0

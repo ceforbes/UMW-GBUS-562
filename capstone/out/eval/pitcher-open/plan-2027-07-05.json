@@ -1,0 +1,1627 @@
+{
+ "created": "2026-12-07T20:52:30-05:00",
+ "model": "claude-sonnet-5-5",
+ "schedule": {
+  "start": "2027-07-05",
+  "position": "pitching",
+  "event_minutes": {
+   "Baseball Practice": 90,
+   "Baseball Game": 120,
+   "Wrestling Practice": 90,
+   "Wrestling Meet": 240,
+   "Fitness Clinic": 60
+  },
+  "days": {
+   "2027-07-05": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-07-06": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-07-07": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-07-08": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-07-09": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-07-10": {
+    "available": "Both",
+    "AM": {
+     "minutes": 60,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-07-11": {
+    "available": "Both",
+    "AM": {
+     "minutes": 60,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-07-12": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-07-13": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-07-14": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-07-15": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-07-16": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-07-17": {
+    "available": "Both",
+    "AM": {
+     "minutes": 60,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-07-18": {
+    "available": "Both",
+    "AM": {
+     "minutes": 60,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-07-19": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-07-20": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-07-21": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-07-22": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-07-23": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-07-24": {
+    "available": "Both",
+    "AM": {
+     "minutes": 60,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-07-25": {
+    "available": "Both",
+    "AM": {
+     "minutes": 60,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-07-26": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-07-27": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-07-28": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-07-29": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-07-30": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-07-31": {
+    "available": "Both",
+    "AM": {
+     "minutes": 60,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-08-01": {
+    "available": "Both",
+    "AM": {
+     "minutes": 60,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-08-02": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-08-03": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   }
+  }
+ },
+ "summary": "All 38 open slots are 60 minutes, so the plan uses nearly every slot. Pitching sessions of 10 to 20 minutes are paired with fitness where they fit, and 45 to 60 minute fitness sessions get a full slot. This gives about 360 pitching minutes, roughly 21% of training, with the rest fitness.",
+ "notes": [
+  "Pitching has only 225 minutes of sessions, so it restarts after P15 in the 24 Jul slot to get close to the target.",
+  "Pitching is spread about every other day. Slots with a 45 or 60 minute fitness session have no pitching.",
+  "Some slots have 5 to 35 spare minutes because the next sessions do not fit together; nothing is skipped."
+ ],
+ "warnings": [],
+ "slots": [
+  {
+   "key": "2027-07-05 AM",
+   "date": "2027-07-05",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-05 PM",
+   "date": "2027-07-05",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "Start with P1 and F1; both fit.",
+   "sessions": [
+    {
+     "id": "P1",
+     "program": "pitching",
+     "number": 1,
+     "minutes": 10,
+     "focus": "",
+     "feedback": null
+    },
+    {
+     "id": "F1",
+     "program": "fitness",
+     "number": 1,
+     "minutes": 15,
+     "focus": "Strength",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-06 AM",
+   "date": "2027-07-06",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-06 PM",
+   "date": "2027-07-06",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "P2 and F2 fit together.",
+   "sessions": [
+    {
+     "id": "P2",
+     "program": "pitching",
+     "number": 2,
+     "minutes": 15,
+     "focus": "",
+     "feedback": null
+    },
+    {
+     "id": "F2",
+     "program": "fitness",
+     "number": 2,
+     "minutes": 30,
+     "focus": "Endurance",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-07 AM",
+   "date": "2027-07-07",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-07 PM",
+   "date": "2027-07-07",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "F3 is 45 minutes, so no pitching fits.",
+   "sessions": [
+    {
+     "id": "F3",
+     "program": "fitness",
+     "number": 3,
+     "minutes": 45,
+     "focus": "Work Capacity",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-08 AM",
+   "date": "2027-07-08",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-08 PM",
+   "date": "2027-07-08",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "P3 and F4 fit in the hour.",
+   "sessions": [
+    {
+     "id": "P3",
+     "program": "pitching",
+     "number": 3,
+     "minutes": 20,
+     "focus": "",
+     "feedback": null
+    },
+    {
+     "id": "F4",
+     "program": "fitness",
+     "number": 4,
+     "minutes": 30,
+     "focus": "Strength",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-09 AM",
+   "date": "2027-07-09",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-09 PM",
+   "date": "2027-07-09",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "P4 and F5 fill the hour.",
+   "sessions": [
+    {
+     "id": "P4",
+     "program": "pitching",
+     "number": 4,
+     "minutes": 15,
+     "focus": "",
+     "feedback": null
+    },
+    {
+     "id": "F5",
+     "program": "fitness",
+     "number": 5,
+     "minutes": 45,
+     "focus": "Endurance",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-10 AM",
+   "date": "2027-07-10",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "F6 is 60 minutes and needs the whole slot.",
+   "sessions": [
+    {
+     "id": "F6",
+     "program": "fitness",
+     "number": 6,
+     "minutes": 60,
+     "focus": "Work Capacity",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-10 PM",
+   "date": "2027-07-10",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "P5 and F7 fit.",
+   "sessions": [
+    {
+     "id": "P5",
+     "program": "pitching",
+     "number": 5,
+     "minutes": 10,
+     "focus": "",
+     "feedback": null
+    },
+    {
+     "id": "F7",
+     "program": "fitness",
+     "number": 7,
+     "minutes": 45,
+     "focus": "Strength",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-11 AM",
+   "date": "2027-07-11",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "F8 is 60 minutes, a full slot.",
+   "sessions": [
+    {
+     "id": "F8",
+     "program": "fitness",
+     "number": 8,
+     "minutes": 60,
+     "focus": "Endurance",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-11 PM",
+   "date": "2027-07-11",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "P6 and F9 fit.",
+   "sessions": [
+    {
+     "id": "P6",
+     "program": "pitching",
+     "number": 6,
+     "minutes": 20,
+     "focus": "",
+     "feedback": null
+    },
+    {
+     "id": "F9",
+     "program": "fitness",
+     "number": 9,
+     "minutes": 15,
+     "focus": "Work Capacity",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-12 AM",
+   "date": "2027-07-12",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-12 PM",
+   "date": "2027-07-12",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "F10 is 60 minutes, a full slot.",
+   "sessions": [
+    {
+     "id": "F10",
+     "program": "fitness",
+     "number": 10,
+     "minutes": 60,
+     "focus": "Strength",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-13 AM",
+   "date": "2027-07-13",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-13 PM",
+   "date": "2027-07-13",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "P7 and F11 are both short.",
+   "sessions": [
+    {
+     "id": "P7",
+     "program": "pitching",
+     "number": 7,
+     "minutes": 10,
+     "focus": "",
+     "feedback": null
+    },
+    {
+     "id": "F11",
+     "program": "fitness",
+     "number": 11,
+     "minutes": 15,
+     "focus": "Endurance",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-14 AM",
+   "date": "2027-07-14",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-14 PM",
+   "date": "2027-07-14",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "P8 and F12 fit.",
+   "sessions": [
+    {
+     "id": "P8",
+     "program": "pitching",
+     "number": 8,
+     "minutes": 20,
+     "focus": "",
+     "feedback": null
+    },
+    {
+     "id": "F12",
+     "program": "fitness",
+     "number": 12,
+     "minutes": 30,
+     "focus": "Work Capacity",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-15 AM",
+   "date": "2027-07-15",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-15 PM",
+   "date": "2027-07-15",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "P9 and F13 fit.",
+   "sessions": [
+    {
+     "id": "P9",
+     "program": "pitching",
+     "number": 9,
+     "minutes": 15,
+     "focus": "",
+     "feedback": null
+    },
+    {
+     "id": "F13",
+     "program": "fitness",
+     "number": 13,
+     "minutes": 30,
+     "focus": "Strength",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-16 AM",
+   "date": "2027-07-16",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-16 PM",
+   "date": "2027-07-16",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "F14 is 45 minutes, so P10 would not fit.",
+   "sessions": [
+    {
+     "id": "F14",
+     "program": "fitness",
+     "number": 14,
+     "minutes": 45,
+     "focus": "Endurance",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-17 AM",
+   "date": "2027-07-17",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "F15 is 60 minutes, a full slot.",
+   "sessions": [
+    {
+     "id": "F15",
+     "program": "fitness",
+     "number": 15,
+     "minutes": 60,
+     "focus": "Work Capacity",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-17 PM",
+   "date": "2027-07-17",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "P10 and F16 fit.",
+   "sessions": [
+    {
+     "id": "P10",
+     "program": "pitching",
+     "number": 10,
+     "minutes": 20,
+     "focus": "",
+     "feedback": null
+    },
+    {
+     "id": "F16",
+     "program": "fitness",
+     "number": 16,
+     "minutes": 15,
+     "focus": "Strength",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-18 AM",
+   "date": "2027-07-18",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "P11 and F17 fit.",
+   "sessions": [
+    {
+     "id": "P11",
+     "program": "pitching",
+     "number": 11,
+     "minutes": 15,
+     "focus": "",
+     "feedback": null
+    },
+    {
+     "id": "F17",
+     "program": "fitness",
+     "number": 17,
+     "minutes": 30,
+     "focus": "Endurance",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-18 PM",
+   "date": "2027-07-18",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "P12 and F18 fit.",
+   "sessions": [
+    {
+     "id": "P12",
+     "program": "pitching",
+     "number": 12,
+     "minutes": 10,
+     "focus": "",
+     "feedback": null
+    },
+    {
+     "id": "F18",
+     "program": "fitness",
+     "number": 18,
+     "minutes": 45,
+     "focus": "Work Capacity",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-19 AM",
+   "date": "2027-07-19",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-19 PM",
+   "date": "2027-07-19",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "F19 is 60 minutes, a full slot.",
+   "sessions": [
+    {
+     "id": "F19",
+     "program": "fitness",
+     "number": 19,
+     "minutes": 60,
+     "focus": "Strength",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-20 AM",
+   "date": "2027-07-20",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-20 PM",
+   "date": "2027-07-20",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "P13 and F20 fit.",
+   "sessions": [
+    {
+     "id": "P13",
+     "program": "pitching",
+     "number": 13,
+     "minutes": 15,
+     "focus": "",
+     "feedback": null
+    },
+    {
+     "id": "F20",
+     "program": "fitness",
+     "number": 20,
+     "minutes": 15,
+     "focus": "Endurance",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-21 AM",
+   "date": "2027-07-21",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-21 PM",
+   "date": "2027-07-21",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "P14 and F21 fit.",
+   "sessions": [
+    {
+     "id": "P14",
+     "program": "pitching",
+     "number": 14,
+     "minutes": 20,
+     "focus": "",
+     "feedback": null
+    },
+    {
+     "id": "F21",
+     "program": "fitness",
+     "number": 21,
+     "minutes": 30,
+     "focus": "Work Capacity",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-22 AM",
+   "date": "2027-07-22",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-22 PM",
+   "date": "2027-07-22",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "P15 and F22 fit.",
+   "sessions": [
+    {
+     "id": "P15",
+     "program": "pitching",
+     "number": 15,
+     "minutes": 10,
+     "focus": "",
+     "feedback": null
+    },
+    {
+     "id": "F22",
+     "program": "fitness",
+     "number": 22,
+     "minutes": 45,
+     "focus": "Strength",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-23 AM",
+   "date": "2027-07-23",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-23 PM",
+   "date": "2027-07-23",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "F23 is 60 minutes, a full slot.",
+   "sessions": [
+    {
+     "id": "F23",
+     "program": "fitness",
+     "number": 23,
+     "minutes": 60,
+     "focus": "Endurance",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-24 AM",
+   "date": "2027-07-24",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "Pitching starts over with P1; F24 fits.",
+   "sessions": [
+    {
+     "id": "P1",
+     "program": "pitching",
+     "number": 1,
+     "minutes": 10,
+     "focus": "",
+     "feedback": null
+    },
+    {
+     "id": "F24",
+     "program": "fitness",
+     "number": 24,
+     "minutes": 15,
+     "focus": "Work Capacity",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-24 PM",
+   "date": "2027-07-24",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "P2 and F25 fit.",
+   "sessions": [
+    {
+     "id": "P2",
+     "program": "pitching",
+     "number": 2,
+     "minutes": 15,
+     "focus": "",
+     "feedback": null
+    },
+    {
+     "id": "F25",
+     "program": "fitness",
+     "number": 25,
+     "minutes": 15,
+     "focus": "Strength",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-25 AM",
+   "date": "2027-07-25",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "F26 is 45 minutes, so P3 would not fit.",
+   "sessions": [
+    {
+     "id": "F26",
+     "program": "fitness",
+     "number": 26,
+     "minutes": 45,
+     "focus": "Endurance",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-25 PM",
+   "date": "2027-07-25",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "P3 and F27 fit.",
+   "sessions": [
+    {
+     "id": "P3",
+     "program": "pitching",
+     "number": 3,
+     "minutes": 20,
+     "focus": "",
+     "feedback": null
+    },
+    {
+     "id": "F27",
+     "program": "fitness",
+     "number": 27,
+     "minutes": 30,
+     "focus": "Work Capacity",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-26 AM",
+   "date": "2027-07-26",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-26 PM",
+   "date": "2027-07-26",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "P4 and F28 fit.",
+   "sessions": [
+    {
+     "id": "P4",
+     "program": "pitching",
+     "number": 4,
+     "minutes": 15,
+     "focus": "",
+     "feedback": null
+    },
+    {
+     "id": "F28",
+     "program": "fitness",
+     "number": 28,
+     "minutes": 30,
+     "focus": "Strength",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-27 AM",
+   "date": "2027-07-27",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-27 PM",
+   "date": "2027-07-27",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "F29 is 60 minutes, a full slot.",
+   "sessions": [
+    {
+     "id": "F29",
+     "program": "fitness",
+     "number": 29,
+     "minutes": 60,
+     "focus": "Endurance",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-28 AM",
+   "date": "2027-07-28",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-28 PM",
+   "date": "2027-07-28",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "P5 and F30 fit.",
+   "sessions": [
+    {
+     "id": "P5",
+     "program": "pitching",
+     "number": 5,
+     "minutes": 10,
+     "focus": "",
+     "feedback": null
+    },
+    {
+     "id": "F30",
+     "program": "fitness",
+     "number": 30,
+     "minutes": 15,
+     "focus": "Work Capacity",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-29 AM",
+   "date": "2027-07-29",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-29 PM",
+   "date": "2027-07-29",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "P6 and the restarted F1 fit.",
+   "sessions": [
+    {
+     "id": "P6",
+     "program": "pitching",
+     "number": 6,
+     "minutes": 20,
+     "focus": "",
+     "feedback": null
+    },
+    {
+     "id": "F1",
+     "program": "fitness",
+     "number": 1,
+     "minutes": 15,
+     "focus": "Strength",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-30 AM",
+   "date": "2027-07-30",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-30 PM",
+   "date": "2027-07-30",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "P7 and F2 fit.",
+   "sessions": [
+    {
+     "id": "P7",
+     "program": "pitching",
+     "number": 7,
+     "minutes": 10,
+     "focus": "",
+     "feedback": null
+    },
+    {
+     "id": "F2",
+     "program": "fitness",
+     "number": 2,
+     "minutes": 30,
+     "focus": "Endurance",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-31 AM",
+   "date": "2027-07-31",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "F3 is 45 minutes, so P8 would not fit.",
+   "sessions": [
+    {
+     "id": "F3",
+     "program": "fitness",
+     "number": 3,
+     "minutes": 45,
+     "focus": "Work Capacity",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-31 PM",
+   "date": "2027-07-31",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "P8 and F4 fit.",
+   "sessions": [
+    {
+     "id": "P8",
+     "program": "pitching",
+     "number": 8,
+     "minutes": 20,
+     "focus": "",
+     "feedback": null
+    },
+    {
+     "id": "F4",
+     "program": "fitness",
+     "number": 4,
+     "minutes": 30,
+     "focus": "Strength",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-08-01 AM",
+   "date": "2027-08-01",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "P9 and F5 fill the hour.",
+   "sessions": [
+    {
+     "id": "P9",
+     "program": "pitching",
+     "number": 9,
+     "minutes": 15,
+     "focus": "",
+     "feedback": null
+    },
+    {
+     "id": "F5",
+     "program": "fitness",
+     "number": 5,
+     "minutes": 45,
+     "focus": "Endurance",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-08-01 PM",
+   "date": "2027-08-01",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "F6 is 60 minutes, a full slot.",
+   "sessions": [
+    {
+     "id": "F6",
+     "program": "fitness",
+     "number": 6,
+     "minutes": 60,
+     "focus": "Work Capacity",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-08-02 AM",
+   "date": "2027-08-02",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-08-02 PM",
+   "date": "2027-08-02",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "F7 is 45 minutes, so P10 would not fit.",
+   "sessions": [
+    {
+     "id": "F7",
+     "program": "fitness",
+     "number": 7,
+     "minutes": 45,
+     "focus": "Strength",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-08-03 AM",
+   "date": "2027-08-03",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-08-03 PM",
+   "date": "2027-08-03",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "F8 is 60 minutes, a full slot.",
+   "sessions": [
+    {
+     "id": "F8",
+     "program": "fitness",
+     "number": 8,
+     "minutes": 60,
+     "focus": "Endurance",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  }
+ ],
+ "split": {
+  "session_baseball_minutes": 360,
+  "session_fitness_minutes": 1425,
+  "event_baseball_minutes": 0.0,
+  "event_fitness_minutes": 0.0,
+  "baseball_minutes": 360.0,
+  "fitness_minutes": 1425.0,
+  "total_minutes": 1785.0,
+  "baseball_share": 0.202
+ },
+ "skipped": [],
+ "unfilled": [],
+ "pointers_end": {
+  "pitching": 9,
+  "catching": 0,
+  "fitness": 8
+ }
+}

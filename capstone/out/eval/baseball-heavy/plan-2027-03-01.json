@@ -1,0 +1,1291 @@
+{
+ "created": "2026-12-07T20:49:51-05:00",
+ "model": "claude-sonnet-5-5",
+ "schedule": {
+  "start": "2027-03-01",
+  "position": "pitching",
+  "event_minutes": {
+   "Baseball Practice": 90,
+   "Baseball Game": 120,
+   "Wrestling Practice": 90,
+   "Wrestling Meet": 240,
+   "Fitness Clinic": 60
+  },
+  "days": {
+   "2027-03-01": {
+    "available": "AM",
+    "AM": {
+     "minutes": 20,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Baseball Practice"
+     ]
+    }
+   },
+   "2027-03-02": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Baseball Practice"
+     ]
+    }
+   },
+   "2027-03-03": {
+    "available": "AM",
+    "AM": {
+     "minutes": 20,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Baseball Practice"
+     ]
+    }
+   },
+   "2027-03-04": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Baseball Practice"
+     ]
+    }
+   },
+   "2027-03-05": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Baseball Practice"
+     ]
+    }
+   },
+   "2027-03-06": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": [
+      "Baseball Game"
+     ]
+    },
+    "PM": {
+     "minutes": 0,
+     "events": []
+    }
+   },
+   "2027-03-07": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 30,
+     "events": []
+    }
+   },
+   "2027-03-08": {
+    "available": "AM",
+    "AM": {
+     "minutes": 20,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Baseball Practice"
+     ]
+    }
+   },
+   "2027-03-09": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Baseball Practice"
+     ]
+    }
+   },
+   "2027-03-10": {
+    "available": "AM",
+    "AM": {
+     "minutes": 20,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Baseball Practice"
+     ]
+    }
+   },
+   "2027-03-11": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Baseball Practice"
+     ]
+    }
+   },
+   "2027-03-12": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Baseball Practice"
+     ]
+    }
+   },
+   "2027-03-13": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": [
+      "Baseball Game"
+     ]
+    },
+    "PM": {
+     "minutes": 0,
+     "events": []
+    }
+   },
+   "2027-03-14": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 30,
+     "events": []
+    }
+   },
+   "2027-03-15": {
+    "available": "AM",
+    "AM": {
+     "minutes": 20,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Baseball Practice"
+     ]
+    }
+   },
+   "2027-03-16": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Baseball Practice"
+     ]
+    }
+   },
+   "2027-03-17": {
+    "available": "AM",
+    "AM": {
+     "minutes": 20,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Baseball Practice"
+     ]
+    }
+   },
+   "2027-03-18": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Baseball Practice"
+     ]
+    }
+   },
+   "2027-03-19": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Baseball Practice"
+     ]
+    }
+   },
+   "2027-03-20": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": [
+      "Baseball Game"
+     ]
+    },
+    "PM": {
+     "minutes": 0,
+     "events": []
+    }
+   },
+   "2027-03-21": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 30,
+     "events": []
+    }
+   },
+   "2027-03-22": {
+    "available": "AM",
+    "AM": {
+     "minutes": 20,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Baseball Practice"
+     ]
+    }
+   },
+   "2027-03-23": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Baseball Practice"
+     ]
+    }
+   },
+   "2027-03-24": {
+    "available": "AM",
+    "AM": {
+     "minutes": 20,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Baseball Practice"
+     ]
+    }
+   },
+   "2027-03-25": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Baseball Practice"
+     ]
+    }
+   },
+   "2027-03-26": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Baseball Practice"
+     ]
+    }
+   },
+   "2027-03-27": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": [
+      "Baseball Game"
+     ]
+    },
+    "PM": {
+     "minutes": 0,
+     "events": []
+    }
+   },
+   "2027-03-28": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 30,
+     "events": []
+    }
+   },
+   "2027-03-29": {
+    "available": "AM",
+    "AM": {
+     "minutes": 20,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Baseball Practice"
+     ]
+    }
+   },
+   "2027-03-30": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Baseball Practice"
+     ]
+    }
+   }
+  }
+ },
+ "summary": "All 13 open slots are used for fitness only, because the baseball-specific target is 0 minutes and pitching is left out. Baseball practices and games already count for about 43% of total minutes, so the 15-25% range can't be reached by adding training. Several slots are only 20 minutes, so some are left empty and a few longer sessions are skipped.",
+ "notes": [
+  "No slot is longer than 30 minutes, so the 45- and 60-minute fitness sessions can't fit and some get skipped.",
+  "Baseball practices and games already make up roughly 43% of all minutes, above the 15-25% range, so no pitching is added."
+ ],
+ "warnings": [
+  "Baseball practices alone make up 43% of training time, over the 20% baseball-specific target, so no pitching or catching sessions were needed."
+ ],
+ "slots": [
+  {
+   "key": "2027-03-01 AM",
+   "date": "2027-03-01",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 20,
+   "blocked": null,
+   "reason": "Short 15-minute fitness session fits the 20-minute slot after practice.",
+   "sessions": [
+    {
+     "id": "F1",
+     "program": "fitness",
+     "number": 1,
+     "minutes": 15,
+     "focus": "Strength",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-01 PM",
+   "date": "2027-03-01",
+   "window": "PM",
+   "events": [
+    "Baseball Practice"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-02 AM",
+   "date": "2027-03-02",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-02 PM",
+   "date": "2027-03-02",
+   "window": "PM",
+   "events": [
+    "Baseball Practice"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-03 AM",
+   "date": "2027-03-03",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 20,
+   "blocked": null,
+   "reason": "Rest: next fitness session is 30 minutes, too long, and the slot sits between practices.",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-03 PM",
+   "date": "2027-03-03",
+   "window": "PM",
+   "events": [
+    "Baseball Practice"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-04 AM",
+   "date": "2027-03-04",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-04 PM",
+   "date": "2027-03-04",
+   "window": "PM",
+   "events": [
+    "Baseball Practice"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-05 AM",
+   "date": "2027-03-05",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": "No training within 24 hours before Baseball Game (Sat Mar 6 AM)",
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-05 PM",
+   "date": "2027-03-05",
+   "window": "PM",
+   "events": [
+    "Baseball Practice"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": "No training within 24 hours before Baseball Game (Sat Mar 6 AM)",
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-06 AM",
+   "date": "2027-03-06",
+   "window": "AM",
+   "events": [
+    "Baseball Game"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": "No training during Baseball Game (Sat Mar 6 AM)",
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-06 PM",
+   "date": "2027-03-06",
+   "window": "PM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": "No training after Baseball Game the same day",
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-07 AM",
+   "date": "2027-03-07",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-07 PM",
+   "date": "2027-03-07",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 30,
+   "blocked": null,
+   "reason": "30-minute slot fits the next 30-minute fitness session.",
+   "sessions": [
+    {
+     "id": "F2",
+     "program": "fitness",
+     "number": 2,
+     "minutes": 30,
+     "focus": "Endurance",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-08 AM",
+   "date": "2027-03-08",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 20,
+   "blocked": null,
+   "reason": "Rest: the next fitness session is 45 minutes, too long for this slot.",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-08 PM",
+   "date": "2027-03-08",
+   "window": "PM",
+   "events": [
+    "Baseball Practice"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-09 AM",
+   "date": "2027-03-09",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-09 PM",
+   "date": "2027-03-09",
+   "window": "PM",
+   "events": [
+    "Baseball Practice"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-10 AM",
+   "date": "2027-03-10",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 20,
+   "blocked": null,
+   "reason": "Rest: the slot sits between practices and the next session is too long.",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-10 PM",
+   "date": "2027-03-10",
+   "window": "PM",
+   "events": [
+    "Baseball Practice"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-11 AM",
+   "date": "2027-03-11",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-11 PM",
+   "date": "2027-03-11",
+   "window": "PM",
+   "events": [
+    "Baseball Practice"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-12 AM",
+   "date": "2027-03-12",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": "No training within 24 hours before Baseball Game (Sat Mar 13 AM)",
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-12 PM",
+   "date": "2027-03-12",
+   "window": "PM",
+   "events": [
+    "Baseball Practice"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": "No training within 24 hours before Baseball Game (Sat Mar 13 AM)",
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-13 AM",
+   "date": "2027-03-13",
+   "window": "AM",
+   "events": [
+    "Baseball Game"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": "No training during Baseball Game (Sat Mar 13 AM)",
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-13 PM",
+   "date": "2027-03-13",
+   "window": "PM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": "No training after Baseball Game the same day",
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-14 AM",
+   "date": "2027-03-14",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-14 PM",
+   "date": "2027-03-14",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 30,
+   "blocked": null,
+   "reason": "30-minute fitness session; a longer one is skipped to fit this slot.",
+   "sessions": [
+    {
+     "id": "F4",
+     "program": "fitness",
+     "number": 4,
+     "minutes": 30,
+     "focus": "Strength",
+     "feedback": null
+    }
+   ],
+   "skipped": [
+    "F3"
+   ]
+  },
+  {
+   "key": "2027-03-15 AM",
+   "date": "2027-03-15",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 20,
+   "blocked": null,
+   "reason": "A short 15-minute session fits after practice, skipping longer ones.",
+   "sessions": [
+    {
+     "id": "F9",
+     "program": "fitness",
+     "number": 9,
+     "minutes": 15,
+     "focus": "Work Capacity",
+     "feedback": null
+    }
+   ],
+   "skipped": [
+    "F5",
+    "F6",
+    "F7",
+    "F8"
+   ]
+  },
+  {
+   "key": "2027-03-15 PM",
+   "date": "2027-03-15",
+   "window": "PM",
+   "events": [
+    "Baseball Practice"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-16 AM",
+   "date": "2027-03-16",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-16 PM",
+   "date": "2027-03-16",
+   "window": "PM",
+   "events": [
+    "Baseball Practice"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-17 AM",
+   "date": "2027-03-17",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 20,
+   "blocked": null,
+   "reason": "Another short 15-minute session fits between practices.",
+   "sessions": [
+    {
+     "id": "F11",
+     "program": "fitness",
+     "number": 11,
+     "minutes": 15,
+     "focus": "Endurance",
+     "feedback": null
+    }
+   ],
+   "skipped": [
+    "F10"
+   ]
+  },
+  {
+   "key": "2027-03-17 PM",
+   "date": "2027-03-17",
+   "window": "PM",
+   "events": [
+    "Baseball Practice"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-18 AM",
+   "date": "2027-03-18",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-18 PM",
+   "date": "2027-03-18",
+   "window": "PM",
+   "events": [
+    "Baseball Practice"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-19 AM",
+   "date": "2027-03-19",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": "No training within 24 hours before Baseball Game (Sat Mar 20 AM)",
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-19 PM",
+   "date": "2027-03-19",
+   "window": "PM",
+   "events": [
+    "Baseball Practice"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": "No training within 24 hours before Baseball Game (Sat Mar 20 AM)",
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-20 AM",
+   "date": "2027-03-20",
+   "window": "AM",
+   "events": [
+    "Baseball Game"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": "No training during Baseball Game (Sat Mar 20 AM)",
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-20 PM",
+   "date": "2027-03-20",
+   "window": "PM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": "No training after Baseball Game the same day",
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-21 AM",
+   "date": "2027-03-21",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-21 PM",
+   "date": "2027-03-21",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 30,
+   "blocked": null,
+   "reason": "30-minute session fits the longest slot type.",
+   "sessions": [
+    {
+     "id": "F12",
+     "program": "fitness",
+     "number": 12,
+     "minutes": 30,
+     "focus": "Work Capacity",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-22 AM",
+   "date": "2027-03-22",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 20,
+   "blocked": null,
+   "reason": "Rest: the next fitness session is 30 minutes, too long for 20.",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-22 PM",
+   "date": "2027-03-22",
+   "window": "PM",
+   "events": [
+    "Baseball Practice"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-23 AM",
+   "date": "2027-03-23",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-23 PM",
+   "date": "2027-03-23",
+   "window": "PM",
+   "events": [
+    "Baseball Practice"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-24 AM",
+   "date": "2027-03-24",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 20,
+   "blocked": null,
+   "reason": "Rest: slot sits between practices and the next session won't fit.",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-24 PM",
+   "date": "2027-03-24",
+   "window": "PM",
+   "events": [
+    "Baseball Practice"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-25 AM",
+   "date": "2027-03-25",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-25 PM",
+   "date": "2027-03-25",
+   "window": "PM",
+   "events": [
+    "Baseball Practice"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-26 AM",
+   "date": "2027-03-26",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": "No training within 24 hours before Baseball Game (Sat Mar 27 AM)",
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-26 PM",
+   "date": "2027-03-26",
+   "window": "PM",
+   "events": [
+    "Baseball Practice"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": "No training within 24 hours before Baseball Game (Sat Mar 27 AM)",
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-27 AM",
+   "date": "2027-03-27",
+   "window": "AM",
+   "events": [
+    "Baseball Game"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": "No training during Baseball Game (Sat Mar 27 AM)",
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-27 PM",
+   "date": "2027-03-27",
+   "window": "PM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": "No training after Baseball Game the same day",
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-28 AM",
+   "date": "2027-03-28",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-28 PM",
+   "date": "2027-03-28",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 30,
+   "blocked": null,
+   "reason": "30-minute slot fits the next 30-minute fitness session.",
+   "sessions": [
+    {
+     "id": "F13",
+     "program": "fitness",
+     "number": 13,
+     "minutes": 30,
+     "focus": "Strength",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-29 AM",
+   "date": "2027-03-29",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 20,
+   "blocked": null,
+   "reason": "Short 15-minute fitness session fits after practice.",
+   "sessions": [
+    {
+     "id": "F16",
+     "program": "fitness",
+     "number": 16,
+     "minutes": 15,
+     "focus": "Strength",
+     "feedback": null
+    }
+   ],
+   "skipped": [
+    "F14",
+    "F15"
+   ]
+  },
+  {
+   "key": "2027-03-29 PM",
+   "date": "2027-03-29",
+   "window": "PM",
+   "events": [
+    "Baseball Practice"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-30 AM",
+   "date": "2027-03-30",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-03-30 PM",
+   "date": "2027-03-30",
+   "window": "PM",
+   "events": [
+    "Baseball Practice"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  }
+ ],
+ "split": {
+  "session_baseball_minutes": 0,
+  "session_fitness_minutes": 180,
+  "event_baseball_minutes": 990.0,
+  "event_fitness_minutes": 990.0,
+  "baseball_minutes": 990.0,
+  "fitness_minutes": 1170.0,
+  "total_minutes": 2160.0,
+  "baseball_share": 0.458
+ },
+ "skipped": [
+  "F3",
+  "F5",
+  "F6",
+  "F7",
+  "F8",
+  "F10",
+  "F14",
+  "F15"
+ ],
+ "unfilled": [],
+ "pointers_end": {
+  "pitching": 0,
+  "catching": 0,
+  "fitness": 16
+ }
+}

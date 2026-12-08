@@ -1,0 +1,1679 @@
+{
+ "created": "2026-12-07T20:50:26-05:00",
+ "model": "claude-sonnet-5-5",
+ "schedule": {
+  "start": "2027-06-07",
+  "position": "catching",
+  "event_minutes": {
+   "Baseball Practice": 90,
+   "Baseball Game": 120,
+   "Wrestling Practice": 90,
+   "Wrestling Meet": 240,
+   "Fitness Clinic": 60
+  },
+  "days": {
+   "2027-06-07": {
+    "available": "Both",
+    "AM": {
+     "minutes": 15,
+     "events": []
+    },
+    "PM": {
+     "minutes": 45,
+     "events": []
+    }
+   },
+   "2027-06-08": {
+    "available": "Both",
+    "AM": {
+     "minutes": 15,
+     "events": []
+    },
+    "PM": {
+     "minutes": 20,
+     "events": []
+    }
+   },
+   "2027-06-09": {
+    "available": "Both",
+    "AM": {
+     "minutes": 15,
+     "events": []
+    },
+    "PM": {
+     "minutes": 45,
+     "events": []
+    }
+   },
+   "2027-06-10": {
+    "available": "Both",
+    "AM": {
+     "minutes": 15,
+     "events": []
+    },
+    "PM": {
+     "minutes": 20,
+     "events": []
+    }
+   },
+   "2027-06-11": {
+    "available": "Both",
+    "AM": {
+     "minutes": 15,
+     "events": []
+    },
+    "PM": {
+     "minutes": 45,
+     "events": []
+    }
+   },
+   "2027-06-12": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-06-13": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": [
+      "Fitness Clinic"
+     ]
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-06-14": {
+    "available": "Both",
+    "AM": {
+     "minutes": 15,
+     "events": []
+    },
+    "PM": {
+     "minutes": 45,
+     "events": []
+    }
+   },
+   "2027-06-15": {
+    "available": "Both",
+    "AM": {
+     "minutes": 15,
+     "events": []
+    },
+    "PM": {
+     "minutes": 20,
+     "events": []
+    }
+   },
+   "2027-06-16": {
+    "available": "Both",
+    "AM": {
+     "minutes": 15,
+     "events": []
+    },
+    "PM": {
+     "minutes": 45,
+     "events": []
+    }
+   },
+   "2027-06-17": {
+    "available": "Both",
+    "AM": {
+     "minutes": 15,
+     "events": []
+    },
+    "PM": {
+     "minutes": 20,
+     "events": []
+    }
+   },
+   "2027-06-18": {
+    "available": "Both",
+    "AM": {
+     "minutes": 15,
+     "events": []
+    },
+    "PM": {
+     "minutes": 45,
+     "events": []
+    }
+   },
+   "2027-06-19": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-06-20": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": [
+      "Fitness Clinic"
+     ]
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-06-21": {
+    "available": "Both",
+    "AM": {
+     "minutes": 15,
+     "events": []
+    },
+    "PM": {
+     "minutes": 45,
+     "events": []
+    }
+   },
+   "2027-06-22": {
+    "available": "Both",
+    "AM": {
+     "minutes": 15,
+     "events": []
+    },
+    "PM": {
+     "minutes": 20,
+     "events": []
+    }
+   },
+   "2027-06-23": {
+    "available": "Both",
+    "AM": {
+     "minutes": 15,
+     "events": []
+    },
+    "PM": {
+     "minutes": 45,
+     "events": []
+    }
+   },
+   "2027-06-24": {
+    "available": "Both",
+    "AM": {
+     "minutes": 15,
+     "events": []
+    },
+    "PM": {
+     "minutes": 20,
+     "events": []
+    }
+   },
+   "2027-06-25": {
+    "available": "Both",
+    "AM": {
+     "minutes": 15,
+     "events": []
+    },
+    "PM": {
+     "minutes": 45,
+     "events": []
+    }
+   },
+   "2027-06-26": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-06-27": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": [
+      "Fitness Clinic"
+     ]
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-06-28": {
+    "available": "Both",
+    "AM": {
+     "minutes": 15,
+     "events": []
+    },
+    "PM": {
+     "minutes": 45,
+     "events": []
+    }
+   },
+   "2027-06-29": {
+    "available": "Both",
+    "AM": {
+     "minutes": 15,
+     "events": []
+    },
+    "PM": {
+     "minutes": 20,
+     "events": []
+    }
+   },
+   "2027-06-30": {
+    "available": "Both",
+    "AM": {
+     "minutes": 15,
+     "events": []
+    },
+    "PM": {
+     "minutes": 45,
+     "events": []
+    }
+   },
+   "2027-07-01": {
+    "available": "Both",
+    "AM": {
+     "minutes": 15,
+     "events": []
+    },
+    "PM": {
+     "minutes": 20,
+     "events": []
+    }
+   },
+   "2027-07-02": {
+    "available": "Both",
+    "AM": {
+     "minutes": 15,
+     "events": []
+    },
+    "PM": {
+     "minutes": 45,
+     "events": []
+    }
+   },
+   "2027-07-03": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-07-04": {
+    "available": "PM",
+    "AM": {
+     "minutes": 0,
+     "events": [
+      "Fitness Clinic"
+     ]
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-07-05": {
+    "available": "Both",
+    "AM": {
+     "minutes": 15,
+     "events": []
+    },
+    "PM": {
+     "minutes": 45,
+     "events": []
+    }
+   },
+   "2027-07-06": {
+    "available": "Both",
+    "AM": {
+     "minutes": 15,
+     "events": []
+    },
+    "PM": {
+     "minutes": 20,
+     "events": []
+    }
+   }
+  }
+ },
+ "summary": "Catching goes in the short morning and Tuesday/Thursday evening slots, and fitness fills the longer evening and weekend slots. That gives about 20% catching and 80% fitness once the four Fitness Clinics are counted. Nearly all open time is used.",
+ "notes": [
+  "Weekend slots sit next to Fitness Clinics, so the load on those days is fitness-heavy.",
+  "Some 20-minute catching sessions will not fit the 15-minute morning slots and will be skipped, which may lower the catching share slightly.",
+  "Catching happens 5 times a week, mostly in short blocks."
+ ],
+ "warnings": [],
+ "slots": [
+  {
+   "key": "2027-06-07 AM",
+   "date": "2027-06-07",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 15,
+   "blocked": null,
+   "reason": "Short slot suits a brief catching session.",
+   "sessions": [
+    {
+     "id": "C1",
+     "program": "catching",
+     "number": 1,
+     "minutes": 10,
+     "focus": "",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-07 PM",
+   "date": "2027-06-07",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 45,
+   "blocked": null,
+   "reason": "Longer slot suits fitness.",
+   "sessions": [
+    {
+     "id": "F1",
+     "program": "fitness",
+     "number": 1,
+     "minutes": 15,
+     "focus": "Strength",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-08 AM",
+   "date": "2027-06-08",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 15,
+   "blocked": null,
+   "reason": "Short fitness session fits the morning.",
+   "sessions": [
+    {
+     "id": "F9",
+     "program": "fitness",
+     "number": 9,
+     "minutes": 15,
+     "focus": "Work Capacity",
+     "feedback": null
+    }
+   ],
+   "skipped": [
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8"
+   ]
+  },
+  {
+   "key": "2027-06-08 PM",
+   "date": "2027-06-08",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 20,
+   "blocked": null,
+   "reason": "20 minutes fits any catching session.",
+   "sessions": [
+    {
+     "id": "C2",
+     "program": "catching",
+     "number": 2,
+     "minutes": 15,
+     "focus": "",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-09 AM",
+   "date": "2027-06-09",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 15,
+   "blocked": null,
+   "reason": "Short catching work spread through the week.",
+   "sessions": [
+    {
+     "id": "C4",
+     "program": "catching",
+     "number": 4,
+     "minutes": 15,
+     "focus": "",
+     "feedback": null
+    }
+   ],
+   "skipped": [
+    "C3"
+   ]
+  },
+  {
+   "key": "2027-06-09 PM",
+   "date": "2027-06-09",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 45,
+   "blocked": null,
+   "reason": "45 minutes fits a main fitness session.",
+   "sessions": [
+    {
+     "id": "F11",
+     "program": "fitness",
+     "number": 11,
+     "minutes": 15,
+     "focus": "Endurance",
+     "feedback": null
+    }
+   ],
+   "skipped": [
+    "F10"
+   ]
+  },
+  {
+   "key": "2027-06-10 AM",
+   "date": "2027-06-10",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 15,
+   "blocked": null,
+   "reason": "Short fitness session fits the morning.",
+   "sessions": [
+    {
+     "id": "F16",
+     "program": "fitness",
+     "number": 16,
+     "minutes": 15,
+     "focus": "Strength",
+     "feedback": null
+    }
+   ],
+   "skipped": [
+    "F12",
+    "F13",
+    "F14",
+    "F15"
+   ]
+  },
+  {
+   "key": "2027-06-10 PM",
+   "date": "2027-06-10",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 20,
+   "blocked": null,
+   "reason": "20 minutes fits any catching session.",
+   "sessions": [
+    {
+     "id": "C5",
+     "program": "catching",
+     "number": 5,
+     "minutes": 10,
+     "focus": "",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-11 AM",
+   "date": "2027-06-11",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 15,
+   "blocked": null,
+   "reason": "Short catching session ahead of the weekend.",
+   "sessions": [
+    {
+     "id": "C7",
+     "program": "catching",
+     "number": 7,
+     "minutes": 10,
+     "focus": "",
+     "feedback": null
+    }
+   ],
+   "skipped": [
+    "C6"
+   ]
+  },
+  {
+   "key": "2027-06-11 PM",
+   "date": "2027-06-11",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 45,
+   "blocked": null,
+   "reason": "45 minutes fits a main fitness session.",
+   "sessions": [
+    {
+     "id": "F17",
+     "program": "fitness",
+     "number": 17,
+     "minutes": 30,
+     "focus": "Endurance",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-12 AM",
+   "date": "2027-06-12",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-12 PM",
+   "date": "2027-06-12",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "Longest slot gets fitness; clinic was earlier.",
+   "sessions": [
+    {
+     "id": "F18",
+     "program": "fitness",
+     "number": 18,
+     "minutes": 45,
+     "focus": "Work Capacity",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-13 AM",
+   "date": "2027-06-13",
+   "window": "AM",
+   "events": [
+    "Fitness Clinic"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-13 PM",
+   "date": "2027-06-13",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "Fitness only, kept simple before the clinic.",
+   "sessions": [
+    {
+     "id": "F19",
+     "program": "fitness",
+     "number": 19,
+     "minutes": 60,
+     "focus": "Strength",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-14 AM",
+   "date": "2027-06-14",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 15,
+   "blocked": null,
+   "reason": "Short slot suits a brief catching session.",
+   "sessions": [
+    {
+     "id": "C9",
+     "program": "catching",
+     "number": 9,
+     "minutes": 15,
+     "focus": "",
+     "feedback": null
+    }
+   ],
+   "skipped": [
+    "C8"
+   ]
+  },
+  {
+   "key": "2027-06-14 PM",
+   "date": "2027-06-14",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 45,
+   "blocked": null,
+   "reason": "Longer slot suits fitness.",
+   "sessions": [
+    {
+     "id": "F20",
+     "program": "fitness",
+     "number": 20,
+     "minutes": 15,
+     "focus": "Endurance",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-15 AM",
+   "date": "2027-06-15",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 15,
+   "blocked": null,
+   "reason": "Short fitness session fits the morning.",
+   "sessions": [
+    {
+     "id": "F24",
+     "program": "fitness",
+     "number": 24,
+     "minutes": 15,
+     "focus": "Work Capacity",
+     "feedback": null
+    }
+   ],
+   "skipped": [
+    "F21",
+    "F22",
+    "F23"
+   ]
+  },
+  {
+   "key": "2027-06-15 PM",
+   "date": "2027-06-15",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 20,
+   "blocked": null,
+   "reason": "20 minutes fits any catching session.",
+   "sessions": [
+    {
+     "id": "C10",
+     "program": "catching",
+     "number": 10,
+     "minutes": 20,
+     "focus": "",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-16 AM",
+   "date": "2027-06-16",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 15,
+   "blocked": null,
+   "reason": "Short catching work spread through the week.",
+   "sessions": [
+    {
+     "id": "C11",
+     "program": "catching",
+     "number": 11,
+     "minutes": 15,
+     "focus": "",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-16 PM",
+   "date": "2027-06-16",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 45,
+   "blocked": null,
+   "reason": "45 minutes fits a main fitness session.",
+   "sessions": [
+    {
+     "id": "F25",
+     "program": "fitness",
+     "number": 25,
+     "minutes": 15,
+     "focus": "Strength",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-17 AM",
+   "date": "2027-06-17",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 15,
+   "blocked": null,
+   "reason": "Short fitness session fits the morning.",
+   "sessions": [
+    {
+     "id": "F30",
+     "program": "fitness",
+     "number": 30,
+     "minutes": 15,
+     "focus": "Work Capacity",
+     "feedback": null
+    }
+   ],
+   "skipped": [
+    "F26",
+    "F27",
+    "F28",
+    "F29"
+   ]
+  },
+  {
+   "key": "2027-06-17 PM",
+   "date": "2027-06-17",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 20,
+   "blocked": null,
+   "reason": "20 minutes fits any catching session.",
+   "sessions": [
+    {
+     "id": "C12",
+     "program": "catching",
+     "number": 12,
+     "minutes": 10,
+     "focus": "",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-18 AM",
+   "date": "2027-06-18",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 15,
+   "blocked": null,
+   "reason": "Short catching session ahead of the weekend.",
+   "sessions": [
+    {
+     "id": "C13",
+     "program": "catching",
+     "number": 13,
+     "minutes": 15,
+     "focus": "",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-18 PM",
+   "date": "2027-06-18",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 45,
+   "blocked": null,
+   "reason": "45 minutes fits a main fitness session.",
+   "sessions": [
+    {
+     "id": "F1",
+     "program": "fitness",
+     "number": 1,
+     "minutes": 15,
+     "focus": "Strength",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-19 AM",
+   "date": "2027-06-19",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-19 PM",
+   "date": "2027-06-19",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "Longest slot gets fitness; clinic was earlier.",
+   "sessions": [
+    {
+     "id": "F2",
+     "program": "fitness",
+     "number": 2,
+     "minutes": 30,
+     "focus": "Endurance",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-20 AM",
+   "date": "2027-06-20",
+   "window": "AM",
+   "events": [
+    "Fitness Clinic"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-20 PM",
+   "date": "2027-06-20",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "Fitness only, kept simple before the clinic.",
+   "sessions": [
+    {
+     "id": "F3",
+     "program": "fitness",
+     "number": 3,
+     "minutes": 45,
+     "focus": "Work Capacity",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-21 AM",
+   "date": "2027-06-21",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 15,
+   "blocked": null,
+   "reason": "Short slot suits a brief catching session.",
+   "sessions": [
+    {
+     "id": "C15",
+     "program": "catching",
+     "number": 15,
+     "minutes": 10,
+     "focus": "",
+     "feedback": null
+    }
+   ],
+   "skipped": [
+    "C14"
+   ]
+  },
+  {
+   "key": "2027-06-21 PM",
+   "date": "2027-06-21",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 45,
+   "blocked": null,
+   "reason": "Longer slot suits fitness.",
+   "sessions": [
+    {
+     "id": "F4",
+     "program": "fitness",
+     "number": 4,
+     "minutes": 30,
+     "focus": "Strength",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-22 AM",
+   "date": "2027-06-22",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 15,
+   "blocked": null,
+   "reason": "Short fitness session fits the morning.",
+   "sessions": [
+    {
+     "id": "F9",
+     "program": "fitness",
+     "number": 9,
+     "minutes": 15,
+     "focus": "Work Capacity",
+     "feedback": null
+    }
+   ],
+   "skipped": [
+    "F5",
+    "F6",
+    "F7",
+    "F8"
+   ]
+  },
+  {
+   "key": "2027-06-22 PM",
+   "date": "2027-06-22",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 20,
+   "blocked": null,
+   "reason": "20 minutes fits any catching session.",
+   "sessions": [
+    {
+     "id": "C16",
+     "program": "catching",
+     "number": 16,
+     "minutes": 15,
+     "focus": "",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-23 AM",
+   "date": "2027-06-23",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 15,
+   "blocked": null,
+   "reason": "Short catching work spread through the week.",
+   "sessions": [
+    {
+     "id": "C17",
+     "program": "catching",
+     "number": 17,
+     "minutes": 10,
+     "focus": "",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-23 PM",
+   "date": "2027-06-23",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 45,
+   "blocked": null,
+   "reason": "45 minutes fits a main fitness session.",
+   "sessions": [
+    {
+     "id": "F11",
+     "program": "fitness",
+     "number": 11,
+     "minutes": 15,
+     "focus": "Endurance",
+     "feedback": null
+    }
+   ],
+   "skipped": [
+    "F10"
+   ]
+  },
+  {
+   "key": "2027-06-24 AM",
+   "date": "2027-06-24",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 15,
+   "blocked": null,
+   "reason": "Short fitness session fits the morning.",
+   "sessions": [
+    {
+     "id": "F16",
+     "program": "fitness",
+     "number": 16,
+     "minutes": 15,
+     "focus": "Strength",
+     "feedback": null
+    }
+   ],
+   "skipped": [
+    "F12",
+    "F13",
+    "F14",
+    "F15"
+   ]
+  },
+  {
+   "key": "2027-06-24 PM",
+   "date": "2027-06-24",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 20,
+   "blocked": null,
+   "reason": "20 minutes fits any catching session.",
+   "sessions": [
+    {
+     "id": "C18",
+     "program": "catching",
+     "number": 18,
+     "minutes": 20,
+     "focus": "",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-25 AM",
+   "date": "2027-06-25",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 15,
+   "blocked": null,
+   "reason": "Short catching session ahead of the weekend.",
+   "sessions": [
+    {
+     "id": "C19",
+     "program": "catching",
+     "number": 19,
+     "minutes": 15,
+     "focus": "",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-25 PM",
+   "date": "2027-06-25",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 45,
+   "blocked": null,
+   "reason": "45 minutes fits a main fitness session.",
+   "sessions": [
+    {
+     "id": "F17",
+     "program": "fitness",
+     "number": 17,
+     "minutes": 30,
+     "focus": "Endurance",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-26 AM",
+   "date": "2027-06-26",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-26 PM",
+   "date": "2027-06-26",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "Longest slot gets fitness; clinic was earlier.",
+   "sessions": [
+    {
+     "id": "F18",
+     "program": "fitness",
+     "number": 18,
+     "minutes": 45,
+     "focus": "Work Capacity",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-27 AM",
+   "date": "2027-06-27",
+   "window": "AM",
+   "events": [
+    "Fitness Clinic"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-27 PM",
+   "date": "2027-06-27",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "Fitness only, kept simple before the clinic.",
+   "sessions": [
+    {
+     "id": "F19",
+     "program": "fitness",
+     "number": 19,
+     "minutes": 60,
+     "focus": "Strength",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-28 AM",
+   "date": "2027-06-28",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 15,
+   "blocked": null,
+   "reason": "Short slot suits a brief catching session.",
+   "sessions": [
+    {
+     "id": "C20",
+     "program": "catching",
+     "number": 20,
+     "minutes": 10,
+     "focus": "",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-28 PM",
+   "date": "2027-06-28",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 45,
+   "blocked": null,
+   "reason": "Longer slot suits fitness.",
+   "sessions": [
+    {
+     "id": "F20",
+     "program": "fitness",
+     "number": 20,
+     "minutes": 15,
+     "focus": "Endurance",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-29 AM",
+   "date": "2027-06-29",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 15,
+   "blocked": null,
+   "reason": "Short fitness session fits the morning.",
+   "sessions": [
+    {
+     "id": "F24",
+     "program": "fitness",
+     "number": 24,
+     "minutes": 15,
+     "focus": "Work Capacity",
+     "feedback": null
+    }
+   ],
+   "skipped": [
+    "F21",
+    "F22",
+    "F23"
+   ]
+  },
+  {
+   "key": "2027-06-29 PM",
+   "date": "2027-06-29",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 20,
+   "blocked": null,
+   "reason": "20 minutes fits any catching session.",
+   "sessions": [
+    {
+     "id": "C1",
+     "program": "catching",
+     "number": 1,
+     "minutes": 10,
+     "focus": "",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-30 AM",
+   "date": "2027-06-30",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 15,
+   "blocked": null,
+   "reason": "Short catching work spread through the week.",
+   "sessions": [
+    {
+     "id": "C2",
+     "program": "catching",
+     "number": 2,
+     "minutes": 15,
+     "focus": "",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-06-30 PM",
+   "date": "2027-06-30",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 45,
+   "blocked": null,
+   "reason": "45 minutes fits a main fitness session.",
+   "sessions": [
+    {
+     "id": "F25",
+     "program": "fitness",
+     "number": 25,
+     "minutes": 15,
+     "focus": "Strength",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-01 AM",
+   "date": "2027-07-01",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 15,
+   "blocked": null,
+   "reason": "Short fitness session fits the morning.",
+   "sessions": [
+    {
+     "id": "F30",
+     "program": "fitness",
+     "number": 30,
+     "minutes": 15,
+     "focus": "Work Capacity",
+     "feedback": null
+    }
+   ],
+   "skipped": [
+    "F26",
+    "F27",
+    "F28",
+    "F29"
+   ]
+  },
+  {
+   "key": "2027-07-01 PM",
+   "date": "2027-07-01",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 20,
+   "blocked": null,
+   "reason": "20 minutes fits any catching session.",
+   "sessions": [
+    {
+     "id": "C3",
+     "program": "catching",
+     "number": 3,
+     "minutes": 20,
+     "focus": "",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-02 AM",
+   "date": "2027-07-02",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 15,
+   "blocked": null,
+   "reason": "Short catching session ahead of the weekend.",
+   "sessions": [
+    {
+     "id": "C4",
+     "program": "catching",
+     "number": 4,
+     "minutes": 15,
+     "focus": "",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-02 PM",
+   "date": "2027-07-02",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 45,
+   "blocked": null,
+   "reason": "45 minutes fits a main fitness session.",
+   "sessions": [
+    {
+     "id": "F1",
+     "program": "fitness",
+     "number": 1,
+     "minutes": 15,
+     "focus": "Strength",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-03 AM",
+   "date": "2027-07-03",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-03 PM",
+   "date": "2027-07-03",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "Longest slot gets fitness; clinic was earlier.",
+   "sessions": [
+    {
+     "id": "F2",
+     "program": "fitness",
+     "number": 2,
+     "minutes": 30,
+     "focus": "Endurance",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-04 AM",
+   "date": "2027-07-04",
+   "window": "AM",
+   "events": [
+    "Fitness Clinic"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-04 PM",
+   "date": "2027-07-04",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "Fitness only, kept simple before the clinic.",
+   "sessions": [
+    {
+     "id": "F3",
+     "program": "fitness",
+     "number": 3,
+     "minutes": 45,
+     "focus": "Work Capacity",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-05 AM",
+   "date": "2027-07-05",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 15,
+   "blocked": null,
+   "reason": "Short slot suits a brief catching session.",
+   "sessions": [
+    {
+     "id": "C5",
+     "program": "catching",
+     "number": 5,
+     "minutes": 10,
+     "focus": "",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-05 PM",
+   "date": "2027-07-05",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 45,
+   "blocked": null,
+   "reason": "Longer slot suits fitness.",
+   "sessions": [
+    {
+     "id": "F4",
+     "program": "fitness",
+     "number": 4,
+     "minutes": 30,
+     "focus": "Strength",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-07-06 AM",
+   "date": "2027-07-06",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 15,
+   "blocked": null,
+   "reason": "Short fitness session fits the morning.",
+   "sessions": [
+    {
+     "id": "F9",
+     "program": "fitness",
+     "number": 9,
+     "minutes": 15,
+     "focus": "Work Capacity",
+     "feedback": null
+    }
+   ],
+   "skipped": [
+    "F5",
+    "F6",
+    "F7",
+    "F8"
+   ]
+  },
+  {
+   "key": "2027-07-06 PM",
+   "date": "2027-07-06",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 20,
+   "blocked": null,
+   "reason": "20 minutes fits any catching session.",
+   "sessions": [
+    {
+     "id": "C6",
+     "program": "catching",
+     "number": 6,
+     "minutes": 20,
+     "focus": "",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  }
+ ],
+ "split": {
+  "session_baseball_minutes": 305,
+  "session_fitness_minutes": 750,
+  "event_baseball_minutes": 0.0,
+  "event_fitness_minutes": 240.0,
+  "baseball_minutes": 305.0,
+  "fitness_minutes": 990.0,
+  "total_minutes": 1295.0,
+  "baseball_share": 0.236
+ },
+ "skipped": [
+  "F2",
+  "F3",
+  "F4",
+  "F5",
+  "F6",
+  "F7",
+  "F8",
+  "C3",
+  "F10",
+  "F12",
+  "F13",
+  "F14",
+  "F15",
+  "C6",
+  "C8",
+  "F21",
+  "F22",
+  "F23",
+  "F26",
+  "F27",
+  "F28",
+  "F29",
+  "C14",
+  "F5",
+  "F6",
+  "F7",
+  "F8",
+  "F10",
+  "F12",
+  "F13",
+  "F14",
+  "F15",
+  "F21",
+  "F22",
+  "F23",
+  "F26",
+  "F27",
+  "F28",
+  "F29",
+  "F5",
+  "F6",
+  "F7",
+  "F8"
+ ],
+ "unfilled": [],
+ "pointers_end": {
+  "pitching": 0,
+  "catching": 6,
+  "fitness": 9
+ }
+}

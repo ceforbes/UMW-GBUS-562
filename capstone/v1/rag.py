@@ -3,7 +3,7 @@
 Each Markdown file is split into one chunk per "## " section. Every chunk starts
 with the document title and section name so it makes sense on its own, and
 records the file it came from (used for citations). Chunks are stored in a
-local Chroma database (capstone/chroma_db/, ignored by Git) with Chroma's
+local Chroma database (capstone/v1/chroma_db/, ignored by Git) with Chroma's
 built-in embedding model. The database is rebuilt automatically whenever a
 guidance file is added, removed or changed.
 """

@@ -1,0 +1,345 @@
+{
+ "start": "2027-06-07",
+ "position": "catching",
+ "event_minutes": {},
+ "days": {
+  "2027-06-07": {
+   "available": "Both",
+   "AM": {
+    "minutes": 15,
+    "events": []
+   },
+   "PM": {
+    "minutes": 45,
+    "events": []
+   }
+  },
+  "2027-06-08": {
+   "available": "Both",
+   "AM": {
+    "minutes": 15,
+    "events": []
+   },
+   "PM": {
+    "minutes": 20,
+    "events": []
+   }
+  },
+  "2027-06-09": {
+   "available": "Both",
+   "AM": {
+    "minutes": 15,
+    "events": []
+   },
+   "PM": {
+    "minutes": 45,
+    "events": []
+   }
+  },
+  "2027-06-10": {
+   "available": "Both",
+   "AM": {
+    "minutes": 15,
+    "events": []
+   },
+   "PM": {
+    "minutes": 20,
+    "events": []
+   }
+  },
+  "2027-06-11": {
+   "available": "Both",
+   "AM": {
+    "minutes": 15,
+    "events": []
+   },
+   "PM": {
+    "minutes": 45,
+    "events": []
+   }
+  },
+  "2027-06-12": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-06-13": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": [
+     "Fitness Clinic"
+    ]
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-06-14": {
+   "available": "Both",
+   "AM": {
+    "minutes": 15,
+    "events": []
+   },
+   "PM": {
+    "minutes": 45,
+    "events": []
+   }
+  },
+  "2027-06-15": {
+   "available": "Both",
+   "AM": {
+    "minutes": 15,
+    "events": []
+   },
+   "PM": {
+    "minutes": 20,
+    "events": []
+   }
+  },
+  "2027-06-16": {
+   "available": "Both",
+   "AM": {
+    "minutes": 15,
+    "events": []
+   },
+   "PM": {
+    "minutes": 45,
+    "events": []
+   }
+  },
+  "2027-06-17": {
+   "available": "Both",
+   "AM": {
+    "minutes": 15,
+    "events": []
+   },
+   "PM": {
+    "minutes": 20,
+    "events": []
+   }
+  },
+  "2027-06-18": {
+   "available": "Both",
+   "AM": {
+    "minutes": 15,
+    "events": []
+   },
+   "PM": {
+    "minutes": 45,
+    "events": []
+   }
+  },
+  "2027-06-19": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-06-20": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": [
+     "Fitness Clinic"
+    ]
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-06-21": {
+   "available": "Both",
+   "AM": {
+    "minutes": 15,
+    "events": []
+   },
+   "PM": {
+    "minutes": 45,
+    "events": []
+   }
+  },
+  "2027-06-22": {
+   "available": "Both",
+   "AM": {
+    "minutes": 15,
+    "events": []
+   },
+   "PM": {
+    "minutes": 20,
+    "events": []
+   }
+  },
+  "2027-06-23": {
+   "available": "Both",
+   "AM": {
+    "minutes": 15,
+    "events": []
+   },
+   "PM": {
+    "minutes": 45,
+    "events": []
+   }
+  },
+  "2027-06-24": {
+   "available": "Both",
+   "AM": {
+    "minutes": 15,
+    "events": []
+   },
+   "PM": {
+    "minutes": 20,
+    "events": []
+   }
+  },
+  "2027-06-25": {
+   "available": "Both",
+   "AM": {
+    "minutes": 15,
+    "events": []
+   },
+   "PM": {
+    "minutes": 45,
+    "events": []
+   }
+  },
+  "2027-06-26": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-06-27": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": [
+     "Fitness Clinic"
+    ]
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-06-28": {
+   "available": "Both",
+   "AM": {
+    "minutes": 15,
+    "events": []
+   },
+   "PM": {
+    "minutes": 45,
+    "events": []
+   }
+  },
+  "2027-06-29": {
+   "available": "Both",
+   "AM": {
+    "minutes": 15,
+    "events": []
+   },
+   "PM": {
+    "minutes": 20,
+    "events": []
+   }
+  },
+  "2027-06-30": {
+   "available": "Both",
+   "AM": {
+    "minutes": 15,
+    "events": []
+   },
+   "PM": {
+    "minutes": 45,
+    "events": []
+   }
+  },
+  "2027-07-01": {
+   "available": "Both",
+   "AM": {
+    "minutes": 15,
+    "events": []
+   },
+   "PM": {
+    "minutes": 20,
+    "events": []
+   }
+  },
+  "2027-07-02": {
+   "available": "Both",
+   "AM": {
+    "minutes": 15,
+    "events": []
+   },
+   "PM": {
+    "minutes": 45,
+    "events": []
+   }
+  },
+  "2027-07-03": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-07-04": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": [
+     "Fitness Clinic"
+    ]
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-07-05": {
+   "available": "Both",
+   "AM": {
+    "minutes": 15,
+    "events": []
+   },
+   "PM": {
+    "minutes": 45,
+    "events": []
+   }
+  },
+  "2027-07-06": {
+   "available": "Both",
+   "AM": {
+    "minutes": 15,
+    "events": []
+   },
+   "PM": {
+    "minutes": 20,
+    "events": []
+   }
+  }
+ }
+}

@@ -594,7 +594,7 @@ def write_ics(path: Path, plan: dict, week: dict, lib: dict, athlete: dict) -> N
         if notes.get(a["date"]):
             body += ["", "Today's tip:"] + notes[a["date"]]
         body += ["", "How did it go? Log it in the app (Session checklist tab), or run:",
-                 f".venv/bin/python capstone/coach.py feedback --session {s['session_id']} --date {a['date']} "
+                 f".venv/bin/python capstone/v1/coach.py feedback --session {s['session_id']} --date {a['date']} "
                  f"--status completed --rpe 6 --note \"...\""]
         ev.add("description", "\n".join(body))
         cal.add_component(ev)

@@ -1,0 +1,1382 @@
+{
+ "created": "2026-12-07T20:09:47-05:00",
+ "model": "claude-sonnet-5-5",
+ "schedule": {
+  "start": "2027-01-04",
+  "position": "both",
+  "event_minutes": {
+   "Baseball Practice": 90,
+   "Baseball Game": 120,
+   "Wrestling Practice": 90,
+   "Wrestling Meet": 240,
+   "Fitness Clinic": 60
+  },
+  "days": {
+   "2027-01-04": {
+    "available": "Both",
+    "AM": {
+     "minutes": 15,
+     "events": []
+    },
+    "PM": {
+     "minutes": 30,
+     "events": []
+    }
+   },
+   "2027-01-05": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Baseball Practice"
+     ]
+    }
+   },
+   "2027-01-06": {
+    "available": "Both",
+    "AM": {
+     "minutes": 30,
+     "events": []
+    },
+    "PM": {
+     "minutes": 30,
+     "events": []
+    }
+   },
+   "2027-01-07": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Wrestling Practice"
+     ]
+    }
+   },
+   "2027-01-08": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Fitness Clinic"
+     ]
+    }
+   },
+   "2027-01-09": {
+    "available": "Both",
+    "AM": {
+     "minutes": 60,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-01-10": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": []
+    }
+   },
+   "2027-01-11": {
+    "available": "Both",
+    "AM": {
+     "minutes": 15,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-01-12": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Baseball Practice"
+     ]
+    }
+   },
+   "2027-01-13": {
+    "available": "Both",
+    "AM": {
+     "minutes": 30,
+     "events": []
+    },
+    "PM": {
+     "minutes": 30,
+     "events": []
+    }
+   },
+   "2027-01-14": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Wrestling Practice"
+     ]
+    }
+   },
+   "2027-01-15": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Fitness Clinic"
+     ]
+    }
+   },
+   "2027-01-16": {
+    "available": "Both",
+    "AM": {
+     "minutes": 60,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-01-17": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": []
+    }
+   },
+   "2027-01-18": {
+    "available": "Both",
+    "AM": {
+     "minutes": 15,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-01-19": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Baseball Practice"
+     ]
+    }
+   },
+   "2027-01-20": {
+    "available": "Both",
+    "AM": {
+     "minutes": 30,
+     "events": []
+    },
+    "PM": {
+     "minutes": 30,
+     "events": []
+    }
+   },
+   "2027-01-21": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Wrestling Practice"
+     ]
+    }
+   },
+   "2027-01-22": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Fitness Clinic"
+     ]
+    }
+   },
+   "2027-01-23": {
+    "available": "Both",
+    "AM": {
+     "minutes": 60,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-01-24": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": []
+    }
+   },
+   "2027-01-25": {
+    "available": "Both",
+    "AM": {
+     "minutes": 15,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-01-26": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Baseball Practice"
+     ]
+    }
+   },
+   "2027-01-27": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": []
+    }
+   },
+   "2027-01-28": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Wrestling Practice"
+     ]
+    }
+   },
+   "2027-01-29": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Fitness Clinic"
+     ]
+    }
+   },
+   "2027-01-30": {
+    "available": "Both",
+    "AM": {
+     "minutes": 60,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-01-31": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": []
+    }
+   },
+   "2027-02-01": {
+    "available": "Both",
+    "AM": {
+     "minutes": 15,
+     "events": []
+    },
+    "PM": {
+     "minutes": 60,
+     "events": []
+    }
+   },
+   "2027-02-02": {
+    "available": "None",
+    "AM": {
+     "minutes": 0,
+     "events": []
+    },
+    "PM": {
+     "minutes": 0,
+     "events": [
+      "Baseball Practice"
+     ]
+    }
+   }
+  }
+ },
+ "summary": "Open time goes mostly to fitness in the 45 to 60 minute slots. Short slots get pitching or catching, since the next fitness session would not fit. Pitching and catching are about 90 minutes each (180 total), which puts baseball-specific work near 22% of all training.",
+ "notes": [
+  "Baseball sessions are front-loaded in the first two weeks because the next fitness sessions were too long for the short slots.",
+  "There are no open slots from Jan 26 to Jan 29, so expect a gap in training.",
+  "The 15-minute Monday slots on Jan 18, Jan 25 and Feb 1 are left as rest."
+ ],
+ "warnings": [],
+ "slots": [
+  {
+   "key": "2027-01-04 AM",
+   "date": "2027-01-04",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 15,
+   "blocked": null,
+   "reason": "Short slot; fitness session F1 fits exactly.",
+   "sessions": [
+    {
+     "id": "F1",
+     "program": "fitness",
+     "number": 1,
+     "minutes": 15,
+     "focus": "Strength",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-04 PM",
+   "date": "2027-01-04",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 30,
+   "blocked": null,
+   "reason": "F2 fills the 30 minutes exactly.",
+   "sessions": [
+    {
+     "id": "F2",
+     "program": "fitness",
+     "number": 2,
+     "minutes": 30,
+     "focus": "Endurance",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-05 AM",
+   "date": "2027-01-05",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-05 PM",
+   "date": "2027-01-05",
+   "window": "PM",
+   "events": [
+    "Baseball Practice"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-06 AM",
+   "date": "2027-01-06",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 30,
+   "blocked": null,
+   "reason": "Next fitness is too long; two short baseball sessions before practice.",
+   "sessions": [
+    {
+     "id": "P1",
+     "program": "pitching",
+     "number": 1,
+     "minutes": 10,
+     "focus": "",
+     "feedback": null
+    },
+    {
+     "id": "C1",
+     "program": "catching",
+     "number": 1,
+     "minutes": 10,
+     "focus": "",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-06 PM",
+   "date": "2027-01-06",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 30,
+   "blocked": null,
+   "reason": "Next fitness is too long; short baseball sessions fill the slot.",
+   "sessions": [
+    {
+     "id": "P2",
+     "program": "pitching",
+     "number": 2,
+     "minutes": 15,
+     "focus": "",
+     "feedback": null
+    },
+    {
+     "id": "C2",
+     "program": "catching",
+     "number": 2,
+     "minutes": 15,
+     "focus": "",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-07 AM",
+   "date": "2027-01-07",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-07 PM",
+   "date": "2027-01-07",
+   "window": "PM",
+   "events": [
+    "Wrestling Practice"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-08 AM",
+   "date": "2027-01-08",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-08 PM",
+   "date": "2027-01-08",
+   "window": "PM",
+   "events": [
+    "Fitness Clinic"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-09 AM",
+   "date": "2027-01-09",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "45-minute fitness before the clinic; no extra added.",
+   "sessions": [
+    {
+     "id": "F3",
+     "program": "fitness",
+     "number": 3,
+     "minutes": 45,
+     "focus": "Work Capacity",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-09 PM",
+   "date": "2027-01-09",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "Fitness plus a pitching session fits within the hour.",
+   "sessions": [
+    {
+     "id": "F4",
+     "program": "fitness",
+     "number": 4,
+     "minutes": 30,
+     "focus": "Strength",
+     "feedback": null
+    },
+    {
+     "id": "P3",
+     "program": "pitching",
+     "number": 3,
+     "minutes": 20,
+     "focus": "",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-10 AM",
+   "date": "2027-01-10",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-10 PM",
+   "date": "2027-01-10",
+   "window": "PM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-11 AM",
+   "date": "2027-01-11",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 15,
+   "blocked": null,
+   "reason": "Only a short pitching session fits in 15 minutes.",
+   "sessions": [
+    {
+     "id": "P4",
+     "program": "pitching",
+     "number": 4,
+     "minutes": 15,
+     "focus": "",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-11 PM",
+   "date": "2027-01-11",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "A 45-minute fitness session fits; the leftover time is too short.",
+   "sessions": [
+    {
+     "id": "F5",
+     "program": "fitness",
+     "number": 5,
+     "minutes": 45,
+     "focus": "Endurance",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-12 AM",
+   "date": "2027-01-12",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-12 PM",
+   "date": "2027-01-12",
+   "window": "PM",
+   "events": [
+    "Baseball Practice"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-13 AM",
+   "date": "2027-01-13",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 30,
+   "blocked": null,
+   "reason": "Short baseball work before practice; fitness would not fit.",
+   "sessions": [
+    {
+     "id": "P5",
+     "program": "pitching",
+     "number": 5,
+     "minutes": 10,
+     "focus": "",
+     "feedback": null
+    },
+    {
+     "id": "C3",
+     "program": "catching",
+     "number": 3,
+     "minutes": 20,
+     "focus": "",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-13 PM",
+   "date": "2027-01-13",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 30,
+   "blocked": null,
+   "reason": "Next fitness is too long; one catching session fits.",
+   "sessions": [
+    {
+     "id": "C4",
+     "program": "catching",
+     "number": 4,
+     "minutes": 15,
+     "focus": "",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-14 AM",
+   "date": "2027-01-14",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-14 PM",
+   "date": "2027-01-14",
+   "window": "PM",
+   "events": [
+    "Wrestling Practice"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-15 AM",
+   "date": "2027-01-15",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-15 PM",
+   "date": "2027-01-15",
+   "window": "PM",
+   "events": [
+    "Fitness Clinic"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-16 AM",
+   "date": "2027-01-16",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "Full 60-minute fitness session before the clinic.",
+   "sessions": [
+    {
+     "id": "F6",
+     "program": "fitness",
+     "number": 6,
+     "minutes": 60,
+     "focus": "Work Capacity",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-16 PM",
+   "date": "2027-01-16",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "Fitness plus a short catching session.",
+   "sessions": [
+    {
+     "id": "F7",
+     "program": "fitness",
+     "number": 7,
+     "minutes": 45,
+     "focus": "Strength",
+     "feedback": null
+    },
+    {
+     "id": "C5",
+     "program": "catching",
+     "number": 5,
+     "minutes": 10,
+     "focus": "",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-17 AM",
+   "date": "2027-01-17",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-17 PM",
+   "date": "2027-01-17",
+   "window": "PM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-18 AM",
+   "date": "2027-01-18",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 15,
+   "blocked": null,
+   "reason": "Rest: next sessions are too long for 15 minutes.",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-18 PM",
+   "date": "2027-01-18",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "Long 60-minute fitness session in a long slot.",
+   "sessions": [
+    {
+     "id": "F8",
+     "program": "fitness",
+     "number": 8,
+     "minutes": 60,
+     "focus": "Endurance",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-19 AM",
+   "date": "2027-01-19",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-19 PM",
+   "date": "2027-01-19",
+   "window": "PM",
+   "events": [
+    "Baseball Practice"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-20 AM",
+   "date": "2027-01-20",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 30,
+   "blocked": null,
+   "reason": "Short fitness session before practice.",
+   "sessions": [
+    {
+     "id": "F9",
+     "program": "fitness",
+     "number": 9,
+     "minutes": 15,
+     "focus": "Work Capacity",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-20 PM",
+   "date": "2027-01-20",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 30,
+   "blocked": null,
+   "reason": "Next fitness is too long; pitching session fits.",
+   "sessions": [
+    {
+     "id": "P6",
+     "program": "pitching",
+     "number": 6,
+     "minutes": 20,
+     "focus": "",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-21 AM",
+   "date": "2027-01-21",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-21 PM",
+   "date": "2027-01-21",
+   "window": "PM",
+   "events": [
+    "Wrestling Practice"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-22 AM",
+   "date": "2027-01-22",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-22 PM",
+   "date": "2027-01-22",
+   "window": "PM",
+   "events": [
+    "Fitness Clinic"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-23 AM",
+   "date": "2027-01-23",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "Full 60-minute fitness session before the clinic.",
+   "sessions": [
+    {
+     "id": "F10",
+     "program": "fitness",
+     "number": 10,
+     "minutes": 60,
+     "focus": "Strength",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-23 PM",
+   "date": "2027-01-23",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "Short fitness plus catching, spreading baseball work out.",
+   "sessions": [
+    {
+     "id": "F11",
+     "program": "fitness",
+     "number": 11,
+     "minutes": 15,
+     "focus": "Endurance",
+     "feedback": null
+    },
+    {
+     "id": "C6",
+     "program": "catching",
+     "number": 6,
+     "minutes": 20,
+     "focus": "",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-24 AM",
+   "date": "2027-01-24",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-24 PM",
+   "date": "2027-01-24",
+   "window": "PM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-25 AM",
+   "date": "2027-01-25",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 15,
+   "blocked": null,
+   "reason": "Rest: next fitness is too long for 15 minutes.",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-25 PM",
+   "date": "2027-01-25",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "30-minute fitness session; baseball share is already on target.",
+   "sessions": [
+    {
+     "id": "F12",
+     "program": "fitness",
+     "number": 12,
+     "minutes": 30,
+     "focus": "Work Capacity",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-26 AM",
+   "date": "2027-01-26",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-26 PM",
+   "date": "2027-01-26",
+   "window": "PM",
+   "events": [
+    "Baseball Practice"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-27 AM",
+   "date": "2027-01-27",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-27 PM",
+   "date": "2027-01-27",
+   "window": "PM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-28 AM",
+   "date": "2027-01-28",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-28 PM",
+   "date": "2027-01-28",
+   "window": "PM",
+   "events": [
+    "Wrestling Practice"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-29 AM",
+   "date": "2027-01-29",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-29 PM",
+   "date": "2027-01-29",
+   "window": "PM",
+   "events": [
+    "Fitness Clinic"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-30 AM",
+   "date": "2027-01-30",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "30-minute fitness session before the clinic.",
+   "sessions": [
+    {
+     "id": "F13",
+     "program": "fitness",
+     "number": 13,
+     "minutes": 30,
+     "focus": "Strength",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-30 PM",
+   "date": "2027-01-30",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "45-minute fitness session fits well.",
+   "sessions": [
+    {
+     "id": "F14",
+     "program": "fitness",
+     "number": 14,
+     "minutes": 45,
+     "focus": "Endurance",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-31 AM",
+   "date": "2027-01-31",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-01-31 PM",
+   "date": "2027-01-31",
+   "window": "PM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-02-01 AM",
+   "date": "2027-02-01",
+   "window": "AM",
+   "events": [],
+   "available": true,
+   "minutes": 15,
+   "blocked": null,
+   "reason": "Rest: next fitness session is too long for 15 minutes.",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-02-01 PM",
+   "date": "2027-02-01",
+   "window": "PM",
+   "events": [],
+   "available": true,
+   "minutes": 60,
+   "blocked": null,
+   "reason": "Final 60-minute fitness session fills the slot.",
+   "sessions": [
+    {
+     "id": "F15",
+     "program": "fitness",
+     "number": 15,
+     "minutes": 60,
+     "focus": "Work Capacity",
+     "feedback": null
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "key": "2027-02-02 AM",
+   "date": "2027-02-02",
+   "window": "AM",
+   "events": [],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  },
+  {
+   "key": "2027-02-02 PM",
+   "date": "2027-02-02",
+   "window": "PM",
+   "events": [
+    "Baseball Practice"
+   ],
+   "available": false,
+   "minutes": 0,
+   "blocked": null,
+   "reason": "",
+   "sessions": [],
+   "skipped": []
+  }
+ ],
+ "split": {
+  "session_baseball_minutes": 180,
+  "session_fitness_minutes": 585,
+  "event_baseball_minutes": 225.0,
+  "event_fitness_minutes": 825.0,
+  "baseball_minutes": 405.0,
+  "fitness_minutes": 1410.0,
+  "total_minutes": 1815.0,
+  "baseball_share": 0.223
+ },
+ "skipped": [],
+ "unfilled": [],
+ "pointers_end": {
+  "pitching": 6,
+  "catching": 6,
+  "fitness": 15
+ }
+}

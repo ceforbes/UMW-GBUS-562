@@ -1,0 +1,395 @@
+{
+ "start": "2027-01-04",
+ "position": "both",
+ "event_minutes": {
+  "Baseball Practice": 90,
+  "Baseball Game": 120,
+  "Wrestling Practice": 90,
+  "Wrestling Meet": 240,
+  "Fitness Clinic": 60
+ },
+ "days": {
+  "2027-01-04": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 30,
+    "events": [
+     "Wrestling Practice"
+    ]
+   }
+  },
+  "2027-01-05": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 5,
+    "events": [
+     "Baseball Practice"
+    ]
+   }
+  },
+  "2027-01-06": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 30,
+    "events": [
+     "Wrestling Practice"
+    ]
+   }
+  },
+  "2027-01-07": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 5,
+    "events": [
+     "Wrestling Practice"
+    ]
+   }
+  },
+  "2027-01-08": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-01-09": {
+   "available": "None",
+   "AM": {
+    "minutes": 0,
+    "events": [
+     "Wrestling Meet"
+    ]
+   },
+   "PM": {
+    "minutes": 0,
+    "events": []
+   }
+  },
+  "2027-01-10": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": [
+     "Fitness Clinic"
+    ]
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-01-11": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 30,
+    "events": [
+     "Wrestling Practice"
+    ]
+   }
+  },
+  "2027-01-12": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 5,
+    "events": [
+     "Baseball Practice"
+    ]
+   }
+  },
+  "2027-01-13": {
+   "available": "Both",
+   "AM": {
+    "minutes": 20,
+    "events": []
+   },
+   "PM": {
+    "minutes": 30,
+    "events": [
+     "Wrestling Practice"
+    ]
+   }
+  },
+  "2027-01-14": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 5,
+    "events": [
+     "Wrestling Practice"
+    ]
+   }
+  },
+  "2027-01-15": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-01-16": {
+   "available": "None",
+   "AM": {
+    "minutes": 0,
+    "events": [
+     "Wrestling Meet"
+    ]
+   },
+   "PM": {
+    "minutes": 0,
+    "events": []
+   }
+  },
+  "2027-01-17": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": [
+     "Fitness Clinic"
+    ]
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-01-18": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 30,
+    "events": [
+     "Wrestling Practice"
+    ]
+   }
+  },
+  "2027-01-19": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 5,
+    "events": [
+     "Baseball Practice"
+    ]
+   }
+  },
+  "2027-01-20": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 30,
+    "events": [
+     "Wrestling Practice"
+    ]
+   }
+  },
+  "2027-01-21": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 5,
+    "events": [
+     "Wrestling Practice"
+    ]
+   }
+  },
+  "2027-01-22": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-01-23": {
+   "available": "Both",
+   "AM": {
+    "minutes": 45,
+    "events": []
+   },
+   "PM": {
+    "minutes": 45,
+    "events": []
+   }
+  },
+  "2027-01-24": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": [
+     "Fitness Clinic"
+    ]
+   },
+   "PM": {
+    "minutes": 60,
+    "events": [
+     "Baseball Game"
+    ]
+   }
+  },
+  "2027-01-25": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 30,
+    "events": [
+     "Wrestling Practice"
+    ]
+   }
+  },
+  "2027-01-26": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 5,
+    "events": [
+     "Baseball Practice"
+    ]
+   }
+  },
+  "2027-01-27": {
+   "available": "Both",
+   "AM": {
+    "minutes": 20,
+    "events": []
+   },
+   "PM": {
+    "minutes": 30,
+    "events": [
+     "Wrestling Practice"
+    ]
+   }
+  },
+  "2027-01-28": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 5,
+    "events": [
+     "Wrestling Practice"
+    ]
+   }
+  },
+  "2027-01-29": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-01-30": {
+   "available": "None",
+   "AM": {
+    "minutes": 0,
+    "events": [
+     "Wrestling Meet"
+    ]
+   },
+   "PM": {
+    "minutes": 0,
+    "events": []
+   }
+  },
+  "2027-01-31": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": [
+     "Fitness Clinic"
+    ]
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-02-01": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 30,
+    "events": [
+     "Wrestling Practice"
+    ]
+   }
+  },
+  "2027-02-02": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 5,
+    "events": [
+     "Baseball Practice"
+    ]
+   }
+  }
+ }
+}

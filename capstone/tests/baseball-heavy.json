@@ -1,0 +1,389 @@
+{
+ "start": "2027-03-01",
+ "position": "pitching",
+ "event_minutes": {},
+ "days": {
+  "2027-03-01": {
+   "available": "AM",
+   "AM": {
+    "minutes": 20,
+    "events": []
+   },
+   "PM": {
+    "minutes": 0,
+    "events": [
+     "Baseball Practice"
+    ]
+   }
+  },
+  "2027-03-02": {
+   "available": "None",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 0,
+    "events": [
+     "Baseball Practice"
+    ]
+   }
+  },
+  "2027-03-03": {
+   "available": "AM",
+   "AM": {
+    "minutes": 20,
+    "events": []
+   },
+   "PM": {
+    "minutes": 0,
+    "events": [
+     "Baseball Practice"
+    ]
+   }
+  },
+  "2027-03-04": {
+   "available": "None",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 0,
+    "events": [
+     "Baseball Practice"
+    ]
+   }
+  },
+  "2027-03-05": {
+   "available": "None",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 0,
+    "events": [
+     "Baseball Practice"
+    ]
+   }
+  },
+  "2027-03-06": {
+   "available": "None",
+   "AM": {
+    "minutes": 0,
+    "events": [
+     "Baseball Game"
+    ]
+   },
+   "PM": {
+    "minutes": 0,
+    "events": []
+   }
+  },
+  "2027-03-07": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 30,
+    "events": []
+   }
+  },
+  "2027-03-08": {
+   "available": "AM",
+   "AM": {
+    "minutes": 20,
+    "events": []
+   },
+   "PM": {
+    "minutes": 0,
+    "events": [
+     "Baseball Practice"
+    ]
+   }
+  },
+  "2027-03-09": {
+   "available": "None",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 0,
+    "events": [
+     "Baseball Practice"
+    ]
+   }
+  },
+  "2027-03-10": {
+   "available": "AM",
+   "AM": {
+    "minutes": 20,
+    "events": []
+   },
+   "PM": {
+    "minutes": 0,
+    "events": [
+     "Baseball Practice"
+    ]
+   }
+  },
+  "2027-03-11": {
+   "available": "None",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 0,
+    "events": [
+     "Baseball Practice"
+    ]
+   }
+  },
+  "2027-03-12": {
+   "available": "None",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 0,
+    "events": [
+     "Baseball Practice"
+    ]
+   }
+  },
+  "2027-03-13": {
+   "available": "None",
+   "AM": {
+    "minutes": 0,
+    "events": [
+     "Baseball Game"
+    ]
+   },
+   "PM": {
+    "minutes": 0,
+    "events": []
+   }
+  },
+  "2027-03-14": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 30,
+    "events": []
+   }
+  },
+  "2027-03-15": {
+   "available": "AM",
+   "AM": {
+    "minutes": 20,
+    "events": []
+   },
+   "PM": {
+    "minutes": 0,
+    "events": [
+     "Baseball Practice"
+    ]
+   }
+  },
+  "2027-03-16": {
+   "available": "None",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 0,
+    "events": [
+     "Baseball Practice"
+    ]
+   }
+  },
+  "2027-03-17": {
+   "available": "AM",
+   "AM": {
+    "minutes": 20,
+    "events": []
+   },
+   "PM": {
+    "minutes": 0,
+    "events": [
+     "Baseball Practice"
+    ]
+   }
+  },
+  "2027-03-18": {
+   "available": "None",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 0,
+    "events": [
+     "Baseball Practice"
+    ]
+   }
+  },
+  "2027-03-19": {
+   "available": "None",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 0,
+    "events": [
+     "Baseball Practice"
+    ]
+   }
+  },
+  "2027-03-20": {
+   "available": "None",
+   "AM": {
+    "minutes": 0,
+    "events": [
+     "Baseball Game"
+    ]
+   },
+   "PM": {
+    "minutes": 0,
+    "events": []
+   }
+  },
+  "2027-03-21": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 30,
+    "events": []
+   }
+  },
+  "2027-03-22": {
+   "available": "AM",
+   "AM": {
+    "minutes": 20,
+    "events": []
+   },
+   "PM": {
+    "minutes": 0,
+    "events": [
+     "Baseball Practice"
+    ]
+   }
+  },
+  "2027-03-23": {
+   "available": "None",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 0,
+    "events": [
+     "Baseball Practice"
+    ]
+   }
+  },
+  "2027-03-24": {
+   "available": "AM",
+   "AM": {
+    "minutes": 20,
+    "events": []
+   },
+   "PM": {
+    "minutes": 0,
+    "events": [
+     "Baseball Practice"
+    ]
+   }
+  },
+  "2027-03-25": {
+   "available": "None",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 0,
+    "events": [
+     "Baseball Practice"
+    ]
+   }
+  },
+  "2027-03-26": {
+   "available": "None",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 0,
+    "events": [
+     "Baseball Practice"
+    ]
+   }
+  },
+  "2027-03-27": {
+   "available": "None",
+   "AM": {
+    "minutes": 0,
+    "events": [
+     "Baseball Game"
+    ]
+   },
+   "PM": {
+    "minutes": 0,
+    "events": []
+   }
+  },
+  "2027-03-28": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 30,
+    "events": []
+   }
+  },
+  "2027-03-29": {
+   "available": "AM",
+   "AM": {
+    "minutes": 20,
+    "events": []
+   },
+   "PM": {
+    "minutes": 0,
+    "events": [
+     "Baseball Practice"
+    ]
+   }
+  },
+  "2027-03-30": {
+   "available": "None",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 0,
+    "events": [
+     "Baseball Practice"
+    ]
+   }
+  }
+ }
+}

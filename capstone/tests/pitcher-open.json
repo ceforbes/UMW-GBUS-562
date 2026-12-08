@@ -1,0 +1,343 @@
+{
+ "start": "2027-07-05",
+ "position": "pitching",
+ "event_minutes": {
+  "Baseball Practice": 90,
+  "Baseball Game": 120,
+  "Wrestling Practice": 90,
+  "Wrestling Meet": 240,
+  "Fitness Clinic": 60
+ },
+ "days": {
+  "2027-07-05": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-07-06": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-07-07": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-07-08": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-07-09": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-07-10": {
+   "available": "Both",
+   "AM": {
+    "minutes": 60,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-07-11": {
+   "available": "Both",
+   "AM": {
+    "minutes": 60,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-07-12": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-07-13": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-07-14": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-07-15": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-07-16": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-07-17": {
+   "available": "Both",
+   "AM": {
+    "minutes": 60,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-07-18": {
+   "available": "Both",
+   "AM": {
+    "minutes": 60,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-07-19": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-07-20": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-07-21": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-07-22": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-07-23": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-07-24": {
+   "available": "Both",
+   "AM": {
+    "minutes": 60,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-07-25": {
+   "available": "Both",
+   "AM": {
+    "minutes": 60,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-07-26": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-07-27": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-07-28": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-07-29": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-07-30": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-07-31": {
+   "available": "Both",
+   "AM": {
+    "minutes": 60,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-08-01": {
+   "available": "Both",
+   "AM": {
+    "minutes": 60,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-08-02": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  },
+  "2027-08-03": {
+   "available": "PM",
+   "AM": {
+    "minutes": 0,
+    "events": []
+   },
+   "PM": {
+    "minutes": 60,
+    "events": []
+   }
+  }
+ }
+}

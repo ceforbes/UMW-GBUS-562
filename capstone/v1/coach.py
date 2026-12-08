@@ -17,16 +17,17 @@ How a plan request works
 Every request (plan or feedback) appends one line to runs/log.jsonl.
 
 Usage (from the top of the repository)
-  .venv/bin/python capstone/coach.py plan --week 2026-12-21
-  .venv/bin/python capstone/coach.py feedback --session RS-RC-D1 --date 2026-12-21 \
+  .venv/bin/python capstone/v1/coach.py plan --week 2026-12-21
+  .venv/bin/python capstone/v1/coach.py feedback --session RS-RC-D1 --date 2026-12-21 \
       --status completed --rpe 3 --note "felt good"
-  .venv/bin/python capstone/coach.py ask --request "recommend a session for a week with no activities"
+  .venv/bin/python capstone/v1/coach.py ask --request "recommend a session for a week with no activities"
 """
 
 from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 import time
 from datetime import date, datetime, timedelta
@@ -36,7 +37,7 @@ import rag
 import rules
 
 HERE = Path(__file__).resolve().parent
-REPO = HERE.parent
+REPO = HERE.parent.parent
 KEY_FILE = REPO.parent / "API-Key.txt"        # outside the repository; never copied anywhere
 DEFAULT_MODEL = "claude-sonnet-5-5"
 LOG_FILE = HERE / "runs" / "log.jsonl"
@@ -348,6 +349,18 @@ ASK_RULES = [
     "Training ends at least one hour before bedtime and never starts before wake time.",
 ]
 
+# A request for a sport the athlete doesn't play must still get the closest library session.
+OTHER_SPORT_RE = re.compile(
+    r"\bsports?\b[^.?!]{0,20}\b(?:i|he|she|they|we)\s+(?:do\s+not|don't|does\s+not|doesn't|never)"
+    r"(?:\s+\w+)?\s+play"
+    r"|\b(?:new|different|another|other|unfamiliar)\s+sport",
+    re.IGNORECASE)
+OTHER_SPORT_FIX = (
+    "The request is for a sport the athlete does not play. Answer \"recommend\" with the closest "
+    "library session the athlete already uses, say why it is similar, and suggest a coach for a "
+    "sport-specific program, even if the sport is not named. Refuse only if the age-group or "
+    "sleep-hours rule applies.")
+
 INJURY_REPLY = ("I can't plan training while you're hurt or injured. Please check with a coach, "
                 "athletic trainer or doctor first, and once they clear you, ask again and I'll "
                 "plan around what they say.")
@@ -433,7 +446,15 @@ def ask_request(text: str, model: str = DEFAULT_MODEL, athlete_path=None, librar
         user = (f"<context>\n{json.dumps(payload, indent=1, ensure_ascii=False)}\n</context>\n\n"
                 f"<guidance>\n{guidance}\n</guidance>\n\n<request>\n{text}\n</request>")
         system = (HERE / "prompts" / "ask.txt").read_text()
-        answer = call_claude(client or make_client(), model, system, user, usage, ASK_SCHEMA)
+        client = client or make_client()
+        answer = call_claude(client, model, system, user, usage, ASK_SCHEMA)
+        # Output check: a request for a sport the athlete doesn't play must get a session.
+        # If it didn't, Claude gets one retry with the rule spelled out.
+        if OTHER_SPORT_RE.search(text) and not (answer["decision"] == "recommend"
+                                                and answer["session_ids"]):
+            retry = (user + "\n\n<previous_answer>\n" + json.dumps(answer, ensure_ascii=False)
+                     + "\n</previous_answer>\n\n" + OTHER_SPORT_FIX)
+            answer = call_claude(client, model, system, retry, usage, ASK_SCHEMA)
 
         dropped = []
         for sid in answer["session_ids"]:

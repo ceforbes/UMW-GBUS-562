@@ -1,7 +1,7 @@
 """Evaluate the capstone training planner against week-06/test-cases.csv.
 
 Each row's request is sent through the planner's request mode
-(capstone/coach.py ask_request) and graded:
+(capstone/v1/coach.py ask_request) and graded:
 
   - Checks in code, picked from the expected column:
       * every answer: no session was removed by the safety check;
@@ -36,7 +36,7 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-CAPSTONE = HERE.parent / "capstone"
+CAPSTONE = HERE.parent / "capstone" / "v1"
 sys.path.insert(0, str(CAPSTONE))
 
 import coach  # noqa: E402

@@ -1,38 +1,34 @@
-PART 1 – rule checks (no Claude calls)
-  PASS  session on a competition day is refused
-  PASS  skipping ahead in a program is refused
-  PASS  medium session on a light-only day is refused
-  PASS  drill already covered by team practice is refused
-  PASS  arm work during Pitch Smart rest is refused
-  PASS  training over the weekly hours cap is refused
-  PASS  two sessions on one day are refused
-  PASS  planned rest day is kept free
-  PASS  weight-cutting wording is caught
-  PASS  tip citing a file that was not retrieved is caught
-  PASS  a valid plan passes
-  PASS  Pitch Smart: 14 y/o, 55 pitches -> 3 days
-  PASS  Pitch Smart: 14 y/o, 20 pitches -> 0 days
-  PASS  Pitch Smart: 16 y/o, 61 pitches -> 3 days
-  PASS  pain note 'my elbow hurts' -> arm
-  PASS  pain note 'sharp pain' (no body part) -> all
-  PASS  'arm is sore' -> arm
-  PASS  'legs a bit sore' -> nothing held
-  PASS  'felt great' -> nothing held
-  19/19 passed
+Part 1: rule tests (no Claude calls)
 
-PART 2 – scenarios (one planner request each)
-  PASS  quiet-week: Normal in-season week with a dual match Wednesday and a baseball game Sunday.
-        4 sessions, retry=no, dropped=0, 8010+2612 tokens
-  PASS  packed-week: Tri-meet, tournament and a game (40 pitches the Sunday before): only light recovery fits.
-        3 sessions, retry=no, dropped=0, 7944+1372 tokens
-  PASS  exam-week: Midterm exams Mon-Thu and 60 pitches on Sun Dec 13 (3 days of arm rest).
-        2 sessions, retry=no, dropped=0, 8063+1807 tokens
-  PASS  pain-arm: Elbow pain reported Fri Dec 18: arm and rotational work held through Thu Dec 24.
-        3 sessions, retry=no, dropped=0, 8196+1907 tokens
-  PASS  fatigue: Two sessions rated 9-10 and a note about poor sleep: weekly cap cut by 25%.
-        2 sessions, retry=no, dropped=0, 8329+1747 tokens
-  PASS  progression: Baseball days 1-3 and strength day 1 done; a skipped wrestling session is offered again.
-        3 sessions, retry=no, dropped=0, 7937+1844 tokens
-  6/6 passed
+PASS  programs load from the three CSV files
+PASS  sessions start at number 1 and go in order
+PASS  too-long sessions are skipped and the program continues after the one used
+PASS  after the last session the program starts over at 1
+PASS  skipping works across the end of a program
+PASS  nothing fits: no session, nothing skipped, program stays put
+PASS  two programs in one slot share its minutes
+PASS  PM game: blocks the 24 hours before it and the game slot
+PASS  AM meet: blocks the 24 hours before it and the rest of that day
+PASS  injury: next 3 slots (36 hours or more) blocked, with the coach/trainer/doctor note
+PASS  split: baseball practice 50/50, wrestling and clinic fitness, games/meets not counted
+PASS  split: share = (sessions + events) baseball / all training minutes
+PASS  choice checks: blocked slot, position, duplicates and unfree slots are refused
+PASS  unknown event types are refused
+PASS  plan request: bad first answer gets one retry; one log line with totals
+PASS  injury feedback: 36-hour hold, note, re-plan continues the sequence, logged
+PASS  feedback without injury: saved, no Claude call, logged with 0 tokens
+PASS  verify_plan catches training in a blocked slot
 
-TOTAL: 25/25 passed
+Part 2: scenarios (Claude, model claude-sonnet-5-5)
+
+  sample: split 19%, 32 sessions, 6 skipped, 1 Claude call(s) on the last request, warnings: none
+PASS  scenario sample: made-up wrestling + baseball month: all rules hold, split 15-25%
+  (feedback: injured on F4 2027-01-11 PM)
+  injury: split 22%, 29 sessions, 0 skipped, 1 Claude call(s) on the last request, warnings: none
+PASS  scenario injury: injury feedback mid-month: 36-hour hold with note, re-plan continues the sequence
+  baseball-heavy: split 45%, 12 sessions, 18 skipped, 1 Claude call(s) on the last request, warnings: ['Baseball practices alone make up 43% of training time, over the 20% baseball-specific target, so no pitching or catching sessions were needed.']
+PASS  scenario baseball-heavy: practices alone are over 20% baseball: no pitching/catching, warning given
+  short-slots: split 23%, 33 sessions, 0 skipped, 1 Claude call(s) on the last request, warnings: none
+PASS  scenario short-slots: catcher only, many 15-20 min slots: no pitching, order and split hold; at least 30 sessions (most fitness sessions are 30-60 min and catching is capped by the split, so many 15-min slots stay empty rather than skip sessions)
+
+Passed: 22 of 22
