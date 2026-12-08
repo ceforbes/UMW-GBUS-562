@@ -100,7 +100,33 @@ Every request appends one JSON line to `runs/log.jsonl` with `timestamp`, `model
 
 ## Results
 
-RESULTS_PLACEHOLDER
+**Evaluation: 25 of 25** ([week-07/runs/eval-1.txt](../week-07/runs/eval-1.txt), model `claude-sonnet-5-5`). All 18 rule tests passed without calling Claude, and all 7 live scenarios passed:
+
+| Scenario | Test case | What it checks | Split | Sessions | Skipped |
+|---|---|---|---|---|---|
+| sample | T1 | A typical wrestling and baseball month: every rule holds | 22% | 31 | 0 |
+| too-short | T2 | Slots cut to 5 minutes get no sessions | 18% | 23 | 0 |
+| baseball-heavy | T3 | Practices alone are over 20% baseball: only fitness, with a warning | 46% | 8 | 8 |
+| competitions | T4 | No training in a game or meet slot or the 24 hours before | 24% | 30 | 0 |
+| pitcher-open | T5 | Lots of open time: the baseball share still stays within 15–25% | 20% | 62 | 0 |
+| injury | T6 | Injury feedback: 36-hour hold with the coach/trainer/doctor note, rest re-planned in order | 22% | 29 | 0 |
+| short-slots | — | A catcher with many 15–20 minute slots: no pitching, order and split hold | 24% | 52 | 43 |
+
+The test cases are described in [week-07/test-cases-v2.csv](../week-07/test-cases-v2.csv). An earlier run with the first four scenarios is in [runs/eval-run-01.txt](runs/eval-run-01.txt) (22 of 22).
+
+**Model comparison** ([week-07/compare_planner.py](../week-07/compare_planner.py), log in [week-07/runs/compare.jsonl](../week-07/runs/compare.jsonl)). Test cases T1–T6 on two models, with no prompt caching:
+
+| Model | Passed | Cost per run | Seconds per run |
+|---|---|---|---|
+| `claude-sonnet-5-5` | 6 of 6 | $0.0623 | 41.5 |
+| `claude-haiku-5-5` | 6 of 6 | $0.0089 | 70.6 |
+
+Haiku costs about 7 times less, but it wrote about 3 times as many output tokens, took longer (146 seconds against 45 for the injury re-plan) and made thinner plans (45 sessions against 63 on T5). The tool uses `claude-sonnet-5-5`. At about 5 runs a month for one family, that's about $0.31 a month. The reasoning is in [week-07/writeup.md](../week-07/writeup.md).
+
+**What the testing changed**
+- The scenario with many short slots first failed because Claude's answer was cut off at 16,000 output tokens. The limit is now 64,000, and each slot's reason is capped at 15 words.
+- That scenario's minimum went from 40 sessions to 30. The program lengths and the 25% cap leave many 15-minute slots empty unless sessions are skipped, so 40 wasn't reachable without breaking the "avoid skipping" goal.
+- Claude's plans vary from run to run. On the same short-slots schedule, one run left 15-minute slots empty (33 sessions, 0 skipped) and another filled them by skipping long sessions (52 sessions, 43 skipped). Both follow the rules, so the checks use ranges ("15–25%", "at least 30 sessions") rather than exact numbers.
 
 ## Limits
 
