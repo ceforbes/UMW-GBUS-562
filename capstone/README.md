@@ -6,6 +6,7 @@ This training planner could be used by training coordinators, coaches, or parent
 
 ## Demo
 
+https://youtu.be/3jSVRc9alrQ
 
 ## How to Run
 
