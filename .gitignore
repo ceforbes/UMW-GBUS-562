@@ -235,3 +235,6 @@ Agent-Allowlist.txt
 capstone/v1/chroma_db/
 # Capstone: calendars uploaded in the app may be a real family's schedule; never commit them
 capstone/v1/out/uploads/
+
+# Capstone v2: local Chroma database for the training library (rebuilt automatically by library.py)
+capstone/chroma_db/

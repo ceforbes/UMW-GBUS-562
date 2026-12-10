@@ -13,8 +13,10 @@ How a plan request works
      dropped and listed.
   4. The plan is saved as out/plan-<start>.json (read by the app).
 
-Feedback on a session is saved into the plan. Feedback with "injured" checked re-plans
-every slot after it (one more Claude call), keeping the slots up to it as they were.
+Feedback on a session is saved into the plan, with the sections of the made-up club
+feedback guide that match its notes (found by library.py; no Claude call). Feedback with
+"injured" checked re-plans every slot after it (one more Claude call), keeping the slots
+up to it as they were.
 
 Every request (plan or feedback) appends one line to runs/log.jsonl.
 
@@ -237,6 +239,18 @@ def _has_open(schedule: dict) -> bool:
 
 # ---------------------------------------------------------------- feedback
 
+def club_guidance(notes: str) -> list[dict]:
+    """Sections of the made-up club feedback guide that match the notes (RAG, no Claude
+    call: see library.feedback_guidance). Empty if there are no notes or the library
+    can't be searched."""
+    try:
+        import library
+        return [{"id": g["id"], "section": g["section"]}
+                for g in library.feedback_guidance(notes)]
+    except Exception:
+        return []
+
+
 def feedback_request(path: Path, slot: str, session_id: str, injured: bool, notes: str,
                      model: str = DEFAULT_MODEL, client=None, source: str = "app") -> dict:
     """Save feedback on one session. If injured, re-plan every slot after it."""
@@ -250,7 +264,8 @@ def feedback_request(path: Path, slot: str, session_id: str, injured: bool, note
         if not sess:
             raise ValueError(f"session {session_id} is not planned in slot {slot}")
         sess["feedback"] = {"injured": bool(injured), "notes": notes,
-                            "saved": datetime.now().astimezone().isoformat(timespec="seconds")}
+                            "saved": datetime.now().astimezone().isoformat(timespec="seconds"),
+                            "guidance": club_guidance(notes)}
         if injured:
             plan = plan_once(plan["schedule"], model, client or make_client(), usage, previous=plan)
             text = (f"Feedback saved for {session_id} ({sch.pretty_slot(slot)}): injured. "
@@ -258,6 +273,9 @@ def feedback_request(path: Path, slot: str, session_id: str, injured: bool, note
                     + sch.format_plan(plan))
         else:
             text = f"Feedback saved for {session_id} ({sch.pretty_slot(slot)})."
+        if sess["feedback"]["guidance"]:
+            text += "\nClub guidance for this note: " + "; ".join(
+                g["section"] for g in sess["feedback"]["guidance"])
         save_plan(plan, Path(path).parent)
     except Exception as e:
         log_run(served(usage, model) if injured else served(usage), request, f"ERROR: {e}", usage)

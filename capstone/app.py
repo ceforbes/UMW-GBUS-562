@@ -6,8 +6,11 @@ Run from the top of the repository:
 Tab 1 is the schedule: a month calendar where each day has an AM/PM/Both availability,
 minutes for each time slot, and events for each slot. "Make plan" sends it to the
 planner (one Claude call, plus at most one retry). Tab 2 lists the planned sessions by
-day and time slot; open one to see it and save feedback. Feedback marked injured re-plans
-the slots after it. Both buttons write one line to runs/log.jsonl.
+day and time slot; open one to see its session card (from the made-up training library),
+the club information it needs, and a feedback form. Feedback marked injured re-plans the
+slots after it; feedback notes are matched to the club's feedback guide. Tab 3 answers
+questions from the library (RAG), optionally for one day of a plan. Every button that
+makes a request writes one line to runs/log.jsonl.
 """
 
 from __future__ import annotations
@@ -19,6 +22,8 @@ from pathlib import Path
 
 import streamlit as st
 
+import ask
+import library
 import planner
 import scheduler as sch
 
@@ -147,7 +152,7 @@ if "flash" in ss:
     kind, msg = ss.pop("flash")
     getattr(st, kind)(msg)
 
-schedule_tab, plan_tab = st.tabs(["1 · Schedule", "2 · Plan"])
+schedule_tab, plan_tab, ask_tab = st.tabs(["1 · Schedule", "2 · Plan", "3 · Ask"])
 
 
 # ---------------------------------------------------------------- schedule tab
@@ -229,36 +234,85 @@ with schedule_tab:
 
 # ---------------------------------------------------------------- plan tab
 
+@st.cache_data(show_spinner=False)
+def card_body(session_id: str) -> str | None:
+    """The session card's sections (the header lines are shown separately)."""
+    c = library.card(session_id)
+    if not c:
+        return None
+    body = c["text"].split("\n## ", 1)[1] if "\n## " in c["text"] else ""
+    return "#### " + body.replace("\n## ", "\n#### ")
+
+
+@st.cache_data(show_spinner=False)
+def card_fields(session_id: str) -> dict:
+    c = library.card(session_id)
+    return c["fields"] if c else {}
+
+
+@st.cache_data(show_spinner=False)
+def related(session_id: str) -> list[dict]:
+    return library.related_to_card(session_id)
+
+
+@st.cache_data(show_spinner=False)
+def chunk_text(chunk_id: str) -> str:
+    c = library.chunk(chunk_id)
+    return c["text"].split("\n", 1)[1] if c else "(no longer in the library)"
+
+
 def show_session(row: dict, x: dict, plan_file: Path):
     fb = x.get("feedback") or {}
     mark = " — 🩹 injured" if fb.get("injured") else (" — ✅ feedback saved" if fb else "")
     with st.expander(f"{row['window']} · {sch.session_label(x)}{mark}"):
-        c1, c2 = st.columns(2)
-        c1.markdown(f"**Program:** {sch.PROGRAM_LABEL[x['program']]}  \n"
-                    f"**Session:** {x['id']} (number {x['number']})  \n"
-                    f"**Focus:** {x['focus'] or sch.PROGRAM_LABEL[x['program']]}  \n"
-                    f"**Length:** {x['minutes']} min")
-        c2.markdown(f"**When:** {sch.pretty_slot(row['key'])} ({row['minutes']} min free)  \n"
-                    f"**Events in this slot:** {', '.join(row['events']) or 'none'}  \n"
-                    f"**In this slot:** {', '.join(s['id'] for s in row['sessions'])}")
-        if row.get("reason"):
-            st.caption(f"Why: {row['reason']}")
-        if row.get("skipped"):
-            st.caption(f"Skipped to fit this slot: {', '.join(row['skipped'])}")
-        with st.form(f"fb_{row['key']}_{x['id']}"):
-            injured = st.checkbox("Injured", value=bool(fb.get("injured")))
-            notes = st.text_area("Notes", value=fb.get("notes", ""))
-            if st.form_submit_button("Save feedback"):
-                with st.spinner("Saving" + (" and re-planning the next days…" if injured else "…")):
-                    try:
-                        r = planner.feedback_request(plan_file, row["key"], x["id"], injured,
-                                                     notes, model)
-                        msg = (f"{r['text'].splitlines()[0]}" if injured
-                               else r["text"])
-                        ss.flash = ("error" if injured else "success", msg)
-                    except Exception as e:
-                        ss.flash = ("error", f"Could not save feedback: {e}")
-                st.rerun()
+        session_tab, club_tab, fb_tab = st.tabs(["Session", "Club info", "Feedback"])
+        with session_tab:
+            f = card_fields(x["id"])
+            c1, c2 = st.columns(2)
+            c1.markdown(f"**Program:** {sch.PROGRAM_LABEL[x['program']]}  \n"
+                        f"**Session:** {x['id']} (number {x['number']})  \n"
+                        f"**Focus:** {x['focus'] or sch.PROGRAM_LABEL[x['program']]}  \n"
+                        f"**Length:** {x['minutes']} min")
+            c2.markdown(f"**When:** {sch.pretty_slot(row['key'])} ({row['minutes']} min free)  \n"
+                        f"**Events in this slot:** {', '.join(row['events']) or 'none'}  \n"
+                        f"**In this slot:** {', '.join(s['id'] for s in row['sessions'])}")
+            if row.get("reason"):
+                st.caption(f"Why: {row['reason']}")
+            if row.get("skipped"):
+                st.caption(f"Skipped to fit this slot: {', '.join(row['skipped'])}")
+            if f:
+                st.markdown(f"**Space:** {f.get('space', '–')}  \n"
+                            f"**Partner:** {f.get('partner', '–')}  \n"
+                            f"**Equipment:** {f.get('equipment', '–')}")
+            body = card_body(x["id"])
+            if body:
+                st.markdown(body)
+                st.caption(f"Session card: data/library/sessions/{x['id']}.md (made up)")
+        with club_tab:
+            st.caption("Handbook sections about the space and equipment this session needs, "
+                       "found by searching the made-up club handbook.")
+            for c in related(x["id"]):
+                st.markdown(f"**{c['title'].split(': ', 1)[-1]} › {c['section']}**")
+                st.markdown(c["text"].split("\n", 1)[1])
+        with fb_tab:
+            with st.form(f"fb_{row['key']}_{x['id']}"):
+                injured = st.checkbox("Injured", value=bool(fb.get("injured")))
+                notes = st.text_area("Notes", value=fb.get("notes", ""),
+                                     placeholder="e.g. too easy · no catcher today · "
+                                                 "gym closed, used the hallway")
+                if st.form_submit_button("Save feedback"):
+                    with st.spinner("Saving" + (" and re-planning the next days…" if injured
+                                                else "…")):
+                        try:
+                            r = planner.feedback_request(plan_file, row["key"], x["id"],
+                                                         injured, notes, model)
+                            msg = (f"{r['text'].splitlines()[0]}" if injured else r["text"])
+                            ss.flash = ("error" if injured else "success", msg)
+                        except Exception as e:
+                            ss.flash = ("error", f"Could not save feedback: {e}")
+                    st.rerun()
+            for g in fb.get("guidance") or []:
+                st.info(f"**Club guidance › {g['section']}**\n\n{chunk_text(g['id'])}")
 
 
 with plan_tab:
@@ -323,3 +377,73 @@ with plan_tab:
                     st.error(f"{s['window']} · {s['blocked']}")
                 else:
                     st.caption(f"{s['window']} · {s['blocked']}")
+
+
+# ---------------------------------------------------------------- ask tab
+
+EXAMPLES = ["What do we need to bring for this day, and where can we do it?",
+            "It's January. Where can we do the mound sessions?",
+            "No catcher is available today. What should my pitcher do?",
+            "Can my 13-year-old use the weight room on his own?"]
+
+with ask_tab:
+    st.markdown("Ask about sessions, facilities, equipment, bad weather or feedback. Answers "
+                "come only from the made-up club library (65 session cards and the club "
+                "handbook), with the documents used listed under the answer.")
+    plans_a = sorted(planner.OUT.glob("plan-*.json"), key=lambda p: p.stat().st_mtime,
+                     reverse=True)
+    c1, c2 = st.columns(2)
+    plan_pick = c1.selectbox("Plan (optional)", ["No plan"] + [p.name for p in plans_a],
+                             index=1 if plans_a else 0, key="ask_plan")
+    plan_file_a = planner.OUT / plan_pick if plan_pick != "No plan" else None
+    day_pick = None
+    if plan_file_a:
+        plan_a = json.loads(plan_file_a.read_text())
+        by_day = {}
+        for s in plan_a["slots"]:
+            by_day.setdefault(s["date"], []).extend(x["id"] for x in s["sessions"])
+        days = ask.plan_days(plan_a)
+        label = {d: f"{date.fromisoformat(d):%a %b %-d}"
+                    + (f" · {', '.join(by_day[d])}" if by_day.get(d) else " · events only")
+                 for d in days}
+        day_pick = c2.selectbox("Day (optional)", [None] + days, key="ask_day",
+                                format_func=lambda d: "Any day (or name one in the question)"
+                                if d is None else label[d])
+    question = st.text_area("Question", key="ask_q", placeholder=EXAMPLES[0])
+    st.caption("Try: " + " · ".join(f"“{q}”" for q in EXAMPLES[1:]))
+    if st.button("Ask", type="primary"):
+        if not question.strip():
+            st.warning("Type a question first.")
+        else:
+            with st.spinner("Searching the library and asking Claude…"):
+                try:
+                    ss.ask_result = ask.ask_request(question, plan_file_a, day_pick, model)
+                except Exception as e:
+                    ss.ask_result = None
+                    st.error(f"Could not answer: {e}")
+
+    r = ss.get("ask_result")
+    if r:
+        st.divider()
+        if r["day"]:
+            st.caption(f"Plan day: {date.fromisoformat(r['day']):%A, %B %-d, %Y}")
+        (st.warning if r["needs_person"] else st.success)(r["answer"])
+        if r["needs_person"]:
+            st.caption("Marked for a person: check with the training coordinator or coach.")
+        for p in r["problems"]:
+            st.caption(f"Check: {p}")
+        by_id = {c["id"]: c for c in r["chunks"]}
+        if r["sources"]:
+            st.markdown("**Sources used**")
+            for sid in r["sources"]:
+                c = by_id[sid]
+                with st.expander(f"{sid} · {c['title'].split(': ', 1)[-1]} › {c['section']}"):
+                    st.markdown(c["text"].split("\n", 1)[1])
+        if r["chunks"]:
+            with st.expander(f"All {len(r['chunks'])} chunks retrieved, and why"):
+                for c in r["chunks"]:
+                    used = "✅" if c["id"] in r["sources"] else "▫️"
+                    st.markdown(f"{used} `{c['id']}` — {r['why'][c['id']]}")
+        u = r["usage"]
+        st.caption(f"{len(u['models'])} Claude call(s) · {u['input_tokens']} input + "
+                   f"{u['output_tokens']} output tokens · {u['seconds']:.1f} s")

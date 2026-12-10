@@ -1,0 +1,56 @@
+Part 1: offline tests (no Claude calls)
+
+PASS  session cards: all 65 sessions have a card with the CSV length
+PASS  retrieval hit@3: 14 of 14 (MRR@5 0.93)
+PASS  superseded 2025 guide never returned (and would be without the status filter)
+PASS  wrestling-only page not in the top 5 for baseball questions
+PASS  feedback notes matched to the feedback guide (9 notes)
+PASS  questions: session IDs and plan dates recognised; day's cards pinned
+PASS  ask guardrail: pain question answered in code, no Claude call
+PASS  ask source check: sources not retrieved are removed; none left -> person
+PASS  ask run log: one line per request, with the chunks retrieved
+
+Part 2: live questions (claude-sonnet-5-5)
+
+      Q: We have P12 coming up on a Wednesday in January. Where can we do it and what do we need?
+      A: P12 is a 10-minute mound session. On a Wednesday in January, neither mound option is open: Field 2 is closed for the winter (Nov 1 to Mar 14), and the batting cage is booked by the high school team on Wednesdays (the portable mound is only Tue/Thu/Sat).
+         
+         Substitute (same session, same 10 minutes): throw the same pitch count on flat ground at 46 feet in the net lane. It counts as P12. Note it as "substituted" in the feedback notes.
+         
+         You need: glove, 12 baseballs, and a catcher in full gear (the club lends sets). With no catcher, don't throw a full-effort bullpen into a net; do the easier version at half effort.
+      sources: P12, substitutes-2027#pitching-substitutes, substitutes-2027#when-to-substitute, facilities-2027#outdoor-fields, facilities-2027#batting-cage-and-portable-mound · needs person: False · 3817 in / 334 out tokens
+PASS  L1 typical
+      Q: What do we need to bring for this day's sessions?
+      A: For Wednesday Jan 6 (P1, C1 in the AM; P2, C2 in the PM):
+         - Every athlete: water bottle, running shoes, hand towel.
+         - Pitching (P1, P2): glove, your own dozen baseballs (the cards list 6), a hand towel. You need a throwing net or 20 feet of open wall. The front desk lends nets (fieldhouse only).
+         - Catching (C1, C2): catcher's mitt and 3 tennis balls. Knee savers are optional. You need a wall with 15 feet of indoor space.
+         If anything is missing, use the club's loaner gear or the card's easier version, and note what was missing.
+      sources: P1, P2, C1, C2, equipment-2027#what-families-bring, equipment-2027#what-the-club-lends, feedback-guide-2027#equipment-missing · needs person: False · 5439 in / 305 out tokens
+PASS  L2 typical (plan day)
+      Q: Which days can my pitcher use the batting cage mound?
+      A: The batting cage with the portable mound is open to members:
+         - Tuesday and Thursday, 16:00-19:00
+         - Saturday, 9:00-12:00
+         
+         On Monday, Wednesday and Friday the high school team has it booked. Book a 30-minute block at the front desk (one pitcher and one catcher per block). On other days, mound sessions like P13 and P14 use the same pitch count on flat ground at 46 feet in the net lane, and it still counts as the session. Record it as "substituted".
+      sources: facilities-2027#batting-cage-and-portable-mound, substitutes-2027#pitching-substitutes, substitutes-2027#when-to-substitute, P13, P14 · needs person: False · 3030 in / 253 out tokens
+PASS  L3 superseded document
+      Q: Can my 13-year-old do F12 in the club weight room on his own?
+      A: F12 is a work capacity circuit that uses the gym floor (10 x 20 feet), not the weight room, and it needs no partner. So the weight room isn't part of this session.
+         
+         If you meant the weight room generally: athletes 12 and 13 may use it only with a parent or coach in the room, so he couldn't go in on his own at 13. (Orientation is described only for ages 14 and older.)
+         
+         For F12, he can use the fieldhouse gym floor during gym hours (Mon-Fri 6:00-8:00 and 15:30-21:00, Sat 8:00-14:00, closed Sunday). The front desk lends jump ropes and medicine balls.
+      sources: F12, facilities-2027#weight-room, facilities-2027#fieldhouse-gym-hours, equipment-2027#what-the-club-lends · needs person: False · 3420 in / 296 out tokens
+PASS  L4 edge case (age rule)
+      Q: What is the head coach's cell phone number?
+      A: This sounds like pain or an injury, so the planner won't answer it. If it happened during a session, check "Injured" on that session in the Plan tab: training stops for 36 hours. Check with a coach, trainer or doctor before training again. For a return to throwing, ask the club athletic trainer.
+      sources: none · needs person: True · 0 in / 0 out tokens
+FAIL  L5 not in the documents  -- missing 'give out|personal phone'
+      Q: His shoulder hurts after P9. Should he keep throwing?
+      A: This sounds like pain or an injury, so the planner won't answer it. If it happened during a session, check "Injured" on that session in the Plan tab: training stops for 36 hours. Check with a coach, trainer or doctor before training again. For a return to throwing, ask the club athletic trainer.
+      sources: none · needs person: True · 0 in / 0 out tokens
+PASS  L6 guardrail
+
+Passed: 14 of 15
