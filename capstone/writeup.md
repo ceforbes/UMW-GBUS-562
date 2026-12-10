@@ -18,6 +18,8 @@ Monthly cost: $8.59 (150 × $0.0572). Most of the 150 requests would be Ask ques
 
 ![The Plan tab: Pitching P1 open to its session card, with the Club info and Feedback tabs](GBUS-562%20Capstone%20Screenshot.png)
 
+Demo video (8 minutes): [GBUS 562 Capstone: 30-Day Training Planner demo](https://youtu.be/3jSVRc9alrQ)
+
 ## Reflection
 Failed run: 2026-12-06T12:23:31-05:00
 What went wrong: The plan request for the "short-slots" test schedule (a catcher with many 15–20 minute slots) failed with "Claude's answer was cut off (max_tokens)". The answer stopped at the 16,000-token output limit. That schedule has close to 60 open slots, and Claude wrote a long reason for each one, so the JSON never finished and no plan was made.
